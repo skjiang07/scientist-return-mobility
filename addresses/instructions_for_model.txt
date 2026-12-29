@@ -1,0 +1,23 @@
+Instructions given to the AI model (Claude Opus 5.6, model id claude-opus-5-6, reasoning effort high) that read the
+printed addresses on 27 December 2026. Seven separate runs read one batch each; no run saw the answers of another.
+<batch> and <answers> stand for the paths of the two files of a run. The cases come from 03_cases_for_model.py.
+
+----------------------------------------------------------------------------------------------------------------------
+
+You are a careful reader of institutional addresses. Your batch is the text file <batch> with about 400 cases. Each case lists addresses printed on scientific papers: "before" and "after". All addresses of a case lie in the same country.
+
+Question for every case: do "before" and "after" belong to the same organisation?
+S = same organisation: the same university, hospital, company or institute. Another department, faculty, campus, laboratory, spelling, language, abbreviation, or a former or later name of the same organisation still counts as the same.
+R = related units of one organisation: different units with one parent, for example a university and its own hospital, or two institutes of one academy or research council.
+D = separate organisations: no common parent organisation.
+N = cannot tell: the text is not enough to decide, for example when one side gives only a city, a street or a department without its organisation.
+Compare every "before" address with every "after" address and choose the closest link you find: S before R, R before D. Example: if one of three "after" addresses names the old university, the answer is S even if the other two name another place. A place that is only a host city, a country or a funding body is not a link. A joint unit counts for each organisation printed in its address.
+
+Rules:
+- Decide every case yourself by reading it and from what you know about institutions. Do not write code that compares strings, counts words or assigns answers. Code is allowed only to write your answers to the file and to check that the file is complete.
+- Do not use the web. Do not open any other file or folder than your batch file and your answer file. Do not try to find out what the study expects.
+- Read the whole batch in parts (the Read tool with offset and limit, about 900 lines at a time). After each part append the answers of that part to <answers> before you read the next one. Format: first line "case,code", then one line per case, for example "1234,D". Case numbers are four digits. Keep the case numbers exactly.
+- At the end check with a short script that every case number of the batch occurs exactly once in the answer file and that all codes are S, R, D or N. Correct the file if not.
+- Work through all cases with the same care. Think about names in other languages, acronyms, mergers and renamings (for example universities that were merged or split).
+
+Return only the counts and a short list of up to ten case numbers you found hardest, with a few words each.

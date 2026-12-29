@@ -1,0 +1,37 @@
+comparison,rule,systems,effective_systems,design,datasets,coverage_wild,coverage_normal
+C1,identifier,25,11.5,noise inside systems,4000,95.45,92.025
+C1,identifier,25,11.5,half and half,4000,95.225,90.3
+C1,identifier,25,11.5,differences between systems,4000,95.0,90.0
+C1,identifier,25,11.5,"half and half, heavy tails",4000,95.425,90.775
+C1,group,25,11.0,noise inside systems,4000,95.475,91.775
+C1,group,25,11.0,half and half,4000,95.575,90.225
+C1,group,25,11.0,differences between systems,4000,94.65,88.075
+C1,group,25,11.0,"half and half, heavy tails",4000,95.425,90.75
+C1,site,25,10.2,noise inside systems,4000,95.725,91.55
+C1,site,25,10.2,half and half,4000,95.25,90.05
+C1,site,25,10.2,differences between systems,4000,95.225,88.85
+C1,site,25,10.2,"half and half, heavy tails",4000,95.325,90.625
+C2,identifier,21,9.7,noise inside systems,4000,94.775,90.525
+C2,identifier,21,9.7,half and half,4000,95.075,89.825
+C2,identifier,21,9.7,differences between systems,4000,95.175,87.85
+C2,identifier,21,9.7,"half and half, heavy tails",4000,95.05,89.7
+C2,group,20,9.0,noise inside systems,4000,95.0,90.2
+C2,group,20,9.0,half and half,4000,95.425,89.925
+C2,group,20,9.0,differences between systems,4000,94.475,87.125
+C2,group,20,9.0,"half and half, heavy tails",4000,94.625,88.425
+C2,site,19,8.2,noise inside systems,4000,95.1,90.125
+C2,site,19,8.2,half and half,4000,94.925,88.3
+C2,site,19,8.2,differences between systems,4000,95.025,86.75
+C2,site,19,8.2,"half and half, heavy tails",4000,94.925,89.025
+C3,identifier,24,11.2,noise inside systems,4000,95.7,91.9
+C3,identifier,24,11.2,half and half,4000,95.3,90.725
+C3,identifier,24,11.2,differences between systems,4000,95.4,89.175
+C3,identifier,24,11.2,"half and half, heavy tails",4000,95.175,90.6
+C3,group,24,11.2,noise inside systems,4000,95.075,90.725
+C3,group,24,11.2,half and half,4000,95.5,90.825
+C3,group,24,11.2,differences between systems,4000,95.525,89.75
+C3,group,24,11.2,"half and half, heavy tails",4000,95.5,91.35
+C3,site,24,11.2,noise inside systems,4000,95.275,90.9
+C3,site,24,11.2,half and half,4000,95.4,90.225
+C3,site,24,11.2,differences between systems,4000,95.025,89.55
+C3,site,24,11.2,"half and half, heavy tails",4000,95.55,91.2

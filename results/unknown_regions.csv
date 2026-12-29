@@ -1,0 +1,7 @@
+quantity,rule,n,unknown,lower,upper,known_only
+"change in regional return without the former institution (raw), late minus early",miss,8075,1540,-17.4436918179631,20.46243345116256,0.9862533534192419
+"route A, hubs minus other regions, among all confirmed returnees",miss,12692,1522,-1.5743153284640528,21.81873549510747,10.025620004500563
+"route A per 100 people who left, hubs minus other regions",miss,62667,1538,-0.22761823143659932,4.400697526494357,2.039976784614697
+"change in regional return without the former institution (raw), late minus early",possible,8075,855,-9.73284844446912,11.31496801337454,0.9862533534192419
+"route A, hubs minus other regions, among all confirmed returnees",possible,12692,842,5.62522635286757,16.86432986183874,10.025620004500563
+"route A per 100 people who left, hubs minus other regions",possible,62667,853,1.180830086777175,3.4335687580043093,2.039976784614697

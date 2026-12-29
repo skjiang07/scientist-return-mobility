@@ -1,0 +1,52 @@
+id,quantity,value,n,unit
+movers.all,"people who left, 1998-2019",133860.0,133860,people
+movers.main,"people who left, 1998-2014",83957.0,83957,people
+movers.known_region,with a known former region,62959.0,83957,people
+returned,came back within ten years,18666.0,83957,people
+hosts.movers,"host countries, everyone who left",188.0,133860,countries
+hosts.main,"host countries, main sample",102.0,10595,countries
+host.US,had been in US,42.42567248702218,10595,percent
+host.GB,had been in GB,11.052383199622463,10595,percent
+host.DE,had been in DE,6.701274185936762,10595,percent
+host.CA,had been in CA,5.162812647475224,10595,percent
+host.FR,had been in FR,4.266163284568193,10595,percent
+age.median,"years since the first paper in B, median",7.0,10595,years
+age.le10,first paper at most ten years before B,78.30108541764983,10595,percent
+k.median,"years until return, median",5.0,10595,years
+hub.main,left a research hub,7777.0,10595,people
+sample.early,returned after 2-5 years,5497.0,10595,people
+second,second sample,2555.0,2555,people
+second.returned,"left 2015-2019, came back within five years",4871.0,49903,people
+home_years_apart.main,last two years at home more than two years apart,437.0,10595,people
+home_years_apart.movers,"the same, everyone who left",7035.0,133860,people
+group.inside,returns through route A that stay within one group of organisations,28.809788654060068,1798,percent
+institutions.shared_point,institutions that share their map point with another one,42.626967703410855,97131,percent
+region.known,confirmed returnees with a known region before and after,56.76095574841958,18666,percent
+region.old_institution.known,"returned to a former institution, region known",38.31996224634261,10595,percent
+region.old_institution.unknown,"returned to a former institution, region unknown",41.9774501300954,8071,percent
+region.known.AT,"confirmed returnees with a known region, AT",87.21804511278195,133,percent
+region.known.AU,"confirmed returnees with a known region, AU",76.98541329011344,617,percent
+region.known.BR,"confirmed returnees with a known region, BR",76.31578947368422,456,percent
+region.known.CA,"confirmed returnees with a known region, CA",82.64840182648402,876,percent
+region.known.CH,"confirmed returnees with a known region, CH",75.0,316,percent
+region.known.CN,"confirmed returnees with a known region, CN",29.87575845131465,3461,percent
+region.known.DE,"confirmed returnees with a known region, DE",66.1676646706587,1336,percent
+region.known.ES,"confirmed returnees with a known region, ES",63.891891891891895,925,percent
+region.known.FI,"confirmed returnees with a known region, FI",80.76923076923077,104,percent
+region.known.FR,"confirmed returnees with a known region, FR",27.32919254658385,1449,percent
+region.known.GR,"confirmed returnees with a known region, GR",78.39506172839506,162,percent
+region.known.IL,"confirmed returnees with a known region, IL",80.54474708171206,514,percent
+region.known.IN,"confirmed returnees with a known region, IN",69.90640748740101,1389,percent
+region.known.IR,"confirmed returnees with a known region, IR",79.83193277310924,119,percent
+region.known.IT,"confirmed returnees with a known region, IT",62.95025728987993,583,percent
+region.known.JP,"confirmed returnees with a known region, JP",56.22775800711744,1967,percent
+region.known.KR,"confirmed returnees with a known region, KR",47.659980897803244,1047,percent
+region.known.MY,"confirmed returnees with a known region, MY",78.70370370370371,108,percent
+region.known.NL,"confirmed returnees with a known region, NL",76.99386503067484,326,percent
+region.known.NZ,"confirmed returnees with a known region, NZ",85.36585365853658,82,percent
+region.known.PL,"confirmed returnees with a known region, PL",81.04575163398692,153,percent
+region.known.PT,"confirmed returnees with a known region, PT",67.3076923076923,52,percent
+region.known.RU,"confirmed returnees with a known region, RU",64.90066225165563,151,percent
+region.known.SE,"confirmed returnees with a known region, SE",81.03448275862068,290,percent
+region.known.US,"confirmed returnees with a known region, US",59.95121951219512,2050,percent
+papers.no_institution,papers up to the last year at home that list no institution for any author,21.90107213410307,104278,percent

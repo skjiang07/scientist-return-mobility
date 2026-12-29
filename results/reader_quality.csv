@@ -1,0 +1,12 @@
+reader,measure,value,unit,n
+program,return to a former institution: it or its group is named in the year of return,96.77339901477833,percent,4060.0
+program,return to another region: a former institution or its group is named in the year of return,1.4566181127295756,percent,4737.0
+program,"address in the year of return names the institution assigned to it, both routes",96.35102875980448,percent,8797.0
+program,"address before the move names the former institution, both routes",96.72615664431056,percent,8797.0
+model,return to a former institution: read as the same organisation,100.0,percent,200.0
+model,"return to a former institution: read as the same organisation, of the readable cases",100.0,percent,200.0
+model,return to another region: read as different organisations,98.0,percent,200.0
+model,"return to another region: read as different organisations, of the readable cases",98.49246231155779,percent,199.0
+model,cases read twice with the same outcome,100.0,percent,210.0
+model,kappa of the two readings,1.0,kappa,
+model,returns through another institution that were read,2172.0,cases,

@@ -1,0 +1,19 @@
+# files made by the scripts
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+.DS_Store
+demo/output/
+figures/output/
+
+# source files and files with one row per person: never commit them
+raw/
+work/
+private/
+cases/
+cases_key.csv
+model.csv
+codes.json
+*.parquet
+*.pq

@@ -1,0 +1,656 @@
+table,id,rule,n,value,lo,hi
+coauthors,co.after5.O-A,identifier,2116,0.776288,-0.326212,1.932458
+coauthors,co.after5.O-D,identifier,2116,52.152569,47.362375,56.323806
+coauthors,co.after5.A-D,identifier,2116,51.376281,46.397828,56.048003
+coauthors,co.after5_clean.O-A,identifier,704,0.0,0.0,0.0
+coauthors,co.after5_clean.O-D,identifier,704,53.859267,47.696123,58.741803
+coauthors,co.after5_clean.A-D,identifier,704,53.859267,47.696123,58.741803
+coauthors,co.m4_2.O-A,identifier,535,16.217536,8.988754,22.549405
+coauthors,co.m1_0.O-A,identifier,535,3.101774,-2.220901,9.593948
+coauthors,co.p1_3.O-A,identifier,535,3.020542,-0.414465,6.321676
+coauthors,co.change.O-A,identifier,535,-13.196994,-18.803616,-6.668652
+coauthors,co.after5.O-A,group,2078,0.816226,-0.349903,2.000275
+coauthors,co.after5.O-D,group,2078,52.205627,47.381907,56.46432
+coauthors,co.after5.A-D,group,2078,51.389401,46.377585,56.204857
+coauthors,co.after5_clean.O-A,group,704,0.0,0.0,0.0
+coauthors,co.after5_clean.O-D,group,704,53.627382,47.185075,58.705206
+coauthors,co.after5_clean.A-D,group,704,53.627382,47.185075,58.705206
+coauthors,co.m4_2.O-A,group,530,14.99737,7.29104,21.477945
+coauthors,co.m1_0.O-A,group,530,3.656292,-1.876665,9.891332
+coauthors,co.p1_3.O-A,group,530,2.23274,-1.160391,5.705733
+coauthors,co.change.O-A,group,530,-12.76463,-18.685894,-4.974042
+coauthors,co.after5.O-A,site,2078,0.875332,-0.382553,2.116775
+coauthors,co.after5.O-D,site,2078,51.833634,47.1909,55.943737
+coauthors,co.after5.A-D,site,2078,50.958302,46.041609,55.685055
+coauthors,co.after5_clean.O-A,site,668,0.0,0.0,0.0
+coauthors,co.after5_clean.O-D,site,668,53.602661,47.269772,58.843217
+coauthors,co.after5_clean.A-D,site,668,53.602661,47.269772,58.843217
+coauthors,co.m4_2.O-A,site,528,13.341781,4.95873,20.175347
+coauthors,co.m1_0.O-A,site,528,3.055928,-2.61055,10.431901
+coauthors,co.p1_3.O-A,site,528,2.517307,-0.963982,6.205032
+coauthors,co.change.O-A,site,528,-10.824474,-18.213301,-1.588073
+earlier_links,pretie.all.main,identifier,1911,11.164835,9.615591,12.196655
+earlier_links,pretie.connected.main,identifier,398,76.883166,71.85972,80.094431
+earlier_links,pretie.not_connected.main,identifier,1513,-6.122604,-7.273701,-4.855797
+earlier_links,pretie.part.main,identifier,1911,143.417229,133.581378,153.849022
+earlier_links,pretie.same_people.before.main,identifier,1510,-5.782053,-6.934236,-4.517869
+earlier_links,pretie.same_people.after.main,identifier,1510,2.280927,1.375566,3.104971
+earlier_links,pretie.all.main,group,1884,10.57155,9.034751,11.621491
+earlier_links,pretie.connected.main,group,371,76.799191,71.740901,80.037461
+earlier_links,pretie.not_connected.main,group,1513,-5.668011,-6.80084,-4.420844
+earlier_links,pretie.part.main,group,1884,143.05762,133.244021,154.369014
+earlier_links,pretie.same_people.before.main,group,1510,-5.169669,-6.293617,-3.91728
+earlier_links,pretie.same_people.after.main,group,1510,2.280927,1.375566,3.104971
+earlier_links,pretie.all.main,site,1849,9.469173,8.036051,10.514976
+earlier_links,pretie.connected.main,site,341,76.397947,71.620887,79.794151
+earlier_links,pretie.not_connected.main,site,1508,-5.665252,-6.734869,-4.447461
+earlier_links,pretie.part.main,site,1849,148.794585,137.729796,161.114329
+earlier_links,pretie.same_people.before.main,site,1505,-5.04804,-6.112701,-3.820667
+earlier_links,pretie.same_people.after.main,site,1505,2.0899,1.274754,2.930436
+hub_comparisons,hub.O.main,identifier,3064,1.41739,-1.575281,4.693855
+hub_comparisons,hub.S.main,identifier,3064,12.115211,8.327009,17.115799
+hub_comparisons,hub.AminusO.main,identifier,3064,9.28043,4.444113,15.372343
+hub_comparisons,hub.share.main,identifier,3064,88.300737,64.639714,113.781141
+hub_comparisons,hub.q.main,identifier,1901,18.187808,12.888406,25.163794
+hub_comparisons,hub.per100.A.main,identifier,6517,4.786877,3.253413,6.922745
+hub_comparisons,hub.per100.O.main,identifier,6517,0.244187,-1.327812,2.070775
+hub_comparisons,hub.per100.S.main,identifier,6517,5.031064,2.950929,7.528382
+hub_comparisons,hub.O.main,group,3064,0.26116,-2.827184,3.938658
+hub_comparisons,hub.S.main,group,3064,12.115211,8.327009,17.115799
+hub_comparisons,hub.AminusO.main,group,3064,11.592891,6.475294,16.943038
+hub_comparisons,hub.share.main,group,3064,97.844365,71.191297,126.333084
+hub_comparisons,hub.q.main,group,1874,19.787616,14.551811,26.539533
+hub_comparisons,hub.per100.A.main,group,6517,5.304526,3.816932,7.155778
+hub_comparisons,hub.per100.O.main,group,6517,-0.273462,-1.889427,1.715943
+hub_comparisons,hub.per100.S.main,group,6517,5.031064,2.950929,7.528382
+hub_comparisons,hub.O.main,site,3064,-0.822656,-3.689246,2.739748
+hub_comparisons,hub.S.main,site,3064,12.115211,8.327009,17.115799
+hub_comparisons,hub.AminusO.main,site,3064,13.760522,9.48115,18.83188
+hub_comparisons,hub.share.main,site,3064,106.790272,81.320271,134.500497
+hub_comparisons,hub.q.main,site,1839,21.272789,16.262072,27.944108
+hub_comparisons,hub.per100.A.main,site,6517,5.817242,4.520951,7.653844
+hub_comparisons,hub.per100.O.main,site,6517,-0.786179,-2.347374,1.117312
+hub_comparisons,hub.per100.S.main,site,6517,5.031064,2.950929,7.528382
+hub_comparisons,hub.O.main,small groups,3064,0.26116,-2.827184,3.938658
+hub_comparisons,hub.S.main,small groups,3064,12.115211,8.327009,17.115799
+hub_comparisons,hub.AminusO.main,small groups,3064,11.592891,6.475294,16.943038
+hub_comparisons,hub.share.main,small groups,3064,97.844365,71.191297,126.333084
+hub_comparisons,hub.q.main,small groups,1874,19.787616,14.551811,26.539533
+hub_comparisons,hub.per100.A.main,small groups,6517,5.304526,3.816932,7.155778
+hub_comparisons,hub.per100.O.main,small groups,6517,-0.273462,-1.889427,1.715943
+hub_comparisons,hub.per100.S.main,small groups,6517,5.031064,2.950929,7.528382
+hub_comparisons,hub.O.second,identifier,617,-9.110247,-19.897974,-0.351451
+hub_comparisons,hub.S.second,identifier,617,-2.551552,-13.223975,8.853059
+hub_comparisons,hub.AminusO.second,identifier,617,15.668943,3.807958,31.445321
+hub_comparisons,hub.share.second,identifier,617,-257.047287,-619.304043,147.04597
+hub_comparisons,hub.q.second,identifier,341,7.695152,-2.959373,19.528422
+hub_comparisons,hub.per100.A.second,identifier,1900,1.960734,-0.23452,5.063409
+hub_comparisons,hub.per100.O.second,identifier,1900,-3.537164,-8.513605,1.110431
+hub_comparisons,hub.per100.S.second,identifier,1900,-1.57643,-6.617077,4.855462
+hub_comparisons,hub.O.second,group,617,-10.511109,-21.353082,-2.164375
+hub_comparisons,hub.S.second,group,617,-2.551552,-13.223975,8.853059
+hub_comparisons,hub.AminusO.second,group,617,18.470667,6.503399,35.19382
+hub_comparisons,hub.share.second,group,617,-311.949638,-744.569067,158.083044
+hub_comparisons,hub.q.second,group,337,9.9812,-0.198886,22.95524
+hub_comparisons,hub.per100.A.second,group,1900,2.340605,0.159518,5.558538
+hub_comparisons,hub.per100.O.second,group,1900,-3.917035,-8.93067,0.736414
+hub_comparisons,hub.per100.S.second,group,1900,-1.57643,-6.617077,4.855462
+hub_comparisons,hub.O.second,site,617,-11.449444,-22.748203,-3.176182
+hub_comparisons,hub.S.second,site,617,-2.551552,-13.223975,8.853059
+hub_comparisons,hub.AminusO.second,site,617,20.347335,8.227712,37.030405
+hub_comparisons,hub.share.second,site,617,-348.724683,-824.962453,195.690063
+hub_comparisons,hub.q.second,site,334,11.69008,1.37304,24.308186
+hub_comparisons,hub.per100.A.second,site,1900,2.614716,0.378645,5.855445
+hub_comparisons,hub.per100.O.second,site,1900,-4.191146,-9.156738,0.368567
+hub_comparisons,hub.per100.S.second,site,1900,-1.57643,-6.617077,4.855462
+hub_comparisons,hub.O.second,small groups,617,-10.511109,-21.353082,-2.164375
+hub_comparisons,hub.S.second,small groups,617,-2.551552,-13.223975,8.853059
+hub_comparisons,hub.AminusO.second,small groups,617,18.470667,6.503399,35.19382
+hub_comparisons,hub.share.second,small groups,617,-311.949638,-744.569067,158.083044
+hub_comparisons,hub.q.second,small groups,337,9.9812,-0.198886,22.95524
+hub_comparisons,hub.per100.A.second,small groups,1900,2.340605,0.159518,5.558538
+hub_comparisons,hub.per100.O.second,small groups,1900,-3.917035,-8.93067,0.736414
+hub_comparisons,hub.per100.S.second,small groups,1900,-1.57643,-6.617077,4.855462
+late_papers,again.former.early,identifier,751,86.684421,83.496653,89.631546
+late_papers,again.former.late,identifier,267,88.014981,85.097796,91.304348
+late_papers,again.new.early,identifier,1056,89.109848,87.138197,90.776224
+late_papers,again.new.late,identifier,640,90.15625,88.54336,92.038247
+late_papers,change.all,identifier,2714,-12.122891,-15.056086,-8.65686
+late_papers,change.strict,identifier,2404,-11.951073,-14.982847,-8.146452
+late_papers,change.corrected,identifier,2714,-11.975262,-15.127531,-7.817759
+late_papers,change.remains,identifier,2714,98.782233,85.782706,109.638512
+late_papers,change.corrected.to2009,identifier,1346,-14.059995,-21.002816,-7.180526
+main_comparisons,C1.main,identifier,1911,11.150392,9.631485,12.167675
+main_comparisons,C1.obs.main,identifier,1911,25.536368,24.151127,26.648415
+main_comparisons,C1.exp.main,identifier,1911,14.385976,,
+main_comparisons,C1.ratio.main,identifier,1911,1.775088,1.642367,1.874025
+main_comparisons,C3.main,identifier,3064,10.697821,7.505903,14.995715
+main_comparisons,C3.other.main,identifier,1714,11.265881,8.812083,13.097785
+main_comparisons,C3.hub.main,identifier,1350,21.963702,20.186538,24.229802
+main_comparisons,C3.ratio.main,identifier,3064,1.949577,1.572179,2.641356
+main_comparisons,C2.main,identifier,637,13.744098,8.967979,17.653633
+main_comparisons,C2.region,identifier,637,-2.050045,-5.055386,0.355047
+main_comparisons,C2.institution,identifier,637,-15.794143,-18.293507,-12.846928
+main_comparisons,C1.main,group,1884,10.592834,9.132952,11.607468
+main_comparisons,C1.obs.main,group,1884,24.469214,22.997496,25.749603
+main_comparisons,C1.exp.main,group,1884,13.87638,,
+main_comparisons,C1.ratio.main,group,1884,1.763372,1.630162,1.860176
+main_comparisons,C3.main,group,3064,11.854051,8.844751,15.652629
+main_comparisons,C3.other.main,group,1714,9.835025,7.98832,11.524738
+main_comparisons,C3.hub.main,group,1350,21.689076,19.817095,23.899508
+main_comparisons,C3.ratio.main,group,3064,2.205289,1.757597,2.920901
+main_comparisons,C2.main,group,628,14.105149,9.157405,17.745411
+main_comparisons,C2.region,group,628,-1.829209,-5.02168,0.41683
+main_comparisons,C2.institution,group,628,-15.934358,-18.188524,-12.910707
+main_comparisons,C1.main,site,1849,9.543591,8.094615,10.624093
+main_comparisons,C1.obs.main,site,1849,23.039481,21.575024,24.340055
+main_comparisons,C1.exp.main,site,1849,13.49589,,
+main_comparisons,C1.ratio.main,site,1849,1.707148,1.569462,1.805958
+main_comparisons,C3.main,site,3064,12.937867,10.153532,16.751294
+main_comparisons,C3.other.main,site,1714,8.171567,6.480443,9.736903
+main_comparisons,C3.hub.main,site,1350,21.109434,19.42653,23.308882
+main_comparisons,C3.ratio.main,site,3064,2.583278,2.033307,3.453724
+main_comparisons,C2.main,site,612,14.254589,8.328142,18.396138
+main_comparisons,C2.region,site,612,-1.694534,-5.449818,1.091838
+main_comparisons,C2.institution,site,612,-15.949124,-18.469822,-12.654257
+main_comparisons,C1.main,small groups,1884,10.592834,9.132952,11.607468
+main_comparisons,C1.obs.main,small groups,1884,24.469214,22.997496,25.749603
+main_comparisons,C1.exp.main,small groups,1884,13.87638,,
+main_comparisons,C1.ratio.main,small groups,1884,1.763372,1.630162,1.860176
+main_comparisons,C3.main,small groups,3064,11.854051,8.844751,15.652629
+main_comparisons,C3.other.main,small groups,1714,9.835025,7.98832,11.524738
+main_comparisons,C3.hub.main,small groups,1350,21.689076,19.817095,23.899508
+main_comparisons,C3.ratio.main,small groups,3064,2.205289,1.757597,2.920901
+main_comparisons,C2.main,small groups,628,14.105149,9.157405,17.745411
+main_comparisons,C2.region,small groups,628,-1.829209,-5.02168,0.41683
+main_comparisons,C2.institution,small groups,628,-15.934358,-18.188524,-12.910707
+main_comparisons,C1.second,identifier,346,10.002312,6.815159,12.986642
+main_comparisons,C1.obs.second,identifier,346,25.722543,22.816624,28.980905
+main_comparisons,C1.exp.second,identifier,346,15.720231,,
+main_comparisons,C1.ratio.second,identifier,346,1.63627,1.390114,1.880927
+main_comparisons,C3.second,identifier,617,6.558695,-0.097313,14.022215
+main_comparisons,C3.other.second,identifier,369,11.376703,7.861806,14.195258
+main_comparisons,C3.hub.second,identifier,248,17.935398,13.449007,23.399975
+main_comparisons,C3.ratio.second,identifier,617,1.576502,0.996278,2.477634
+main_comparisons,C1.second,group,342,9.725146,6.268404,12.994414
+main_comparisons,C1.obs.second,group,342,24.853801,21.766326,28.290928
+main_comparisons,C1.exp.second,group,342,15.128655,,
+main_comparisons,C1.ratio.second,group,342,1.64283,1.370514,1.915607
+main_comparisons,C3.second,group,617,7.959557,1.159642,16.403073
+main_comparisons,C3.other.second,group,369,9.975841,6.134676,12.88075
+main_comparisons,C3.hub.second,group,248,17.935398,13.449007,23.399975
+main_comparisons,C3.ratio.second,group,617,1.797883,1.112534,3.02741
+main_comparisons,C1.second,site,338,9.492604,6.254784,12.359867
+main_comparisons,C1.obs.second,site,338,23.964497,21.006742,26.80928
+main_comparisons,C1.exp.second,site,338,14.471893,,
+main_comparisons,C1.ratio.second,site,338,1.655934,1.390193,1.90508
+main_comparisons,C3.second,site,617,8.897892,2.263185,17.241249
+main_comparisons,C3.other.second,site,369,9.037506,5.012838,11.82134
+main_comparisons,C3.hub.second,site,248,17.935398,13.449007,23.399975
+main_comparisons,C3.ratio.second,site,617,1.984552,1.207245,3.577843
+main_comparisons,C1.second,small groups,342,9.725146,6.268404,12.994414
+main_comparisons,C1.obs.second,small groups,342,24.853801,21.766326,28.290928
+main_comparisons,C1.exp.second,small groups,342,15.128655,,
+main_comparisons,C1.ratio.second,small groups,342,1.64283,1.370514,1.915607
+main_comparisons,C3.second,small groups,617,7.959557,1.159642,16.403073
+main_comparisons,C3.other.second,small groups,369,9.975841,6.134676,12.88075
+main_comparisons,C3.hub.second,small groups,248,17.935398,13.449007,23.399975
+main_comparisons,C3.ratio.second,small groups,617,1.797883,1.112534,3.02741
+main_comparisons,C1.five_years,identifier,1530,11.347712,9.586364,12.864963
+main_comparisons,C1.obs.five_years,identifier,1530,26.27451,24.849171,27.461823
+main_comparisons,C1.exp.five_years,identifier,1530,14.926797,,
+main_comparisons,C1.ratio.five_years,identifier,1530,1.760224,1.602833,1.901626
+main_comparisons,C3.five_years,identifier,2650,9.528723,6.286285,14.128041
+main_comparisons,C3.other.five_years,identifier,1519,11.232331,8.692661,13.291488
+main_comparisons,C3.hub.five_years,identifier,1131,20.761055,18.865133,23.097576
+main_comparisons,C3.ratio.five_years,identifier,2650,1.84833,1.4763,2.525812
+main_comparisons,C1.five_years,group,1509,10.862293,9.319375,12.251585
+main_comparisons,C1.obs.five_years,group,1509,25.248509,23.908036,26.418902
+main_comparisons,C1.exp.five_years,group,1509,14.386216,,
+main_comparisons,C1.ratio.five_years,group,1509,1.755049,1.59772,1.89451
+main_comparisons,C3.five_years,group,2650,10.609937,7.822908,14.503715
+main_comparisons,C3.other.five_years,group,1519,9.951915,7.848436,11.721599
+main_comparisons,C3.hub.five_years,group,1131,20.561851,18.76326,22.539814
+main_comparisons,C3.ratio.five_years,group,2650,2.06612,1.6693,2.823884
+main_comparisons,C1.five_years,site,1482,10.012281,8.291766,11.447774
+main_comparisons,C1.obs.five_years,site,1482,23.954116,22.576832,25.228411
+main_comparisons,C1.exp.five_years,site,1482,13.941835,,
+main_comparisons,C1.ratio.five_years,site,1482,1.718147,1.559316,1.849281
+main_comparisons,C3.five_years,site,2650,11.445546,8.576841,15.698801
+main_comparisons,C3.other.five_years,site,1519,8.656834,6.439581,10.489678
+main_comparisons,C3.hub.five_years,site,1131,20.10238,18.355769,22.268679
+main_comparisons,C3.ratio.five_years,site,2650,2.32214,1.812466,3.261203
+main_comparisons,C1.five_years,small groups,1509,10.862293,9.319375,12.251585
+main_comparisons,C1.obs.five_years,small groups,1509,25.248509,23.908036,26.418902
+main_comparisons,C1.exp.five_years,small groups,1509,14.386216,,
+main_comparisons,C1.ratio.five_years,small groups,1509,1.755049,1.59772,1.89451
+main_comparisons,C3.five_years,small groups,2650,10.609937,7.822908,14.503715
+main_comparisons,C3.other.five_years,small groups,1519,9.951915,7.848436,11.721599
+main_comparisons,C3.hub.five_years,small groups,1131,20.561851,18.76326,22.539814
+main_comparisons,C3.ratio.five_years,small groups,2650,2.06612,1.6693,2.823884
+narrower_comparisons,nestpre.supply.restricted,identifier,883,6.61812,3.905617,8.765082
+narrower_comparisons,nestpre.supply.plain,identifier,883,9.237486,4.480379,12.235475
+narrower_comparisons,nestpre.noties.restricted,identifier,1510,2.29245,1.386874,3.142466
+narrower_comparisons,nestpre.noties.plain,identifier,1510,-5.796689,-6.906921,-4.554826
+narrower_comparisons,nestpre.noties_supply.restricted,identifier,664,0.891114,-0.156652,1.733497
+narrower_comparisons,nestpre.noties_supply.plain,identifier,664,-5.13253,-6.519434,-3.801299
+narrower_comparisons,nestpre.noties_supply_both.restricted,identifier,664,0.891114,-0.156652,1.733497
+narrower_comparisons,nestpre.noties_supply_both.plain,identifier,664,-5.13253,-6.519434,-3.801299
+narrower_comparisons,nestpre.octave.restricted,identifier,590,2.115932,0.988291,3.330254
+narrower_comparisons,nestpre.octave.plain,identifier,590,-4.242203,-5.281363,-2.987191
+narrower_comparisons,nestpre.octave_all.restricted,identifier,1051,1.16432,0.467491,2.157673
+narrower_comparisons,nestpre.octave_all.plain,identifier,1051,-5.377926,-7.038429,-3.959463
+narrower_comparisons,nestpre.octave_all_both.restricted,identifier,1051,1.16432,0.467491,2.157673
+narrower_comparisons,nestpre.octave_all_both.plain,identifier,1051,-5.377926,-7.038429,-3.959463
+narrower_comparisons,nestpre.supply.restricted,group,852,5.792371,3.226567,8.134518
+narrower_comparisons,nestpre.supply.plain,group,852,8.389906,4.056269,11.58879
+narrower_comparisons,nestpre.noties.restricted,group,1510,2.29245,1.386874,3.142466
+narrower_comparisons,nestpre.noties.plain,group,1510,-5.18543,-6.266988,-3.969364
+narrower_comparisons,nestpre.noties_supply.restricted,group,664,0.891114,-0.156652,1.733497
+narrower_comparisons,nestpre.noties_supply.plain,group,664,-4.43991,-5.858746,-2.942155
+narrower_comparisons,nestpre.noties_supply_both.restricted,group,664,0.891114,-0.156652,1.733497
+narrower_comparisons,nestpre.noties_supply_both.plain,group,664,-4.43991,-5.858746,-2.942155
+narrower_comparisons,nestpre.octave.restricted,group,590,2.115932,0.988291,3.330254
+narrower_comparisons,nestpre.octave.plain,group,590,-3.649661,-4.626497,-2.581504
+narrower_comparisons,nestpre.octave_all.restricted,group,1051,1.16432,0.467491,2.157673
+narrower_comparisons,nestpre.octave_all.plain,group,1051,-4.890105,-6.54694,-3.426358
+narrower_comparisons,nestpre.octave_all_both.restricted,group,1051,1.16432,0.467491,2.157673
+narrower_comparisons,nestpre.octave_all_both.plain,group,1051,-4.890105,-6.54694,-3.426358
+narrower_comparisons,nestpre.supply.restricted,site,826,4.794552,2.318711,6.967642
+narrower_comparisons,nestpre.supply.plain,site,826,7.152421,3.385331,10.098463
+narrower_comparisons,nestpre.noties.restricted,site,1505,2.118007,1.315858,3.005024
+narrower_comparisons,nestpre.noties.plain,site,1505,-5.042126,-6.0999,-3.80154
+narrower_comparisons,nestpre.noties_supply.restricted,site,659,0.652807,-0.449188,1.557289
+narrower_comparisons,nestpre.noties_supply.plain,site,659,-4.313809,-6.265845,-2.665117
+narrower_comparisons,nestpre.noties_supply_both.restricted,site,659,0.652807,-0.449188,1.557289
+narrower_comparisons,nestpre.noties_supply_both.plain,site,659,-4.313809,-6.265845,-2.665117
+narrower_comparisons,nestpre.octave.restricted,site,584,1.842808,0.846378,3.039216
+narrower_comparisons,nestpre.octave.plain,site,584,-3.604452,-5.155217,-2.267264
+narrower_comparisons,nestpre.octave_all.restricted,site,1044,1.029693,0.427431,1.933124
+narrower_comparisons,nestpre.octave_all.plain,site,1044,-4.878161,-6.326206,-3.429887
+narrower_comparisons,nestpre.octave_all_both.restricted,site,1044,1.029693,0.427431,1.933124
+narrower_comparisons,nestpre.octave_all_both.plain,site,1044,-4.878161,-6.326206,-3.429887
+narrower_comparisons,distance.10.main,site,1832,9.271124,7.824226,10.386076
+narrower_comparisons,distance.25.main,site,1769,8.417863,6.7502,9.577003
+narrower_comparisons,distance.50.main,site,1613,5.435028,4.135379,6.469627
+narrower_comparisons,distance.100.main,site,1410,0.922979,0.347155,1.355935
+narrower_comparisons,distance.50.second,site,299,6.532107,2.803809,9.275771
+narrower_comparisons,C1.by2009,identifier,1356,10.986283,8.974283,12.661194
+narrower_comparisons,C3.by2009,identifier,2164,10.646549,6.459715,16.001549
+narrower_comparisons,C2.by2009,identifier,456,13.466313,4.324433,19.61437
+narrower_comparisons,C1.by2009,group,1339,10.624645,8.74113,12.122231
+narrower_comparisons,C3.by2009,group,2164,11.718308,7.700435,16.709191
+narrower_comparisons,C2.by2009,group,449,13.756565,5.113831,20.296135
+narrower_comparisons,C1.by2009,site,1312,9.486585,7.790447,10.818231
+narrower_comparisons,C3.by2009,site,2164,12.919428,8.954499,18.050661
+narrower_comparisons,C2.by2009,site,435,12.7367,4.476579,19.053121
+narrower_comparisons,C1.by2009,small groups,1339,10.624645,8.74113,12.122231
+narrower_comparisons,C3.by2009,small groups,2164,11.718308,7.700435,16.709191
+narrower_comparisons,C2.by2009,small groups,449,13.756565,5.113831,20.296135
+number_of_institutions,institutions.median.hub.main,identifier,1357,9.0,,
+number_of_institutions,institutions.median.other.main,identifier,1729,2.0,,
+number_of_institutions,supply.C3.none.main,identifier,3064,10.697821,7.505903,14.995714
+number_of_institutions,supply.C3.number.main,identifier,3064,9.071691,4.910726,15.065387
+number_of_institutions,supply.C3.number_size.main,identifier,3064,9.665393,5.393751,16.099898
+number_of_institutions,supply.C3.expected.main,identifier,3064,9.009762,8.037253,10.358205
+number_of_institutions,supply.C3.beyond.main,identifier,3064,1.688058,-0.98327,4.96069
+number_of_institutions,supply.C3.none.main,group,3064,11.854051,8.844751,15.652629
+number_of_institutions,supply.C3.number.main,group,3064,8.293326,1.995855,16.363247
+number_of_institutions,supply.C3.number_size.main,group,3064,9.088237,3.23716,19.782373
+number_of_institutions,supply.C3.expected.main,group,3064,9.515373,8.686078,10.742952
+number_of_institutions,supply.C3.beyond.main,group,3064,2.338678,-0.391573,5.559905
+number_of_institutions,supply.C3.none.main,site,3064,12.937867,10.153532,16.751293
+number_of_institutions,supply.C3.number.main,site,3064,10.223333,3.488329,17.726998
+number_of_institutions,supply.C3.number_size.main,site,3064,10.628794,3.96362,19.251895
+number_of_institutions,supply.C3.expected.main,site,3064,9.88231,9.160562,10.888271
+number_of_institutions,supply.C3.beyond.main,site,3064,3.055557,0.490828,6.160216
+number_of_institutions,institutions.median.hub.second,identifier,248,9.0,,
+number_of_institutions,institutions.median.other.second,identifier,373,2.0,,
+number_of_institutions,supply.C3.none.second,identifier,617,6.558695,-0.097312,14.022215
+number_of_institutions,supply.C3.number.second,identifier,617,-4.297636,-16.99276,5.94165
+number_of_institutions,supply.C3.number_size.second,identifier,617,-1.981853,-16.859411,9.966437
+number_of_institutions,supply.C3.expected.second,identifier,617,9.315468,5.823468,13.727633
+number_of_institutions,supply.C3.beyond.second,identifier,617,-2.756773,-7.833114,2.023749
+number_of_institutions,supply.C3.none.second,group,617,7.959557,1.159643,16.403073
+number_of_institutions,supply.C3.number.second,group,617,-6.761859,-18.716279,4.457549
+number_of_institutions,supply.C3.number_size.second,group,617,-1.95259,-16.898348,14.312152
+number_of_institutions,supply.C3.expected.second,group,617,9.877845,6.345157,14.282132
+number_of_institutions,supply.C3.beyond.second,group,617,-1.918288,-6.971888,3.103951
+number_of_institutions,supply.C3.none.second,site,617,8.897892,2.263185,17.241247
+number_of_institutions,supply.C3.number.second,site,617,-7.388696,-18.537207,5.612273
+number_of_institutions,supply.C3.number_size.second,site,617,-2.000513,-11.389226,11.833283
+number_of_institutions,supply.C3.expected.second,site,617,10.274382,6.936078,14.580324
+number_of_institutions,supply.C3.beyond.second,site,617,-1.376491,-6.418268,3.722344
+orcid_job_histories,orcid.O,identifier,1500,-13.355569,-18.967247,-7.790425
+orcid_job_histories,orcid.A,identifier,1500,2.733689,-1.325672,7.077107
+orcid_job_histories,orcid.S,identifier,1500,-10.62188,-16.588482,-4.845081
+orcid_job_histories,orcid.q,identifier,959,-1.327787,-7.847914,5.584352
+orcid_job_histories,orcid.O,group,1500,-13.6245,-19.708228,-7.888893
+orcid_job_histories,orcid.A,group,1500,3.00262,-1.250921,7.390831
+orcid_job_histories,orcid.S,group,1500,-10.62188,-16.588482,-4.845081
+orcid_job_histories,orcid.q,group,941,-0.876586,-7.404472,5.819638
+orcid_job_histories,orcid.O,site,1500,-13.151883,-18.815855,-7.454678
+orcid_job_histories,orcid.A,site,1500,2.530003,-1.620874,6.739674
+orcid_job_histories,orcid.S,site,1500,-10.62188,-16.588482,-4.845081
+orcid_job_histories,orcid.q,site,928,-1.410645,-8.078463,5.233033
+published_from_home,former.back,,1162,24.096386,,
+published_from_home,former.others,,1924,0.0,,
+published_from_home,new.others,,1924,27.858628,,
+routes_and_excess,route.O.main,identifier,3086,37.653921,36.079075,39.990183
+routes_and_excess,route.A.main,identifier,3086,15.975373,14.953,16.799679
+routes_and_excess,route.D.main,identifier,3086,46.370706,44.4982,47.670909
+routes_and_excess,obs.S.main,identifier,3086,53.629294,52.329091,55.5018
+routes_and_excess,exp.S.main,identifier,3086,17.17818,16.371823,18.338242
+routes_and_excess,excess.S.main,identifier,3086,36.451113,34.922534,37.943626
+routes_and_excess,obs.O.main,identifier,3086,37.653921,36.079075,39.990183
+routes_and_excess,exp.O.main,identifier,3086,3.951194,3.400144,4.680825
+routes_and_excess,excess.O.main,identifier,3086,33.702727,32.231903,35.587406
+routes_and_excess,obs.A.main,identifier,3086,15.975373,14.953,16.799679
+routes_and_excess,exp.A.main,identifier,3086,13.226987,12.80961,13.748621
+routes_and_excess,excess.A.main,identifier,3086,2.748386,1.507729,3.606392
+routes_and_excess,share.all.main,identifier,3086,92.460076,90.079082,95.705097
+routes_and_excess,share.balanced.main,identifier,3064,92.209744,90.060499,95.290594
+routes_and_excess,share.field.main,identifier,3086,92.409389,89.913727,95.699029
+routes_and_excess,share.early.main,identifier,2050,94.298556,91.298527,97.704613
+routes_and_excess,route.O.early.main,identifier,2050,42.04878,39.805039,44.684354
+routes_and_excess,route.A.early.main,identifier,2050,15.463415,14.346389,16.615367
+routes_and_excess,route.D.early.main,identifier,2050,42.487805,40.480119,44.290873
+routes_and_excess,excess.S.early.main,identifier,2050,39.17142,36.492608,41.067833
+routes_and_excess,excess.O.early.main,identifier,2050,36.938083,34.659586,39.104575
+routes_and_excess,share.late.main,identifier,1036,88.25991,81.245585,94.872887
+routes_and_excess,route.O.late.main,identifier,1036,28.957529,26.397243,32.173841
+routes_and_excess,route.A.late.main,identifier,1036,16.988417,15.276017,18.626789
+routes_and_excess,route.D.late.main,identifier,1036,54.054054,51.130051,56.21613
+routes_and_excess,excess.S.late.main,identifier,1036,26.252262,24.083738,28.511788
+routes_and_excess,excess.O.late.main,identifier,1036,23.170223,21.350111,25.32152
+routes_and_excess,share.change.main,identifier,3086,-6.038645,-13.589428,0.604521
+routes_and_excess,route.O.main,group,3086,38.52884,36.974879,40.600819
+routes_and_excess,route.A.main,group,3086,15.100454,14.160734,15.984628
+routes_and_excess,route.D.main,group,3086,46.370706,44.4982,47.670909
+routes_and_excess,obs.S.main,group,3086,53.629294,52.329091,55.5018
+routes_and_excess,exp.S.main,group,3086,17.17818,16.371823,18.338242
+routes_and_excess,excess.S.main,group,3086,36.451113,34.922534,37.943626
+routes_and_excess,obs.O.main,group,3086,38.52884,36.974879,40.600819
+routes_and_excess,exp.O.main,group,3086,4.575529,4.042633,5.294235
+routes_and_excess,excess.O.main,group,3086,33.953311,32.495737,35.708132
+routes_and_excess,obs.A.main,group,3086,15.100454,14.160734,15.984628
+routes_and_excess,exp.A.main,group,3086,12.602651,12.160305,13.136099
+routes_and_excess,excess.A.main,group,3086,2.497802,1.365195,3.384089
+routes_and_excess,share.all.main,group,3086,93.147528,90.739065,96.240614
+routes_and_excess,share.balanced.main,group,3064,92.95997,90.836735,95.923633
+routes_and_excess,share.field.main,group,3086,93.054405,90.695628,96.251229
+routes_and_excess,share.early.main,group,2050,94.88157,92.150856,97.965311
+routes_and_excess,route.O.early.main,group,2050,42.878049,40.722933,45.413154
+routes_and_excess,route.A.early.main,group,2050,14.634146,13.557054,15.679393
+routes_and_excess,route.D.early.main,group,2050,42.487805,40.480119,44.290873
+routes_and_excess,excess.S.early.main,group,2050,39.17142,36.492608,41.067833
+routes_and_excess,excess.O.early.main,group,2050,37.166458,34.964269,39.305392
+routes_and_excess,share.late.main,group,1036,88.812576,82.694591,96.334535
+routes_and_excess,route.O.late.main,group,1036,29.92278,27.581915,33.107622
+routes_and_excess,route.A.late.main,group,1036,16.023166,14.124043,17.545236
+routes_and_excess,route.D.late.main,group,1036,54.054054,51.130051,56.21613
+routes_and_excess,excess.S.late.main,group,1036,26.252262,24.083738,28.511788
+routes_and_excess,excess.O.late.main,group,1036,23.31531,21.671286,25.303385
+routes_and_excess,share.change.main,group,3086,-6.068994,-13.056256,0.725421
+routes_and_excess,route.O.main,site,3086,39.662994,38.215598,41.528016
+routes_and_excess,route.A.main,site,3086,13.966299,13.112093,14.819048
+routes_and_excess,route.D.main,site,3086,46.370706,44.4982,47.670909
+routes_and_excess,obs.S.main,site,3086,53.629294,52.329091,55.5018
+routes_and_excess,exp.S.main,site,3086,17.17818,16.371823,18.338242
+routes_and_excess,excess.S.main,site,3086,36.451113,34.922534,37.943626
+routes_and_excess,obs.O.main,site,3086,39.662994,38.215598,41.528016
+routes_and_excess,exp.O.main,site,3086,5.185469,4.616218,5.936648
+routes_and_excess,excess.O.main,site,3086,34.477525,33.316363,35.963511
+routes_and_excess,obs.A.main,site,3086,13.966299,13.112093,14.819048
+routes_and_excess,exp.A.main,site,3086,11.992711,11.555638,12.539945
+routes_and_excess,excess.A.main,site,3086,1.973589,0.930712,2.756499
+routes_and_excess,share.all.main,site,3086,94.585656,92.533567,97.360699
+routes_and_excess,share.balanced.main,site,3064,94.389445,92.710411,96.851436
+routes_and_excess,share.field.main,site,3086,94.437606,92.332763,97.209061
+routes_and_excess,share.early.main,site,2050,96.113803,93.738698,98.960856
+routes_and_excess,route.O.early.main,site,2050,44.0,42.136324,46.387525
+routes_and_excess,route.A.early.main,site,2050,13.512195,12.515989,14.396628
+routes_and_excess,route.D.early.main,site,2050,42.487805,40.480119,44.290873
+routes_and_excess,excess.S.early.main,site,2050,39.17142,36.492608,41.067833
+routes_and_excess,excess.O.early.main,site,2050,37.649141,35.614673,39.641817
+routes_and_excess,share.late.main,site,1036,91.015896,84.077834,99.615324
+routes_and_excess,route.O.late.main,site,1036,31.081081,28.688614,34.544131
+routes_and_excess,route.A.late.main,site,1036,14.864865,12.787892,16.603591
+routes_and_excess,route.D.late.main,site,1036,54.054054,51.130051,56.21613
+routes_and_excess,excess.S.late.main,site,1036,26.252262,24.083738,28.511788
+routes_and_excess,excess.O.late.main,site,1036,23.893732,22.193555,25.940944
+routes_and_excess,share.change.main,site,3086,-5.097907,-13.1797,3.231956
+routes_and_excess,route.O.main,small groups,3086,38.52884,36.974879,40.600819
+routes_and_excess,route.A.main,small groups,3086,15.100454,14.160734,15.984628
+routes_and_excess,route.D.main,small groups,3086,46.370706,44.4982,47.670909
+routes_and_excess,obs.S.main,small groups,3086,53.629294,52.329091,55.5018
+routes_and_excess,exp.S.main,small groups,3086,17.17818,16.371823,18.338242
+routes_and_excess,excess.S.main,small groups,3086,36.451113,34.922534,37.943626
+routes_and_excess,obs.O.main,small groups,3086,38.52884,36.974879,40.600819
+routes_and_excess,exp.O.main,small groups,3086,4.575529,4.042633,5.294235
+routes_and_excess,excess.O.main,small groups,3086,33.953311,32.495737,35.708132
+routes_and_excess,obs.A.main,small groups,3086,15.100454,14.160734,15.984628
+routes_and_excess,exp.A.main,small groups,3086,12.602651,12.160305,13.136099
+routes_and_excess,excess.A.main,small groups,3086,2.497802,1.365195,3.384089
+routes_and_excess,share.all.main,small groups,3086,93.147528,90.739065,96.240614
+routes_and_excess,share.balanced.main,small groups,3064,92.95997,90.836735,95.923633
+routes_and_excess,share.field.main,small groups,3086,93.054405,90.695628,96.251229
+routes_and_excess,share.early.main,small groups,2050,94.88157,92.150856,97.965311
+routes_and_excess,route.O.early.main,small groups,2050,42.878049,40.722933,45.413154
+routes_and_excess,route.A.early.main,small groups,2050,14.634146,13.557054,15.679393
+routes_and_excess,route.D.early.main,small groups,2050,42.487805,40.480119,44.290873
+routes_and_excess,excess.S.early.main,small groups,2050,39.17142,36.492608,41.067833
+routes_and_excess,excess.O.early.main,small groups,2050,37.166458,34.964269,39.305392
+routes_and_excess,share.late.main,small groups,1036,88.812576,82.694591,96.334535
+routes_and_excess,route.O.late.main,small groups,1036,29.92278,27.581915,33.107622
+routes_and_excess,route.A.late.main,small groups,1036,16.023166,14.124043,17.545236
+routes_and_excess,route.D.late.main,small groups,1036,54.054054,51.130051,56.21613
+routes_and_excess,excess.S.late.main,small groups,1036,26.252262,24.083738,28.511788
+routes_and_excess,excess.O.late.main,small groups,1036,23.31531,21.671286,25.303385
+routes_and_excess,share.change.main,small groups,3086,-6.068994,-13.056256,0.725421
+routes_and_excess,route.O.second,identifier,621,42.995169,39.776883,45.916283
+routes_and_excess,route.A.second,identifier,621,14.331723,12.804152,15.955952
+routes_and_excess,route.D.second,identifier,621,42.673108,39.316611,46.044428
+routes_and_excess,obs.S.second,identifier,621,57.326892,53.955572,60.683389
+routes_and_excess,exp.S.second,identifier,621,17.49224,15.402528,20.722423
+routes_and_excess,excess.S.second,identifier,621,39.834652,35.308656,43.493168
+routes_and_excess,obs.O.second,identifier,621,42.995169,39.776883,45.916283
+routes_and_excess,exp.O.second,identifier,621,5.149203,4.251499,6.420121
+routes_and_excess,excess.O.second,identifier,621,37.845966,34.659303,40.518408
+routes_and_excess,obs.A.second,identifier,621,14.331723,12.804152,15.955952
+routes_and_excess,exp.A.second,identifier,621,12.343037,10.596999,14.616822
+routes_and_excess,excess.A.second,identifier,621,1.988686,-1.026388,4.665616
+routes_and_excess,share.all.second,identifier,621,95.007648,88.821715,102.484005
+routes_and_excess,share.balanced.second,identifier,617,95.890102,88.843971,102.368621
+routes_and_excess,share.field.second,identifier,621,94.996241,88.574069,102.73844
+routes_and_excess,route.O.second,group,621,43.639291,40.081418,46.745697
+routes_and_excess,route.A.second,group,621,13.687601,11.938919,15.4863
+routes_and_excess,route.D.second,group,621,42.673108,39.316611,46.044428
+routes_and_excess,obs.S.second,group,621,57.326892,53.955572,60.683389
+routes_and_excess,exp.S.second,group,621,17.49224,15.402528,20.722423
+routes_and_excess,excess.S.second,group,621,39.834652,35.308656,43.493168
+routes_and_excess,obs.O.second,group,621,43.639291,40.081418,46.745697
+routes_and_excess,exp.O.second,group,621,5.867039,5.032,7.08886
+routes_and_excess,excess.O.second,group,621,37.772253,34.35394,40.589596
+routes_and_excess,obs.A.second,group,621,13.687601,11.938919,15.4863
+routes_and_excess,exp.A.second,group,621,11.625202,9.81981,13.925802
+routes_and_excess,excess.A.second,group,621,2.062399,-1.162604,4.742388
+routes_and_excess,share.all.second,group,621,94.8226,88.472797,102.859344
+routes_and_excess,share.balanced.second,group,617,96.103467,88.750884,103.649563
+routes_and_excess,share.field.second,group,621,94.510349,87.701707,103.191886
+routes_and_excess,route.O.second,site,621,44.122383,40.917719,47.15839
+routes_and_excess,route.A.second,site,621,13.204509,11.678617,14.657624
+routes_and_excess,route.D.second,site,621,42.673108,39.316611,46.044428
+routes_and_excess,obs.S.second,site,621,57.326892,53.955572,60.683389
+routes_and_excess,exp.S.second,site,621,17.49224,15.402528,20.722423
+routes_and_excess,excess.S.second,site,621,39.834652,35.308656,43.493168
+routes_and_excess,obs.O.second,site,621,44.122383,40.917719,47.15839
+routes_and_excess,exp.O.second,site,621,6.423625,5.516201,7.742137
+routes_and_excess,excess.O.second,site,621,37.698758,34.871369,40.129212
+routes_and_excess,obs.A.second,site,621,13.204509,11.678617,14.657624
+routes_and_excess,exp.A.second,site,621,11.068615,9.370772,13.270897
+routes_and_excess,excess.A.second,site,621,2.135894,-1.127181,4.693754
+routes_and_excess,share.all.second,site,621,94.6381,89.04493,102.965638
+routes_and_excess,share.balanced.second,site,617,95.878789,88.50632,103.178652
+routes_and_excess,share.field.second,site,621,94.449135,88.294417,103.378156
+routes_and_excess,route.O.second,small groups,621,43.639291,40.081418,46.745697
+routes_and_excess,route.A.second,small groups,621,13.687601,11.938919,15.4863
+routes_and_excess,route.D.second,small groups,621,42.673108,39.316611,46.044428
+routes_and_excess,obs.S.second,small groups,621,57.326892,53.955572,60.683389
+routes_and_excess,exp.S.second,small groups,621,17.49224,15.402528,20.722423
+routes_and_excess,excess.S.second,small groups,621,39.834652,35.308656,43.493168
+routes_and_excess,obs.O.second,small groups,621,43.639291,40.081418,46.745697
+routes_and_excess,exp.O.second,small groups,621,5.867039,5.032,7.08886
+routes_and_excess,excess.O.second,small groups,621,37.772253,34.35394,40.589596
+routes_and_excess,obs.A.second,small groups,621,13.687601,11.938919,15.4863
+routes_and_excess,exp.A.second,small groups,621,11.625202,9.81981,13.925802
+routes_and_excess,excess.A.second,small groups,621,2.062399,-1.162604,4.742388
+routes_and_excess,share.all.second,small groups,621,94.8226,88.472797,102.859344
+routes_and_excess,share.balanced.second,small groups,617,96.103467,88.750884,103.649563
+routes_and_excess,share.field.second,small groups,621,94.510349,87.701707,103.191886
+routes_and_excess,route.O.five_years,identifier,2671,42.268813,40.424995,44.5899
+routes_and_excess,route.A.five_years,identifier,2671,15.2003,14.215627,16.146752
+routes_and_excess,route.D.five_years,identifier,2671,42.530887,40.826599,44.088442
+routes_and_excess,obs.S.five_years,identifier,2671,57.469113,55.911558,59.173401
+routes_and_excess,exp.S.five_years,identifier,2671,17.448022,16.310982,19.122871
+routes_and_excess,excess.S.five_years,identifier,2671,40.021091,37.429115,41.680723
+routes_and_excess,obs.O.five_years,identifier,2671,42.268813,40.424995,44.5899
+routes_and_excess,exp.O.five_years,identifier,2671,4.430841,3.805418,5.313762
+routes_and_excess,excess.O.five_years,identifier,2671,37.837973,36.057527,39.61676
+routes_and_excess,obs.A.five_years,identifier,2671,15.2003,14.215627,16.146752
+routes_and_excess,exp.A.five_years,identifier,2671,13.017182,12.367755,13.961166
+routes_and_excess,excess.A.five_years,identifier,2671,2.183118,0.426479,3.570018
+routes_and_excess,share.all.five_years,identifier,2671,94.545081,91.1821,98.927857
+routes_and_excess,share.balanced.five_years,identifier,2650,94.001489,90.510884,98.201649
+routes_and_excess,share.field.five_years,identifier,2671,94.588944,91.533008,98.4157
+routes_and_excess,route.O.five_years,group,2671,43.055036,41.307178,45.260086
+routes_and_excess,route.A.five_years,group,2671,14.414077,13.530509,15.279183
+routes_and_excess,route.D.five_years,group,2671,42.530887,40.826599,44.088442
+routes_and_excess,obs.S.five_years,group,2671,57.469113,55.911558,59.173401
+routes_and_excess,exp.S.five_years,group,2671,17.448022,16.310982,19.122871
+routes_and_excess,excess.S.five_years,group,2671,40.021091,37.429115,41.680723
+routes_and_excess,obs.O.five_years,group,2671,43.055036,41.307178,45.260086
+routes_and_excess,exp.O.five_years,group,2671,5.085233,4.498688,5.952397
+routes_and_excess,excess.O.five_years,group,2671,37.969802,36.216547,39.717348
+routes_and_excess,obs.A.five_years,group,2671,14.414077,13.530509,15.279183
+routes_and_excess,exp.A.five_years,group,2671,12.362789,11.68282,13.344733
+routes_and_excess,excess.A.five_years,group,2671,2.051288,0.382925,3.342196
+routes_and_excess,share.all.five_years,group,2671,94.874481,91.71924,99.008688
+routes_and_excess,share.balanced.five_years,group,2650,94.372013,91.195431,98.412583
+routes_and_excess,share.field.five_years,group,2671,94.791282,91.817583,98.692838
+routes_and_excess,route.O.five_years,site,2671,44.028454,42.567504,46.007695
+routes_and_excess,route.A.five_years,site,2671,13.440659,12.657444,14.181214
+routes_and_excess,route.D.five_years,site,2671,42.530887,40.826599,44.088442
+routes_and_excess,obs.S.five_years,site,2671,57.469113,55.911558,59.173401
+routes_and_excess,exp.S.five_years,site,2671,17.448022,16.310982,19.122871
+routes_and_excess,excess.S.five_years,site,2671,40.021091,37.429115,41.680723
+routes_and_excess,obs.O.five_years,site,2671,44.028454,42.567504,46.007695
+routes_and_excess,exp.O.five_years,site,2671,5.673095,5.071458,6.538255
+routes_and_excess,excess.O.five_years,site,2671,38.355359,36.816635,39.819745
+routes_and_excess,obs.A.five_years,site,2671,13.440659,12.657444,14.181214
+routes_and_excess,exp.A.five_years,site,2671,11.774927,11.113265,12.735369
+routes_and_excess,excess.A.five_years,site,2671,1.665732,0.073851,2.860443
+routes_and_excess,share.all.five_years,site,2671,95.837865,93.021806,99.811745
+routes_and_excess,share.balanced.five_years,site,2650,95.186252,92.315793,98.699963
+routes_and_excess,share.field.five_years,site,2671,95.674875,93.095437,99.202611
+routes_and_excess,route.O.five_years,small groups,2671,43.055036,41.307178,45.260086
+routes_and_excess,route.A.five_years,small groups,2671,14.414077,13.530509,15.279183
+routes_and_excess,route.D.five_years,small groups,2671,42.530887,40.826599,44.088442
+routes_and_excess,obs.S.five_years,small groups,2671,57.469113,55.911558,59.173401
+routes_and_excess,exp.S.five_years,small groups,2671,17.448022,16.310982,19.122871
+routes_and_excess,excess.S.five_years,small groups,2671,40.021091,37.429115,41.680723
+routes_and_excess,obs.O.five_years,small groups,2671,43.055036,41.307178,45.260086
+routes_and_excess,exp.O.five_years,small groups,2671,5.085233,4.498688,5.952397
+routes_and_excess,excess.O.five_years,small groups,2671,37.969802,36.216547,39.717348
+routes_and_excess,obs.A.five_years,small groups,2671,14.414077,13.530509,15.279183
+routes_and_excess,exp.A.five_years,small groups,2671,12.362789,11.68282,13.344733
+routes_and_excess,excess.A.five_years,small groups,2671,2.051288,0.382925,3.342196
+routes_and_excess,share.all.five_years,small groups,2671,94.874481,91.71924,99.008688
+routes_and_excess,share.balanced.five_years,small groups,2650,94.372013,91.195431,98.412583
+routes_and_excess,share.field.five_years,small groups,2671,94.791282,91.817583,98.692838
+sample_numbers,movers.all,,9000,9000.0,,
+sample_numbers,movers.main,,6975,6975.0,,
+sample_numbers,movers.known_region,,6975,6519.0,,
+sample_numbers,returned,,6975,3514.0,,
+sample_numbers,hosts.movers,,9000,3.0,,
+sample_numbers,hosts.main,,3086,3.0,,
+sample_numbers,host.GB,,3086,35.418017,,
+sample_numbers,host.SG,,3086,32.825664,,
+sample_numbers,host.HK,,3086,31.756319,,
+sample_numbers,age.median,,3086,13.0,,
+sample_numbers,age.le10,,3086,35.482826,,
+sample_numbers,k.median,,3086,4.0,,
+sample_numbers,hub.main,,3086,1357.0,,
+sample_numbers,sample.early,,3086,2050.0,,
+sample_numbers,second,,621,621.0,,
+sample_numbers,second.returned,,2025,705.0,,
+sample_numbers,home_years_apart.main,,3086,0.0,,
+sample_numbers,home_years_apart.movers,,9000,0.0,,
+sample_numbers,group.inside,,493,5.476673,,
+sample_numbers,institutions.shared_point,,648,29.62963,,
+sample_numbers,region.known,,3514,87.820148,,
+sample_numbers,region.old_institution.known,,3086,37.653921,,
+sample_numbers,region.old_institution.unknown,,428,36.214953,,
+sample_numbers,region.known.AT,,575,88.347826,,
+sample_numbers,region.known.AU,,493,87.829615,,
+sample_numbers,region.known.BR,,412,86.650485,,
+sample_numbers,region.known.CA,,422,86.729858,,
+sample_numbers,region.known.CH,,364,86.263736,,
+sample_numbers,region.known.CN,,288,85.069444,,
+sample_numbers,region.known.DE,,251,92.430279,,
+sample_numbers,region.known.ES,,254,90.551181,,
+sample_numbers,region.known.FI,,178,84.269663,,
+sample_numbers,region.known.FR,,137,89.781022,,
+sample_numbers,region.known.GR,,105,91.428571,,
+sample_numbers,region.known.IL,,35,91.428571,,
+sample_numbers,papers.no_institution,,18441,0.0,,
+time_since_departure,time.O.cell,identifier,3068,-13.165792,-17.146507,-8.436165
+time_since_departure,time.q.cell,identifier,1895,-2.187429,-4.25953,0.398928
+time_since_departure,time.O.entry_year,identifier,3031,-13.62415,-18.202598,-8.855122
+time_since_departure,time.q.entry_year,identifier,1857,-0.63958,-3.144022,2.4161
+time_since_departure,time.O.entry_year_and_domain,identifier,2538,-15.226382,-19.820055,-10.499279
+time_since_departure,time.q.entry_year_and_domain,identifier,1393,-0.041357,-3.082415,4.31515
+time_since_departure,time.O.return_year,identifier,2537,-12.415725,-16.200041,-8.773101
+time_since_departure,time.q.return_year,identifier,1521,-3.372785,-7.288664,1.086153
+time_since_departure,time.O.return_year_and_domain,identifier,2073,-12.614027,-16.149177,-9.181618
+time_since_departure,time.q.return_year_and_domain,identifier,1130,-3.687941,-9.416519,1.872973
+time_since_departure,time.O.no_isolated_year,identifier,3068,-13.165792,-17.146507,-8.436165
+time_since_departure,time.T1,identifier,155,-12.770263,-16.970339,-9.358149
+time_since_departure,time.O.cell,group,3068,-12.977461,-16.89221,-8.080108
+time_since_departure,time.q.cell,group,1868,-2.264897,-4.715099,0.53026
+time_since_departure,time.O.entry_year,group,3031,-13.551743,-18.317391,-8.279456
+time_since_departure,time.q.entry_year,group,1830,-0.491848,-3.237858,3.16911
+time_since_departure,time.O.entry_year_and_domain,group,2538,-15.283281,-20.175435,-10.012782
+time_since_departure,time.q.entry_year_and_domain,group,1364,0.489361,-2.95659,5.28573
+time_since_departure,time.O.return_year,group,2537,-12.14648,-15.564427,-8.862637
+time_since_departure,time.q.return_year,group,1495,-3.563915,-7.707381,0.846336
+time_since_departure,time.O.return_year_and_domain,group,2073,-12.48594,-15.819063,-9.341889
+time_since_departure,time.q.return_year_and_domain,group,1113,-3.648721,-9.131802,1.902219
+time_since_departure,time.O.no_isolated_year,group,3068,-12.977461,-16.89221,-8.080108
+time_since_departure,time.T1,group,155,-11.992709,-15.029191,-7.757492
+time_since_departure,time.O.cell,site,3068,-12.917625,-16.835275,-8.056324
+time_since_departure,time.q.cell,site,1834,-2.221759,-5.193436,1.193016
+time_since_departure,time.O.entry_year,site,3031,-13.191859,-18.051469,-7.60187
+time_since_departure,time.q.entry_year,site,1786,-0.929385,-3.916223,3.004668
+time_since_departure,time.O.entry_year_and_domain,site,2538,-14.731184,-19.937201,-9.033875
+time_since_departure,time.q.entry_year_and_domain,site,1329,-0.388397,-4.107453,4.875398
+time_since_departure,time.O.return_year,site,2537,-11.954429,-15.140849,-8.922191
+time_since_departure,time.q.return_year,site,1466,-3.50066,-7.837889,1.119498
+time_since_departure,time.O.return_year_and_domain,site,2073,-12.019806,-14.739383,-8.785927
+time_since_departure,time.q.return_year_and_domain,site,1075,-3.302839,-9.343551,1.602934
+time_since_departure,time.O.no_isolated_year,site,3068,-12.917625,-16.835275,-8.056324
+time_since_departure,time.T1,site,155,-12.52207,-18.061115,-5.610004
+time_since_departure,time.O.cell,small groups,3068,-12.977461,-16.89221,-8.080108
+time_since_departure,time.q.cell,small groups,1868,-2.264897,-4.715099,0.53026
+time_since_departure,time.O.entry_year,small groups,3031,-13.551743,-18.317391,-8.279456
+time_since_departure,time.q.entry_year,small groups,1830,-0.491848,-3.237858,3.16911
+time_since_departure,time.O.entry_year_and_domain,small groups,2538,-15.283281,-20.175435,-10.012782
+time_since_departure,time.q.entry_year_and_domain,small groups,1364,0.489361,-2.95659,5.28573
+time_since_departure,time.O.return_year,small groups,2537,-12.14648,-15.564427,-8.862637
+time_since_departure,time.q.return_year,small groups,1495,-3.563915,-7.707381,0.846336
+time_since_departure,time.O.return_year_and_domain,small groups,2073,-12.48594,-15.819063,-9.341889
+time_since_departure,time.q.return_year_and_domain,small groups,1113,-3.648721,-9.131802,1.902219
+time_since_departure,time.O.no_isolated_year,small groups,3068,-12.977461,-16.89221,-8.080108
+time_since_departure,time.T1,small groups,155,-11.992709,-15.029191,-7.757492
+time_since_departure,time.O.all_confirmed,identifier,3504,-11.909594,-16.55614,-7.448979
+time_since_departure,time.O.all_confirmed,group,3504,-11.489667,-15.715377,-6.924565
