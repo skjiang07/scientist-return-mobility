@@ -1,4 +1,349 @@
 table,id,rule,n,value,lo,hi
+clean_break,route.O | all,identifier,3086,37.653921,36.079075,39.990183
+clean_break,route.A | all,identifier,3086,15.975373,14.953,16.799679
+clean_break,route.D | all,identifier,3086,46.370706,44.4982,47.670909
+clean_break,obs.S | all,identifier,3086,53.629294,52.329091,55.5018
+clean_break,exp.S | all,identifier,3086,17.17818,16.371823,18.338242
+clean_break,excess.S | all,identifier,3086,36.451113,34.922534,37.943626
+clean_break,exp.O | all,identifier,3086,3.951194,3.400144,4.680825
+clean_break,excess.O | all,identifier,3086,33.702727,32.231903,35.587406
+clean_break,excess.A | all,identifier,3086,2.748386,1.507729,3.606392
+clean_break,share | all,identifier,3086,92.460076,90.079082,95.705097
+clean_break,C1 | all,identifier,1911,11.150392,9.631485,12.167675
+clean_break,C1.obs | all,identifier,1911,25.536368,24.151127,26.648415
+clean_break,C1.exp | all,identifier,1911,14.385976,,
+clean_break,C1.ratio | all,identifier,1911,1.775088,1.642367,1.874025
+clean_break,route.O | all,group,3086,38.52884,36.974879,40.600819
+clean_break,route.A | all,group,3086,15.100454,14.160734,15.984628
+clean_break,route.D | all,group,3086,46.370706,44.4982,47.670909
+clean_break,obs.S | all,group,3086,53.629294,52.329091,55.5018
+clean_break,exp.S | all,group,3086,17.17818,16.371823,18.338242
+clean_break,excess.S | all,group,3086,36.451113,34.922534,37.943626
+clean_break,exp.O | all,group,3086,4.575529,4.042633,5.294235
+clean_break,excess.O | all,group,3086,33.953311,32.495737,35.708132
+clean_break,excess.A | all,group,3086,2.497802,1.365195,3.384089
+clean_break,share | all,group,3086,93.147528,90.739065,96.240614
+clean_break,C1 | all,group,1884,10.592834,9.132952,11.607468
+clean_break,C1.obs | all,group,1884,24.469214,22.997496,25.749603
+clean_break,C1.exp | all,group,1884,13.87638,,
+clean_break,C1.ratio | all,group,1884,1.763372,1.630162,1.860176
+clean_break,route.O | all,site,3086,39.662994,38.215598,41.528016
+clean_break,route.A | all,site,3086,13.966299,13.112093,14.819048
+clean_break,route.D | all,site,3086,46.370706,44.4982,47.670909
+clean_break,obs.S | all,site,3086,53.629294,52.329091,55.5018
+clean_break,exp.S | all,site,3086,17.17818,16.371823,18.338242
+clean_break,excess.S | all,site,3086,36.451113,34.922534,37.943626
+clean_break,exp.O | all,site,3086,5.185469,4.616218,5.936648
+clean_break,excess.O | all,site,3086,34.477525,33.316363,35.963511
+clean_break,excess.A | all,site,3086,1.973589,0.930712,2.756499
+clean_break,share | all,site,3086,94.585656,92.533567,97.360699
+clean_break,C1 | all,site,1849,9.543591,8.094615,10.624093
+clean_break,C1.obs | all,site,1849,23.039481,21.575024,24.340055
+clean_break,C1.exp | all,site,1849,13.49589,,
+clean_break,C1.ratio | all,site,1849,1.707148,1.569462,1.805958
+clean_break,"route.O | no affiliation in the origin country, B to L-2",identifier,2270,38.854626,36.893917,41.910943
+clean_break,"route.A | no affiliation in the origin country, B to L-2",identifier,2270,16.343612,15.57791,17.104095
+clean_break,"route.D | no affiliation in the origin country, B to L-2",identifier,2270,44.801762,42.309883,46.629676
+clean_break,"obs.S | no affiliation in the origin country, B to L-2",identifier,2270,55.198238,53.370324,57.690117
+clean_break,"exp.S | no affiliation in the origin country, B to L-2",identifier,2270,17.656679,16.454268,19.373839
+clean_break,"excess.S | no affiliation in the origin country, B to L-2",identifier,2270,37.541558,35.555788,39.471255
+clean_break,"exp.O | no affiliation in the origin country, B to L-2",identifier,2270,4.605868,3.827466,5.648227
+clean_break,"excess.O | no affiliation in the origin country, B to L-2",identifier,2270,34.248758,32.283753,36.482635
+clean_break,"excess.A | no affiliation in the origin country, B to L-2",identifier,2270,3.2928,2.15375,4.245271
+clean_break,"share | no affiliation in the origin country, B to L-2",identifier,2270,91.228919,88.663633,94.253599
+clean_break,"C1 | no affiliation in the origin country, B to L-2",identifier,1371,11.966156,10.479546,13.212603
+clean_break,"C1.obs | no affiliation in the origin country, B to L-2",identifier,1371,26.695842,25.475071,28.031451
+clean_break,"C1.exp | no affiliation in the origin country, B to L-2",identifier,1371,14.729686,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-2",identifier,1371,1.812384,1.64759,1.93243
+clean_break,"route.O | not no affiliation in the origin country, B to L-2",identifier,816,34.313725,30.537551,39.250372
+clean_break,"route.A | not no affiliation in the origin country, B to L-2",identifier,816,14.95098,11.241775,18.154055
+clean_break,"route.D | not no affiliation in the origin country, B to L-2",identifier,816,50.735294,48.257989,53.074164
+clean_break,"obs.S | not no affiliation in the origin country, B to L-2",identifier,816,49.264706,46.925836,51.742011
+clean_break,"exp.S | not no affiliation in the origin country, B to L-2",identifier,816,21.089739,19.75953,22.925896
+clean_break,"excess.S | not no affiliation in the origin country, B to L-2",identifier,816,28.174967,24.934759,30.900555
+clean_break,"exp.O | not no affiliation in the origin country, B to L-2",identifier,816,7.10563,5.483635,9.360029
+clean_break,"excess.O | not no affiliation in the origin country, B to L-2",identifier,816,27.208095,24.189142,30.41068
+clean_break,"excess.A | not no affiliation in the origin country, B to L-2",identifier,816,0.966872,-1.535192,3.105839
+clean_break,"share | not no affiliation in the origin country, B to L-2",identifier,816,96.56833,88.973687,105.45039
+clean_break,"C1 | not no affiliation in the origin country, B to L-2",identifier,485,7.301856,3.947182,10.417836
+clean_break,"C1.obs | not no affiliation in the origin country, B to L-2",identifier,485,22.886598,18.187099,27.357356
+clean_break,"C1.exp | not no affiliation in the origin country, B to L-2",identifier,485,15.584742,,
+clean_break,"C1.ratio | not no affiliation in the origin country, B to L-2",identifier,485,1.468526,1.272028,1.630604
+clean_break,"share.difference | no affiliation in the origin country, B to L-2",identifier,3086,-5.33941,-15.053941,3.424046
+clean_break,"route.O | no affiliation in the origin country, B to L-2",group,2270,39.823789,38.040599,42.479284
+clean_break,"route.A | no affiliation in the origin country, B to L-2",group,2270,15.374449,14.846737,15.945102
+clean_break,"route.D | no affiliation in the origin country, B to L-2",group,2270,44.801762,42.309883,46.629676
+clean_break,"obs.S | no affiliation in the origin country, B to L-2",group,2270,55.198238,53.370324,57.690117
+clean_break,"exp.S | no affiliation in the origin country, B to L-2",group,2270,17.656679,16.454268,19.373839
+clean_break,"excess.S | no affiliation in the origin country, B to L-2",group,2270,37.541558,35.555788,39.471255
+clean_break,"exp.O | no affiliation in the origin country, B to L-2",group,2270,5.218386,4.476112,6.256016
+clean_break,"excess.O | no affiliation in the origin country, B to L-2",group,2270,34.605402,32.84658,36.663646
+clean_break,"excess.A | no affiliation in the origin country, B to L-2",group,2270,2.936156,1.999828,3.706532
+clean_break,"share | no affiliation in the origin country, B to L-2",group,2270,92.178918,90.251118,94.751874
+clean_break,"C1 | no affiliation in the origin country, B to L-2",group,1349,11.237435,9.864018,12.370331
+clean_break,"C1.obs | no affiliation in the origin country, B to L-2",group,1349,25.500371,24.331023,26.863542
+clean_break,"C1.exp | no affiliation in the origin country, B to L-2",group,1349,14.262936,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-2",group,1349,1.787877,1.625848,1.909715
+clean_break,"route.O | not no affiliation in the origin country, B to L-2",group,816,34.926471,31.254578,39.259601
+clean_break,"route.A | not no affiliation in the origin country, B to L-2",group,816,14.338235,11.050437,17.809778
+clean_break,"route.D | not no affiliation in the origin country, B to L-2",group,816,50.735294,48.257989,53.074164
+clean_break,"obs.S | not no affiliation in the origin country, B to L-2",group,816,49.264706,46.925836,51.742011
+clean_break,"exp.S | not no affiliation in the origin country, B to L-2",group,816,21.089739,19.75953,22.925896
+clean_break,"excess.S | not no affiliation in the origin country, B to L-2",group,816,28.174967,24.934759,30.900555
+clean_break,"exp.O | not no affiliation in the origin country, B to L-2",group,816,7.802391,6.161102,9.955381
+clean_break,"excess.O | not no affiliation in the origin country, B to L-2",group,816,27.12408,24.115165,29.999453
+clean_break,"excess.A | not no affiliation in the origin country, B to L-2",group,816,1.050887,-1.232508,3.5997
+clean_break,"share | not no affiliation in the origin country, B to L-2",group,816,96.270138,87.531516,104.545671
+clean_break,"C1 | not no affiliation in the origin country, B to L-2",group,479,7.319415,4.468658,10.668746
+clean_break,"C1.obs | not no affiliation in the origin country, B to L-2",group,479,22.338205,17.569469,27.16366
+clean_break,"C1.exp | not no affiliation in the origin country, B to L-2",group,479,15.018789,,
+clean_break,"C1.ratio | not no affiliation in the origin country, B to L-2",group,479,1.487351,1.309207,1.663488
+clean_break,"share.difference | no affiliation in the origin country, B to L-2",group,3086,-4.091221,-12.678589,5.407458
+clean_break,"route.O | no affiliation in the origin country, B to L-2",site,2270,40.881057,39.139561,43.402512
+clean_break,"route.A | no affiliation in the origin country, B to L-2",site,2270,14.317181,13.849831,14.788485
+clean_break,"route.D | no affiliation in the origin country, B to L-2",site,2270,44.801762,42.309883,46.629676
+clean_break,"obs.S | no affiliation in the origin country, B to L-2",site,2270,55.198238,53.370324,57.690117
+clean_break,"exp.S | no affiliation in the origin country, B to L-2",site,2270,17.656679,16.454268,19.373839
+clean_break,"excess.S | no affiliation in the origin country, B to L-2",site,2270,37.541558,35.555788,39.471255
+clean_break,"exp.O | no affiliation in the origin country, B to L-2",site,2270,5.815146,5.020852,6.894186
+clean_break,"excess.O | no affiliation in the origin country, B to L-2",site,2270,35.065911,33.412184,37.048633
+clean_break,"excess.A | no affiliation in the origin country, B to L-2",site,2270,2.475647,1.58038,3.202118
+clean_break,"share | no affiliation in the origin country, B to L-2",site,2270,93.405583,91.579033,95.6797
+clean_break,"C1 | no affiliation in the origin country, B to L-2",site,1324,10.266616,8.967188,11.361709
+clean_break,"C1.obs | no affiliation in the origin country, B to L-2",site,1324,24.169184,23.000468,25.54964
+clean_break,"C1.exp | no affiliation in the origin country, B to L-2",site,1324,13.902568,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-2",site,1324,1.738469,1.582678,1.858137
+clean_break,"route.O | not no affiliation in the origin country, B to L-2",site,816,36.27451,32.927506,40.531495
+clean_break,"route.A | not no affiliation in the origin country, B to L-2",site,816,12.990196,9.891064,16.183554
+clean_break,"route.D | not no affiliation in the origin country, B to L-2",site,816,50.735294,48.257989,53.074164
+clean_break,"obs.S | not no affiliation in the origin country, B to L-2",site,816,49.264706,46.925836,51.742011
+clean_break,"exp.S | not no affiliation in the origin country, B to L-2",site,816,21.089739,19.75953,22.925896
+clean_break,"excess.S | not no affiliation in the origin country, B to L-2",site,816,28.174967,24.934759,30.900555
+clean_break,"exp.O | not no affiliation in the origin country, B to L-2",site,816,8.298242,6.646159,10.469591
+clean_break,"excess.O | not no affiliation in the origin country, B to L-2",site,816,27.976268,24.977117,30.604905
+clean_break,"excess.A | not no affiliation in the origin country, B to L-2",site,816,0.198699,-1.803315,2.386905
+clean_break,"share | not no affiliation in the origin country, B to L-2",site,816,99.294768,91.733305,106.651335
+clean_break,"C1 | not no affiliation in the origin country, B to L-2",site,466,6.449142,3.524228,9.27197
+clean_break,"C1.obs | not no affiliation in the origin country, B to L-2",site,466,20.815451,16.338831,25.229865
+clean_break,"C1.exp | not no affiliation in the origin country, B to L-2",site,466,14.366309,,
+clean_break,"C1.ratio | not no affiliation in the origin country, B to L-2",site,466,1.448907,1.25922,1.603774
+clean_break,"share.difference | no affiliation in the origin country, B to L-2",site,3086,-5.889185,-13.635841,2.420737
+clean_break,"route.O | no affiliation in the origin country, B to L-3",identifier,3086,37.653921,36.079075,39.990183
+clean_break,"route.A | no affiliation in the origin country, B to L-3",identifier,3086,15.975373,14.953,16.799679
+clean_break,"route.D | no affiliation in the origin country, B to L-3",identifier,3086,46.370706,44.4982,47.670909
+clean_break,"obs.S | no affiliation in the origin country, B to L-3",identifier,3086,53.629294,52.329091,55.5018
+clean_break,"exp.S | no affiliation in the origin country, B to L-3",identifier,3086,17.17818,16.371823,18.338242
+clean_break,"excess.S | no affiliation in the origin country, B to L-3",identifier,3086,36.451113,34.922534,37.943626
+clean_break,"exp.O | no affiliation in the origin country, B to L-3",identifier,3086,3.951194,3.400144,4.680825
+clean_break,"excess.O | no affiliation in the origin country, B to L-3",identifier,3086,33.702727,32.231903,35.587406
+clean_break,"excess.A | no affiliation in the origin country, B to L-3",identifier,3086,2.748386,1.507729,3.606392
+clean_break,"share | no affiliation in the origin country, B to L-3",identifier,3086,92.460076,90.079082,95.705097
+clean_break,"C1 | no affiliation in the origin country, B to L-3",identifier,1911,11.150392,9.631485,12.167675
+clean_break,"C1.obs | no affiliation in the origin country, B to L-3",identifier,1911,25.536368,24.151127,26.648415
+clean_break,"C1.exp | no affiliation in the origin country, B to L-3",identifier,1911,14.385976,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-3",identifier,1911,1.775088,1.642367,1.874025
+clean_break,"route.O | no affiliation in the origin country, B to L-3",group,3086,38.52884,36.974879,40.600819
+clean_break,"route.A | no affiliation in the origin country, B to L-3",group,3086,15.100454,14.160734,15.984628
+clean_break,"route.D | no affiliation in the origin country, B to L-3",group,3086,46.370706,44.4982,47.670909
+clean_break,"obs.S | no affiliation in the origin country, B to L-3",group,3086,53.629294,52.329091,55.5018
+clean_break,"exp.S | no affiliation in the origin country, B to L-3",group,3086,17.17818,16.371823,18.338242
+clean_break,"excess.S | no affiliation in the origin country, B to L-3",group,3086,36.451113,34.922534,37.943626
+clean_break,"exp.O | no affiliation in the origin country, B to L-3",group,3086,4.575529,4.042633,5.294235
+clean_break,"excess.O | no affiliation in the origin country, B to L-3",group,3086,33.953311,32.495737,35.708132
+clean_break,"excess.A | no affiliation in the origin country, B to L-3",group,3086,2.497802,1.365195,3.384089
+clean_break,"share | no affiliation in the origin country, B to L-3",group,3086,93.147528,90.739065,96.240614
+clean_break,"C1 | no affiliation in the origin country, B to L-3",group,1884,10.592834,9.132952,11.607468
+clean_break,"C1.obs | no affiliation in the origin country, B to L-3",group,1884,24.469214,22.997496,25.749603
+clean_break,"C1.exp | no affiliation in the origin country, B to L-3",group,1884,13.87638,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-3",group,1884,1.763372,1.630162,1.860176
+clean_break,"route.O | no affiliation in the origin country, B to L-3",site,3086,39.662994,38.215598,41.528016
+clean_break,"route.A | no affiliation in the origin country, B to L-3",site,3086,13.966299,13.112093,14.819048
+clean_break,"route.D | no affiliation in the origin country, B to L-3",site,3086,46.370706,44.4982,47.670909
+clean_break,"obs.S | no affiliation in the origin country, B to L-3",site,3086,53.629294,52.329091,55.5018
+clean_break,"exp.S | no affiliation in the origin country, B to L-3",site,3086,17.17818,16.371823,18.338242
+clean_break,"excess.S | no affiliation in the origin country, B to L-3",site,3086,36.451113,34.922534,37.943626
+clean_break,"exp.O | no affiliation in the origin country, B to L-3",site,3086,5.185469,4.616218,5.936648
+clean_break,"excess.O | no affiliation in the origin country, B to L-3",site,3086,34.477525,33.316363,35.963511
+clean_break,"excess.A | no affiliation in the origin country, B to L-3",site,3086,1.973589,0.930712,2.756499
+clean_break,"share | no affiliation in the origin country, B to L-3",site,3086,94.585656,92.533567,97.360699
+clean_break,"C1 | no affiliation in the origin country, B to L-3",site,1849,9.543591,8.094615,10.624093
+clean_break,"C1.obs | no affiliation in the origin country, B to L-3",site,1849,23.039481,21.575024,24.340055
+clean_break,"C1.exp | no affiliation in the origin country, B to L-3",site,1849,13.49589,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-3",site,1849,1.707148,1.569462,1.805958
+clean_break,"route.O | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,604,29.801325,26.116023,33.928219
+clean_break,"route.A | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,604,18.377483,15.449734,21.38637
+clean_break,"route.D | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,604,51.821192,46.229604,55.6781
+clean_break,"obs.S | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,604,48.178808,44.3219,53.770396
+clean_break,"exp.S | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,604,22.944887,19.727847,27.411946
+clean_break,"excess.S | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,604,25.233921,21.975455,28.367233
+clean_break,"exp.O | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,604,7.944788,6.122715,10.523758
+clean_break,"excess.O | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,604,21.856537,18.345092,24.900761
+clean_break,"excess.A | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,604,3.377385,0.496562,7.19147
+clean_break,"share | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,604,86.615697,73.570455,97.774234
+clean_break,"C1 | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,376,8.040957,5.23976,11.061346
+clean_break,"C1.obs | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,376,24.468085,20.357805,28.662035
+clean_break,"C1.exp | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,376,16.427128,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,376,1.489493,1.321283,1.68139
+clean_break,"route.O | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,2482,39.564867,37.779903,41.833277
+clean_break,"route.A | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,2482,15.390814,13.89717,16.806
+clean_break,"route.D | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,2482,45.044319,43.607843,46.288528
+clean_break,"obs.S | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,2482,54.955681,53.711472,56.392157
+clean_break,"exp.S | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,2482,17.785257,16.838947,19.083392
+clean_break,"excess.S | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,2482,37.170424,35.187574,38.652962
+clean_break,"exp.O | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,2482,4.515326,3.81155,5.444443
+clean_break,"excess.O | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,2482,35.049541,33.265563,36.93676
+clean_break,"excess.A | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,2482,2.120883,0.458075,3.486502
+clean_break,"share | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,2482,94.294165,90.65707,98.72324
+clean_break,"C1 | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,1483,10.667903,8.679091,12.315741
+clean_break,"C1.obs | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,1483,25.354012,23.25253,27.275486
+clean_break,"C1.exp | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,1483,14.686109,,
+clean_break,"C1.ratio | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,1483,1.726394,1.570691,1.849809
+clean_break,"share.difference | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",identifier,3086,-7.678468,-22.369846,5.769929
+clean_break,"route.O | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,604,30.960265,27.895313,34.494165
+clean_break,"route.A | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,604,17.218543,14.662766,20.141212
+clean_break,"route.D | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,604,51.821192,46.229604,55.6781
+clean_break,"obs.S | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,604,48.178808,44.3219,53.770396
+clean_break,"exp.S | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,604,22.944887,19.727847,27.411946
+clean_break,"excess.S | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,604,25.233921,21.975455,28.367233
+clean_break,"exp.O | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,604,8.911058,6.980831,11.581112
+clean_break,"excess.O | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,604,22.049207,19.543806,24.343269
+clean_break,"excess.A | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,604,3.184714,0.776105,6.240506
+clean_break,"share | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,604,87.379233,76.123644,96.642949
+clean_break,"C1 | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,369,7.548509,4.982607,10.411865
+clean_break,"C1.obs | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,369,23.306233,19.412771,27.702504
+clean_break,"C1.exp | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,369,15.757724,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,369,1.479036,1.30433,1.66447
+clean_break,"route.O | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,2482,40.370669,38.558906,42.424136
+clean_break,"route.A | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,2482,14.585012,13.247865,15.992971
+clean_break,"route.D | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,2482,45.044319,43.607843,46.288528
+clean_break,"obs.S | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,2482,54.955681,53.711472,56.392157
+clean_break,"exp.S | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,2482,17.785257,16.838947,19.083392
+clean_break,"excess.S | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,2482,37.170424,35.187574,38.652962
+clean_break,"exp.O | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,2482,5.098299,4.428879,5.997353
+clean_break,"excess.O | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,2482,35.272369,33.498969,37.122313
+clean_break,"excess.A | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,2482,1.898055,0.47878,3.276885
+clean_break,"share | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,2482,94.893643,91.262485,98.664192
+clean_break,"C1 | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,1463,10.079563,8.182822,11.667065
+clean_break,"C1.obs | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,1463,24.333561,22.229458,26.287716
+clean_break,"C1.exp | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,1463,14.253999,,
+clean_break,"C1.ratio | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,1463,1.707139,1.5557,1.826837
+clean_break,"share.difference | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",group,3086,-7.51441,-19.858943,3.846739
+clean_break,"route.O | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,604,31.953642,28.914202,35.430568
+clean_break,"route.A | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,604,16.225166,13.606731,19.289664
+clean_break,"route.D | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,604,51.821192,46.229604,55.6781
+clean_break,"obs.S | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,604,48.178808,44.3219,53.770396
+clean_break,"exp.S | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,604,22.944887,19.727847,27.411946
+clean_break,"excess.S | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,604,25.233921,21.975455,28.367233
+clean_break,"exp.O | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,604,9.402554,7.400917,12.112575
+clean_break,"excess.O | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,604,22.551088,20.039352,24.954152
+clean_break,"excess.A | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,604,2.682833,-0.069994,6.113383
+clean_break,"share | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,604,89.368148,77.131521,100.316371
+clean_break,"C1 | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,363,6.903857,3.833055,10.05919
+clean_break,"C1.obs | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,363,22.31405,18.230411,26.933518
+clean_break,"C1.exp | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,363,15.410193,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,363,1.448006,1.237281,1.653428
+clean_break,"route.O | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,2482,41.539081,39.946092,43.463367
+clean_break,"route.A | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,2482,13.4166,12.21133,14.684452
+clean_break,"route.D | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,2482,45.044319,43.607843,46.288528
+clean_break,"obs.S | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,2482,54.955681,53.711472,56.392157
+clean_break,"exp.S | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,2482,17.785257,16.838947,19.083392
+clean_break,"excess.S | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,2482,37.170424,35.187574,38.652962
+clean_break,"exp.O | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,2482,5.715703,4.977984,6.658525
+clean_break,"excess.O | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,2482,35.823379,34.339102,37.453412
+clean_break,"excess.A | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,2482,1.347045,0.064111,2.524296
+clean_break,"share | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,2482,96.37603,93.183021,99.797656
+clean_break,"C1 | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,1434,8.956276,7.111801,10.419894
+clean_break,"C1.obs | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,1434,22.803347,20.890293,24.60256
+clean_break,"C1.exp | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,1434,13.847071,,
+clean_break,"C1.ratio | not no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,1434,1.646799,1.4942,1.761483
+clean_break,"share.difference | no affiliation in the origin country, B to L-2, and return after 6 to 10 years",site,3086,-7.007882,-21.050786,5.169519
+clean_break,"route.O | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1666,42.136855,40.174356,44.773087
+clean_break,"route.A | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1666,15.606242,14.337637,16.586902
+clean_break,"route.D | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1666,42.256903,40.521865,43.783479
+clean_break,"obs.S | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1666,57.743097,56.216521,59.478135
+clean_break,"exp.S | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1666,18.751492,17.285346,20.694537
+clean_break,"excess.S | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1666,38.991606,36.586501,40.800411
+clean_break,"exp.O | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1666,5.815224,4.7282,7.322175
+clean_break,"excess.O | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1666,36.321631,34.095095,38.354288
+clean_break,"excess.A | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1666,2.669975,1.251867,3.584461
+clean_break,"share | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1666,93.152437,90.862554,96.901736
+clean_break,"C1 | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,938,11.846802,9.829394,13.074504
+clean_break,"C1.obs | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,938,27.078891,25.425245,28.419493
+clean_break,"C1.exp | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,938,15.23209,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,938,1.777753,1.609486,1.884797
+clean_break,"route.O | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1420,32.394366,30.318536,34.999231
+clean_break,"route.A | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1420,16.408451,14.540788,17.995537
+clean_break,"route.D | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1420,51.197183,48.91346,52.810055
+clean_break,"obs.S | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1420,48.802817,47.189945,51.08654
+clean_break,"exp.S | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1420,18.886968,17.731422,20.464329
+clean_break,"excess.S | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1420,29.915849,27.90503,32.005036
+clean_break,"exp.O | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1420,5.100729,4.250319,6.28635
+clean_break,"excess.O | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1420,27.293637,25.514668,29.358253
+clean_break,"excess.A | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1420,2.622212,1.102559,3.827056
+clean_break,"share | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,1420,91.234705,87.660333,96.147848
+clean_break,"C1 | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,931,9.243179,7.728089,10.279063
+clean_break,"C1.obs | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,931,24.06015,21.682744,26.102386
+clean_break,"C1.exp | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,931,14.816971,,
+clean_break,"C1.ratio | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,931,1.623824,1.51798,1.709934
+clean_break,"share.difference | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",identifier,3086,1.917732,-3.032246,7.01334
+clean_break,"route.O | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1666,43.037215,41.158784,45.553137
+clean_break,"route.A | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1666,14.705882,13.469327,15.681678
+clean_break,"route.D | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1666,42.256903,40.521865,43.783479
+clean_break,"obs.S | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1666,57.743097,56.216521,59.478135
+clean_break,"exp.S | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1666,18.751492,17.285346,20.694537
+clean_break,"excess.S | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1666,38.991606,36.586501,40.800411
+clean_break,"exp.O | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1666,6.379863,5.350791,7.83238
+clean_break,"excess.O | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1666,36.657352,34.462398,38.693931
+clean_break,"excess.A | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1666,2.334253,0.94303,3.208103
+clean_break,"share | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1666,94.013447,91.777287,97.496494
+clean_break,"C1 | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,923,11.111376,9.1817,12.32977
+clean_break,"C1.obs | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,923,25.893824,24.073373,27.347244
+clean_break,"C1.exp | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,923,14.782449,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,923,1.75166,1.589947,1.857941
+clean_break,"route.O | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1420,33.239437,31.159619,35.985293
+clean_break,"route.A | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1420,15.56338,13.389912,17.347842
+clean_break,"route.D | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1420,51.197183,48.91346,52.810055
+clean_break,"obs.S | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1420,48.802817,47.189945,51.08654
+clean_break,"exp.S | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1420,18.886968,17.731422,20.464329
+clean_break,"excess.S | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1420,29.915849,27.90503,32.005036
+clean_break,"exp.O | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1420,5.853223,4.98754,7.094972
+clean_break,"excess.O | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1420,27.386213,25.637547,29.591216
+clean_break,"excess.A | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1420,2.529636,0.718029,4.020535
+clean_break,"share | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,1420,91.544161,86.858408,97.411376
+clean_break,"C1 | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,918,9.053813,7.118409,10.712007
+clean_break,"C1.obs | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,918,22.984749,20.061742,25.442851
+clean_break,"C1.exp | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,918,13.930937,,
+clean_break,"C1.ratio | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,918,1.649907,1.511359,1.781293
+clean_break,"share.difference | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",group,3086,2.469285,-3.854472,8.406418
+clean_break,"route.O | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1666,44.117647,42.271902,46.671092
+clean_break,"route.A | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1666,13.62545,12.17996,14.756428
+clean_break,"route.D | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1666,42.256903,40.521865,43.783479
+clean_break,"obs.S | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1666,57.743097,56.216521,59.478135
+clean_break,"exp.S | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1666,18.751492,17.285346,20.694537
+clean_break,"excess.S | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1666,38.991606,36.586501,40.800411
+clean_break,"exp.O | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1666,7.002311,5.934153,8.502721
+clean_break,"excess.O | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1666,37.115336,35.000894,39.1922
+clean_break,"excess.A | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1666,1.87627,0.450711,2.890689
+clean_break,"share | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1666,95.188016,92.667606,98.704949
+clean_break,"C1 | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,905,10.118895,8.20828,11.474164
+clean_break,"C1.obs | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,905,24.530387,22.506226,26.221333
+clean_break,"C1.exp | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,905,14.411492,,
+clean_break,"C1.ratio | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,905,1.702141,1.542743,1.809891
+clean_break,"route.O | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1420,34.43662,32.340246,37.293646
+clean_break,"route.A | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1420,14.366197,11.956083,16.357842
+clean_break,"route.D | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1420,51.197183,48.91346,52.810055
+clean_break,"obs.S | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1420,48.802817,47.189945,51.08654
+clean_break,"exp.S | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1420,18.886968,17.731422,20.464329
+clean_break,"excess.S | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1420,29.915849,27.90503,32.005036
+clean_break,"exp.O | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1420,6.412535,5.504817,7.720998
+clean_break,"excess.O | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1420,28.024084,26.388282,29.975054
+clean_break,"excess.A | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1420,1.891765,-0.230037,3.771121
+clean_break,"share | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,1420,93.67638,87.910298,100.856048
+clean_break,"C1 | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,900,8.034667,5.645854,9.929925
+clean_break,"C1.obs | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,900,21.555556,18.0908,24.297303
+clean_break,"C1.exp | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,900,13.520889,,
+clean_break,"C1.ratio | not no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,900,1.594241,1.425973,1.751042
+clean_break,"share.difference | no affiliation in the origin country, B to L-2, and return after 2 to 5 years",site,3086,1.511636,-6.43866,9.778588
 coauthors,co.after5.O-A,identifier,2116,0.776288,-0.326212,1.932458
 coauthors,co.after5.O-D,identifier,2116,52.152569,47.362375,56.323806
 coauthors,co.after5.A-D,identifier,2116,51.376281,46.397828,56.048003

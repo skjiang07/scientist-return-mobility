@@ -6,8 +6,8 @@ which figure or table of the paper uses which file. Shares are percentages (0-10
 ## Tables of estimates
 
 `main_comparisons`, `routes_and_excess`, `time_since_departure`, `hub_comparisons`, `number_of_institutions`,
-`narrower_comparisons`, `earlier_links`, `coauthors`, `orcid_job_histories`, `printed_addresses` and `late_papers` have one
-row per estimate. The columns:
+`narrower_comparisons`, `earlier_links`, `coauthors`, `orcid_job_histories`, `printed_addresses`, `late_papers` and
+`clean_break` have one row per estimate. The columns:
 
 | Column | Meaning |
 | --- | --- |
@@ -32,6 +32,13 @@ row per estimate. The columns:
 
 Empty cells: the quantity does not exist for this estimate.
 
+In `clean_break` every `id` is repeated for several groups of the main sample, and `sample` names the group: `all`;
+`no affiliation in the origin country, B to L-2`, the returnees who listed no institution of their country of origin from
+the baseline year B (the second year abroad) to two years before the year L in which the return is confirmed; the same
+to L-3; the same to L-2 for returns after 6 to 10 and after 2 to 5 years; and `not ...`, the rest of the main sample.
+Destinations are exchanged within country, period, domain (C1: field) and group. `share.difference` is the group minus
+the rest.
+
 ## Other tables
 
 | File | Row | Columns |
@@ -54,3 +61,7 @@ Empty cells: the quantity does not exist for this estimate.
 | `former_institution_in_address` | years between move and return | share of returns to a former institution whose printed address names it or its group |
 | `reader_quality` | reader and measure | results on returns whose answer is known, and agreement between two readings of the same case |
 | `orcid_records` | step | number of ORCID records and job entries |
+| `yearly_affiliations` | year before the confirmed return (`years_before_L`; 1 is the year before L, the first of the two years that confirm the return), `timing` (`all`; `early`: return after 2-5 years; `later`: after 6-10 years) and `route` | returnees whose baseline year lies before that year (`n`); share with any affiliation record in the year; share who listed a former institution, an institution of the year of return, any institution in the country of origin |
+| `affiliations_before_return` | interval (`window`: baseline year B to L-2 or to L-3), `route` (`A or D`: both together) and `timing` | returnees (`n`); share who listed such an institution at least once in the interval; share with no institution in the country of origin |
+| `affiliation_records` | interval | affiliation records (person, year, institution) of the main sample in the interval; records whose institution has no country in the database, which count as outside the country of origin |
+| `clean_break_counts` | group (`clean2=1`: no institution in the country of origin listed from B to L-2; `clean2=0`: the others; `clean3`: the same to L-3) | returnees, routes (identifier rule), early and later returnees, countries of origin, median years until the return |

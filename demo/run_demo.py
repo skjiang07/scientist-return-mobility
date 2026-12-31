@@ -20,9 +20,10 @@ STEPS = [  # the scripts of one line do not depend on each other
     ["demo/invented_people"],
     ["analysis/narrower_comparisons", "analysis/main_comparisons", "analysis/routes_and_excess", "analysis/hubs"]
     + ["analysis/time_since_departure", "analysis/interval_coverage", "analysis/number_of_institutions"]
-    + ["analysis/earlier_links", "analysis/coauthors", "analysis/orcid", "analysis/late_papers"],
+    + ["analysis/earlier_links", "analysis/coauthors", "analysis/orcid", "analysis/late_papers", "analysis/clean_break"],
     ["analysis/sample_description"],
-    ["checks/recount", "figures/make_figures Fig1 Fig2 Fig3 FigS1 FigS3"],
+    ["checks/recount", "checks/recount_clean_break", "figures/make_figures Fig1 Fig2 Fig3 FigS1 FigS3"]
+    + ["figures/affiliations_before_return"],
 ]
 env = dict(os.environ, RETURN_WORK=str(OUT / "work"), RETURN_RESULTS=str(OUT / "results"), RETURN_FIGURES=str(OUT / "figures"))
 for name in ("RETURN_PEOPLE", "RETURN_ADDRESSES"):
@@ -54,6 +55,8 @@ for path in sorted((OUT / "results").glob("*.csv")):
     t = pd.read_csv(path)
     if {"id", "value"} <= set(t):
         t = t.assign(table=path.stem, rule=t.rule if "rule" in t else "")
+        if t.duplicated(["id", "rule"]).any():  # the same estimate for several groups of people, named in "sample"
+            t = t.assign(id=t.id + " | " + t["sample"])
         found.append(t.reindex(columns=["table", "id", "rule", "n", "value", "lo", "hi"]))
 found = pd.concat(found).round(6)
 found.to_csv(OUT / "output.csv", index=False)

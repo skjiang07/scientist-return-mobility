@@ -11,7 +11,7 @@ back within ten years to a region that is known.
 
 ## Quick start
 
-The demo needs no data. It invents 9,000 scientists, runs all analysis scripts, draws five figures and compares the
+The demo needs no data. It invents 9,000 scientists, runs all analysis scripts, draws six figures and compares the
 estimates with [demo/expected_output.csv](demo/expected_output.csv).
 
 ```bash
@@ -23,10 +23,12 @@ python demo/run_demo.py
 
 It takes about half a minute on a laptop with ten cores. The last line is `DEMO PASSED`. The files are in `demo/output/`.
 
-All figures of the paper can be drawn from the tables in `results/`, also without the data:
+The figures listed under [From the paper to the code](#from-the-paper-to-the-code) can be drawn from the tables in
+`results/`, also without the data:
 
 ```bash
 python figures/make_figures.py
+python figures/affiliations_before_return.py
 ```
 
 ## Contents
@@ -37,13 +39,15 @@ python figures/make_figures.py
 | `analysis/` | All comparisons, intervals and descriptive tables |
 | `addresses/` | Reading of the addresses printed on papers, by a program and by an AI model |
 | `checks/` | A second count of the main numbers, written separately |
-| `figures/` | All figures of the paper and the supplement |
+| `figures/` | The figures listed under [From the paper to the code](#from-the-paper-to-the-code) |
 | `demo/` | Invented scientists, and one script that runs the analysis on them |
 | `plan/` | Plan of the final analysis with all later changes |
-| `results/` | Aggregate results behind all figures and tables, with a [description of the columns](results/README.md) |
+| `results/` | Aggregate results behind these figures and tables, with a [description of the columns](results/README.md) |
 | `settings.py` | The folders used by all scripts |
 
 ## From the paper to the code
+
+The numbers of the figures, tables and notes are those of the version of the paper of 29 December 2026.
 
 | In the paper | Table in `results/` | Script |
 | --- | --- | --- |
@@ -80,6 +84,21 @@ python figures/make_figures.py
 | Papers that appear late under an old address (Note 5) | `late_papers` | `analysis/late_papers.py` |
 | Job histories from ORCID (Note 5) | `orcid_job_histories`, `orcid_records` | `prepare/10_orcid_histories.py`, `analysis/orcid.py` |
 
+### Added on 31 December 2026: affiliations before the confirmed return
+
+A scientist abroad can list an institution of the home country before the return is confirmed. `analysis/clean_break.py`
+counts these listings for every year and route. It then repeats the main results for the returnees who listed no
+institution of their home country from the baseline year to two (or three) years before the confirmed return. The
+analysis was added after all other results were known (change 20 of the [plan](plan/plan.md)). Its table and figure
+numbers are those of the supplement of 31 December 2026.
+
+| In the supplement of 31 December | Table in `results/` | Script |
+| --- | --- | --- |
+| Table 43 and Fig. 6a-c: institutions listed in each year before the return | `yearly_affiliations` | `analysis/clean_break.py` |
+| Table 44: institutions listed in the whole interval | `affiliations_before_return`, `affiliation_records` | `analysis/clean_break.py` |
+| Table 45 and Fig. 6d: main results with and without such a listing | `clean_break`, `clean_break_counts` | `analysis/clean_break.py` |
+| Fig. 6 | `yearly_affiliations`, `clean_break` | `figures/affiliations_before_return.py` |
+
 ## Terms
 
 | Term | Meaning |
@@ -93,6 +112,7 @@ python figures/make_figures.py
 | Early, late | return after two to five years, after six to ten years |
 | Research hub | one of the fifth of a country's regions with the most active authors |
 | `systems` | countries of origin that enter a comparison |
+| `clean2`, `clean3` | no institution of the home country listed from the baseline year (the second year abroad) to two or three years before the year in which the return is confirmed |
 
 ## Requirements
 
@@ -154,16 +174,18 @@ python addresses/04_answers_of_model.py
 python addresses/05_comparisons.py
 ```
 
-**5. Run the analysis, the check and the figures** (about 10 minutes, less when several scripts run at the same time).
+**5. Run the analysis, the checks and the figures** (about 11 minutes, less when several scripts run at the same time).
 `main_comparisons.py` comes before `sample_description.py`; the order of the others is free.
 
 ```bash
 for name in main_comparisons sample_description routes_and_excess time_since_departure hubs number_of_institutions \
-    narrower_comparisons earlier_links coauthors late_papers orcid interval_coverage; do
+    narrower_comparisons earlier_links coauthors late_papers orcid interval_coverage clean_break; do
   python analysis/$name.py || break
 done
 python checks/recount.py
+python checks/recount_clean_break.py
 python figures/make_figures.py
+python figures/affiliations_before_return.py
 ```
 
 All random numbers have fixed seeds, so a second run gives the same tables.
@@ -188,8 +210,19 @@ All random numbers have fixed seeds, so a second run gives the same tables.
 - **Second count.** [checks/recount.py](checks/recount.py) was written separately and shares no function with the analysis
   scripts. It counts the sample, the routes, the hub comparison and the papers published from home again and finds no
   difference from the tables.
-- **Numbers in the paper.** All 1,465 numbers that the paper and the supplement take from result tables agree with the
-  tables in `results/`. Supplementary Table 17 (earlier rounds) is not part of this comparison.
+- **Analysis added on 31 December.** `analysis/clean_break.py` was run twice on the private files of the second full
+  run, the second time from a fresh copy of this repository. Both runs gave the same tables.
+  [checks/recount_clean_break.py](checks/recount_clean_break.py) was written separately from a description of the
+  definitions. It counts again every number of the four descriptive tables and, under the identifier rule, the routes,
+  the observed and expected shares and the share due to former institutions in every group of `clean_break` (814
+  numbers), and finds no difference. When any one of these numbers is changed in the tables, it reports the change.
+  Intervals, P values, the comparison C1 and the group and site rules are not counted again. The numbers of this
+  analysis in the paper and the supplement agree with the tables. In the demo the invented people list an institution
+  of their home country no earlier than two years before the confirmed return, and every institution has a country.
+  The demo therefore shows that the script runs and gives the same numbers on another computer; it does not test the
+  definitions of this analysis.
+- **Numbers in the paper.** All 1,465 numbers that the paper and the supplement of 29 December take from result tables
+  agree with the tables in `results/`. Supplementary Table 17 (earlier rounds) is not part of this comparison.
 
 ## Licence
 
