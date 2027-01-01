@@ -1,0 +1,97 @@
+Panel,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID
+S4a,Regional excess outside O,AT,Identifier,46.0,5.444025436261464,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,AT,Identifier,30.0,25.72430083144369,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",AT,Identifier,107.0,21.902356902356907,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,AU,Identifier,280.0,18.060003228392883,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,AU,Identifier,313.0,7.975676744949212,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",AU,Identifier,475.0,18.718540713009713,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,BR,Identifier,143.0,21.063965903377667,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,BR,Identifier,185.0,-4.899587715919725,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",BR,Identifier,325.0,24.907516852572968,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,CA,Identifier,464.0,16.368025597455123,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,CA,Identifier,631.0,-1.887952769124828,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",CA,Identifier,715.0,24.15505479258127,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,CH,Identifier,124.0,5.251903232779829,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,CH,Identifier,98.0,-7.22424144764021,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",CH,Identifier,161.0,7.261413050886734,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,CN,Identifier,668.0,12.049345946326271,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,CN,Identifier,944.0,8.507080017880881,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",CN,Identifier,1034.0,12.478317693207766,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,DE,Identifier,637.0,7.156171628381943,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,DE,Identifier,768.0,9.96927958334254,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",DE,Identifier,884.0,6.293789778703203,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,ES,Identifier,274.0,29.705371459068633,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,ES,Identifier,387.0,13.271562943802346,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",ES,Identifier,590.0,19.206996948211593,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,FI,Identifier,13.0,16.666666666666668,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,FI,Identifier,12.0,2.160493827160501,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",FI,Identifier,44.0,15.56267806267806,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,FR,Identifier,148.0,8.853227758972459,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,FR,Identifier,217.0,-1.816890817984764,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",FR,Identifier,393.0,10.826478861153348,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,GR,Identifier,42.0,12.389725844511943,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,GR,Identifier,57.0,-14.259908922246582,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",GR,Identifier,123.0,16.459235209235207,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,IL,Identifier,230.0,2.336997762101356,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,IL,Identifier,310.0,8.716020291333015,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",IL,Identifier,413.0,6.745114993160898,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,IN,Identifier,736.0,16.979420645117397,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,IN,Identifier,899.0,15.0711604795661,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",IN,Identifier,969.0,6.229477562933776,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,IR,Identifier,49.0,2.959452201933406,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,IR,Identifier,36.0,30.86123916968073,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",IR,Identifier,66.0,24.28571428571428,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,IT,Identifier,173.0,18.58391206116529,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,IT,Identifier,252.0,14.264386109094849,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",IT,Identifier,362.0,14.498755520460538,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,JP,Identifier,565.0,13.77528106151678,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,JP,Identifier,1017.0,17.039782836176087,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",JP,Identifier,1104.0,10.606629391369513,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,KR,Identifier,348.0,6.072825321575783,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,KR,Identifier,405.0,12.090162884611118,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",KR,Identifier,494.0,28.61986983630079,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,MY,Identifier,4.0,0.0,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,MY,Identifier,,,,,pp,No eligible cell,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",MY,Identifier,75.0,6.293706293706292,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,NL,Identifier,141.0,4.801326844871311,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,NL,Identifier,153.0,5.122415699131621,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",NL,Identifier,251.0,11.91609291427803,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,NZ,Identifier,18.0,3.703703703703705,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,NZ,Identifier,,,,,pp,No eligible cell,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",NZ,Identifier,50.0,4.166666666666665,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,PL,Identifier,21.0,26.64021164021164,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,PL,Identifier,10.0,-8.333333333333336,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",PL,Identifier,123.0,18.45592403628118,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,PT,Identifier,10.0,10.0,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,PT,Identifier,,,,,pp,No eligible cell,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",PT,Identifier,,,,,pp,No eligible cell,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,RU,Identifier,21.0,9.523809523809526,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,RU,Identifier,,,,,pp,No eligible cell,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",RU,Identifier,81.0,-4.954022988505747,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,SE,Identifier,95.0,13.33670796795401,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,SE,Identifier,102.0,9.542838109847189,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",SE,Identifier,190.0,8.255524431995017,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4a,Regional excess outside O,US,Identifier,1005.0,7.105720061263372,,,pp,,domain_period_country.csv,C1 / orig,,,,
+S4a,Timing contrast,US,Identifier,1166.0,7.233640925676297,,,pp,,domain_period_country.csv,C2 / orig,,,,
+S4a,"A, hub minus other",US,Identifier,1229.0,8.106310692965847,,,pp,,domain_period_country.csv,C3 / orig,,,,
+S4b,Regional excess outside O,Health Sciences,Identifier,1098.0,18.357035431079783,12.344310148407171,23.6503107200705,pp,Wild bootstrap,domain_period_country.csv,C1 / dom / Health Sciences,0.0,5e-05,***,domain_period_country:4:wb
+S4b,Timing contrast,Health Sciences,Identifier,1859.0,14.56958926983647,8.102670686033948,21.934960301546,pp,Wild bootstrap,domain_period_country.csv,C2 / dom / Health Sciences,0.0,0.00225,**,domain_period_country:36:wb
+S4b,"A, hub minus other",Health Sciences,Identifier,2069.0,11.845684484695196,7.620538965256742,18.328724382873805,pp,Wild bootstrap,domain_period_country.csv,C3 / dom / Health Sciences,0.0,5e-05,***,domain_period_country:64:wb
+S4b,Regional excess outside O,Life Sciences,Identifier,1704.0,11.704634449258124,7.256315973228894,17.316391919705907,pp,Wild bootstrap,domain_period_country.csv,C1 / dom / Life Sciences,0.0,5e-05,***,domain_period_country:1:wb
+S4b,Timing contrast,Life Sciences,Identifier,2212.0,10.288080738014353,5.023908772476286,14.861750646151089,pp,Wild bootstrap,domain_period_country.csv,C2 / dom / Life Sciences,0.0,0.00185,**,domain_period_country:33:wb
+S4b,"A, hub minus other",Life Sciences,Identifier,2774.0,11.860898525836587,7.203522064065298,17.585516722659815,pp,Wild bootstrap,domain_period_country.csv,C3 / dom / Life Sciences,0.0,5e-05,***,domain_period_country:61:wb
+S4b,Regional excess outside O,Physical Sciences,Identifier,3202.0,10.61036812842026,7.246462713081913,13.944988051034445,pp,Wild bootstrap,domain_period_country.csv,C1 / dom / Physical Sciences,0.0,5e-05,***,domain_period_country:3:wb
+S4b,Timing contrast,Physical Sciences,Identifier,3763.0,7.493063117879935,3.302959479150779,13.605786970447664,pp,Wild bootstrap,domain_period_country.csv,C2 / dom / Physical Sciences,0.0,0.005,**,domain_period_country:35:wb
+S4b,"A, hub minus other",Physical Sciences,Identifier,5003.0,12.199116913719868,8.679834372217087,17.347883514315022,pp,Wild bootstrap,domain_period_country.csv,C3 / dom / Physical Sciences,0.0,5e-05,***,domain_period_country:63:wb
+S4b,Regional excess outside O,Social Sciences,Identifier,251.0,6.32026109518178,-0.089448044345211,10.527682648369916,pp,Wild bootstrap,domain_period_country.csv,C1 / dom / Social Sciences,0.0,0.05485,,domain_period_country:2:wb
+S4b,Timing contrast,Social Sciences,Identifier,158.0,-1.914418510824505,,,pp,Three countries,domain_period_country.csv,C2 / dom / Social Sciences,,,,
+S4b,"A, hub minus other",Social Sciences,Identifier,412.0,15.75242404654169,8.895754576023823,27.1578371279402,pp,Wild bootstrap,domain_period_country.csv,C3 / dom / Social Sciences,0.0,0.0015,**,domain_period_country:62:wb
+S4b,Regional excess outside O,1998–2004,Identifier,1635.0,12.60611001344332,7.703943334546635,18.243235824210537,pp,Wild bootstrap,domain_period_country.csv,C1 / period / 0,0.0,5e-05,***,domain_period_country:5:wb
+S4b,Timing contrast,1998–2004,Identifier,2251.0,9.361802046678529,2.331347768041406,15.17480073362852,pp,Wild bootstrap,domain_period_country.csv,C2 / period / 0,0.0,0.02645,*,domain_period_country:37:wb
+S4b,"A, hub minus other",1998–2004,Identifier,2941.0,12.393813641008292,7.827854321527591,19.041364625361663,pp,Wild bootstrap,domain_period_country.csv,C3 / period / 0,0.0,5e-05,***,domain_period_country:65:wb
+S4b,Regional excess outside O,2005–2011,Identifier,2944.0,12.21403291048423,9.013489109070214,15.668225887807184,pp,Wild bootstrap,domain_period_country.csv,C1 / period / 1,0.0,5e-05,***,domain_period_country:6:wb
+S4b,Timing contrast,2005–2011,Identifier,3873.0,10.003607208003142,5.846587337683718,14.368126231290931,pp,Wild bootstrap,domain_period_country.csv,C2 / period / 1,0.0,0.00375,**,domain_period_country:38:wb
+S4b,"A, hub minus other",2005–2011,Identifier,4761.0,11.949461097925736,9.02048921553037,15.598844187304572,pp,Wild bootstrap,domain_period_country.csv,C3 / period / 1,0.0,5e-05,***,domain_period_country:66:wb
+S4b,Regional excess outside O,2012–2014,Identifier,1676.0,11.391648882164889,7.343539263532632,16.016560986068562,pp,Wild bootstrap,domain_period_country.csv,C1 / period / 2,0.0,5e-05,***,domain_period_country:7:wb
+S4b,Timing contrast,2012–2014,Identifier,1868.0,8.12624864233,3.372172437547988,15.906191936949815,pp,Wild bootstrap,domain_period_country.csv,C2 / period / 2,0.0,0.0093,**,domain_period_country:39:wb
+S4b,"A, hub minus other",2012–2014,Identifier,2556.0,12.4953229056976,7.838029171388866,17.49771097161203,pp,Wild bootstrap,domain_period_country.csv,C3 / period / 2,0.0,5e-05,***,domain_period_country:67:wb

@@ -1,0 +1,141 @@
+Table,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID
+T52,Any match,H,domain,10258,85.0300650117,,,%,Descriptive,opportunities.csv,domain/at_least_one/H,,,,
+T52,Any match,U,domain,10258,55.1443150559,,,%,Descriptive,opportunities.csv,domain/at_least_one/U,,,,
+T52,Any match,Hub minus other,domain,10258,29.8857499558,22.459553642,37.919801686,pp,95% country wild bootstrap CI,opportunities.csv,domain/at_least_one,0,1e-05,***,T52.3
+T52,Two on the same topic,H,domain,10258,68.50765938,,,%,Descriptive,opportunities.csv,domain/same_topic_two/H,,,,
+T52,Two on the same topic,U,domain,10258,28.3271985921,,,%,Descriptive,opportunities.csv,domain/same_topic_two/U,,,,
+T52,Two on the same topic,Hub minus other,domain,10258,40.1804607879,29.5154481035,50.2306574238,pp,95% country wild bootstrap CI,opportunities.csv,domain/same_topic_two,0,1e-05,***,T52.6
+T52,Share of papers covered twice,H,domain,10258,48.2369376609,,,%,Descriptive,opportunities.csv,domain/coverage_two/H,,,,
+T52,Share of papers covered twice,U,domain,10258,15.3975452079,,,%,Descriptive,opportunities.csv,domain/coverage_two/U,,,,
+T52,Share of papers covered twice,Hub minus other,domain,10258,32.839392453,22.9931289811,42.7698621453,pp,95% country wild bootstrap CI,opportunities.csv,domain/coverage_two,0,1e-05,***,T52.9
+T52,Balance by field,H,field,9129,69.6050221818,,,%,Descriptive,opportunities.csv,field/same_topic_two/H,,,,
+T52,Balance by field,U,field,9129,28.9049531755,,,%,Descriptive,opportunities.csv,field/same_topic_two/U,,,,
+T52,Balance by field,Hub minus other,field,9129,40.7000690062,29.4236736388,51.243188695,pp,95% country wild bootstrap CI,opportunities.csv,field/same_topic_two,0,1e-05,***,T52.12
+T52,One identifier at each end,H,one_ID,6439,65.2994964421,,,%,Descriptive,opportunities.csv,one_ID/same_topic_two/H,,,,
+T52,One identifier at each end,U,one_ID,6439,27.0932957707,,,%,Descriptive,opportunities.csv,one_ID/same_topic_two/U,,,,
+T52,One identifier at each end,Hub minus other,one_ID,6439,38.2062006714,26.1114095159,49.6719484898,pp,95% country wild bootstrap CI,opportunities.csv,one_ID/same_topic_two,0,1e-05,***,T52.15
+T52,Common count range,H,range_count,1311,38.4533655023,,,%,Descriptive,opportunities.csv,range_count/same_topic_two/H,,,,
+T52,Common count range,U,range_count,1311,38.4014275547,,,%,Descriptive,opportunities.csv,range_count/same_topic_two/U,,,,
+T52,Common count range,Hub minus other,range_count,1311,0.0519379476135,-29.6870449688,12.7627270037,pp,95% country wild bootstrap CI,opportunities.csv,range_count/same_topic_two,0,0.99562,,T52.18
+T52,Common count and size ranges,H,range_both,757,30.8914471633,,,%,Descriptive,opportunities.csv,range_both/same_topic_two/H,,,,
+T52,Common count and size ranges,U,range_both,757,41.9777685414,,,%,Descriptive,opportunities.csv,range_both/same_topic_two/U,,,,
+T52,Common count and size ranges,Hub minus other,range_both,757,-11.0863213781,-34.236404858,1.96630075783,pp,95% country wild bootstrap CI,opportunities.csv,range_both/same_topic_two,0,0.29158,,T52.21
+T52,Count and size bands,H,bands_both,1424,36.6550977462,,,%,Descriptive,opportunities.csv,bands_both/same_topic_two/H,,,,
+T52,Count and size bands,U,bands_both,1424,38.3354957873,,,%,Descriptive,opportunities.csv,bands_both/same_topic_two/U,,,,
+T52,Count and size bands,Hub minus other,bands_both,1424,-1.68039804111,-21.0170885365,13.8574234467,pp,95% country wild bootstrap CI,opportunities.csv,bands_both/same_topic_two,0,0.8361,,T52.24
+T52,Bands within field,H,field_bands,979,39.7211640212,,,%,Descriptive,opportunities.csv,field_bands/same_topic_two/H,,,,
+T52,Bands within field,U,field_bands,979,37.8237854738,,,%,Descriptive,opportunities.csv,field_bands/same_topic_two/U,,,,
+T52,Bands within field,Hub minus other,field_bands,979,1.89737854738,-20.8270441489,21.6004208467,pp,95% country wild bootstrap CI,opportunities.csv,field_bands/same_topic_two,0,0.80024,,T52.27
+T52,Adjusted gap in two matches,Hub minus other,id,10258,7.50237769237,-2.40965504247,17.318869813,pp,95% country wild bootstrap CI,adjusted.csv,same_topic_two/id,0,0.11957,,T52.28
+T52,Adjusted gap in two matches,Hub minus other,group,10258,7.56129121781,0.574157812725,15.1048163802,pp,95% country wild bootstrap CI,adjusted.csv,same_topic_two/group,0,0.03823,*,T52.29
+T52,Adjusted gap in two matches,Hub minus other,profile,10258,7.54461953039,0.62394277845,15.1549792428,pp,95% country wild bootstrap CI,adjusted.csv,same_topic_two/profile,0,0.03569,*,T52.30
+T53,Observed,H,field,2227,19.7791094907,,,%,Descriptive,direct_gap.csv,field/obs/H,,,,
+T53,Observed,U,field,2227,8.86985680624,,,%,Descriptive,direct_gap.csv,field/obs/U,,,,
+T53,Observed,Hub minus other,field,2227,10.9092526845,4.29735052979,21.8208924398,pp,95% country wild bootstrap CI,direct_gap.csv,field/obs,0,0.00078,***,T53.3
+T53,Expected with supply,H,field,2227,18.2614419079,,,%,Descriptive,direct_gap.csv,field/expected_supply/H,,,,
+T53,Expected with supply,U,field,2227,8.10324957309,,,%,Descriptive,direct_gap.csv,field/expected_supply/U,,,,
+T53,Expected with supply,Hub minus other,field,2227,10.1581923348,3.99267720311,20.7696817364,pp,95% country wild bootstrap CI,direct_gap.csv,field/expected_supply,0,0.00127,**,T53.6
+T53,Excess with supply,H,field,2227,1.51766758281,,,pp,Descriptive,direct_gap.csv,field/real/H,,,,
+T53,Excess with supply,U,field,2227,0.766607233145,,,pp,Descriptive,direct_gap.csv,field/real/U,,,,
+T53,Excess with supply,Hub minus other,field,2227,0.751060349668,-0.0951793037159,1.80606338916,pp,95% country wild bootstrap CI,direct_gap.csv,field/real,0,0.08429,,T53.9
+T53,Excess before supply,H,field,2227,5.26167952664,,,pp,Descriptive,direct_gap.csv,field/coarse/H,,,,
+T53,Excess before supply,U,field,2227,1.92127830566,,,pp,Descriptive,direct_gap.csv,field/coarse/U,,,,
+T53,Excess before supply,Hub minus other,field,2227,3.34040122098,0.532851691734,7.46872749145,pp,95% country wild bootstrap CI,direct_gap.csv,field/coarse,0,0.01244,*,T53.12
+T53,Observed,H,domain,2927,19.1835364105,,,%,Descriptive,direct_gap.csv,domain/obs/H,,,,
+T53,Observed,U,domain,2927,8.2386739418,,,%,Descriptive,direct_gap.csv,domain/obs/U,,,,
+T53,Observed,Hub minus other,domain,2927,10.9448624687,5.19739668993,21.3446551312,pp,95% country wild bootstrap CI,direct_gap.csv,domain/obs,0,0.00057,***,T53.15
+T53,Expected with supply,H,domain,2927,17.6992274366,,,%,Descriptive,direct_gap.csv,domain/expected_supply/H,,,,
+T53,Expected with supply,U,domain,2927,7.56417458577,,,%,Descriptive,direct_gap.csv,domain/expected_supply/U,,,,
+T53,Expected with supply,Hub minus other,domain,2927,10.1350528508,4.62856580069,20.0311183376,pp,95% country wild bootstrap CI,direct_gap.csv,domain/expected_supply,0,0.00078,***,T53.18
+T53,Excess with supply,H,domain,2927,1.48430897395,,,pp,Descriptive,direct_gap.csv,domain/real/H,,,,
+T53,Excess with supply,U,domain,2927,0.674499356029,,,pp,Descriptive,direct_gap.csv,domain/real/U,,,,
+T53,Excess with supply,Hub minus other,domain,2927,0.809809617921,0.0103117381042,2.11070449754,pp,95% country wild bootstrap CI,direct_gap.csv,domain/real,0,0.0444,*,T53.21
+T53,Excess before supply,H,domain,2927,4.86459546508,,,pp,Descriptive,direct_gap.csv,domain/coarse/H,,,,
+T53,Excess before supply,U,domain,2927,1.75116166429,,,pp,Descriptive,direct_gap.csv,domain/coarse/U,,,,
+T53,Excess before supply,Hub minus other,domain,2927,3.11343380079,0.720365880689,6.49243174345,pp,95% country wild bootstrap CI,direct_gap.csv,domain/coarse,0,0.00524,**,T53.24
+T53,Expected before supply,Hub minus other,field,2227,7.56885146349,3.21157536112,17.2101576061,pp,95% country wild bootstrap CI,direct_gap.csv,field/expected_hub,0,0.00168,**,T53.25
+T53,Change in gap in excesses,Hub minus other,field,2227,-2.58934087131,-6.14149414653,0.333493952975,pp,95% country wild bootstrap CI,direct_gap.csv,field/change,0,0.09062,,T53.26
+T53,Expected before supply,Hub minus other,domain,2927,7.83142866796,3.59307768299,17.3857313736,pp,95% country wild bootstrap CI,direct_gap.csv,domain/expected_hub,0,0.0014,**,T53.27
+T53,Change in gap in excesses,Hub minus other,domain,2927,-2.30362418286,-5.1984877561,0.314395200214,pp,95% country wild bootstrap CI,direct_gap.csv,domain/change,0,0.10626,,T53.28
+T54,Full,Main / H,two_original,10595,48.4605095861,,,%,Descriptive,paired_regions.csv,main/3/two_original/H,,,,
+T54,Full,Main / U,two_original,10595,12.6306179924,,,%,Descriptive,paired_regions.csv,main/3/two_original/U,,,,
+T54,Full,Main,two_original,10595,35.8298915936,30.4491206591,40.2258070974,pp,95% country wild bootstrap CI,paired_regions.csv,main/3/two_original,0,1e-05,***,T54.3
+T54,Equal,Main / H,two_equalised,10595,10.9722013917,,,%,Descriptive,paired_regions.csv,main/3/two_equalised/H,,,,
+T54,Equal,Main / U,two_equalised,10595,12.4350481055,,,%,Descriptive,paired_regions.csv,main/3/two_equalised/U,,,,
+T54,Equal,Main,two_equalised,10595,-1.46284671376,-4.17022301493,1.3353038644,pp,95% country wild bootstrap CI,paired_regions.csv,main/3/two_equalised,0,0.27075,,T54.6
+T54,Equal minus full,Main,Paired,10595,-37.2927383074,-42.9222404681,-30.7376928497,pp,95% country wild bootstrap CI,coverage_changes.csv,main/3,0,1e-05,***,T54.7
+T54,Full,Stricter rule / H,two_original,10595,29.2646573172,,,%,Descriptive,paired_regions.csv,main/8/two_original/H,,,,
+T54,Full,Stricter rule / U,two_original,10595,5.36678754087,,,%,Descriptive,paired_regions.csv,main/8/two_original/U,,,,
+T54,Full,Stricter rule,two_original,10595,23.8978697764,18.0157793303,28.6857454927,pp,95% country wild bootstrap CI,paired_regions.csv,main/8/two_original,0,1e-05,***,T54.10
+T54,Equal,Stricter rule / H,two_equalised,10595,5.15243485805,,,%,Descriptive,paired_regions.csv,main/8/two_equalised/H,,,,
+T54,Equal,Stricter rule / U,two_equalised,10595,5.2184317728,,,%,Descriptive,paired_regions.csv,main/8/two_equalised/U,,,,
+T54,Equal,Stricter rule,two_equalised,10595,-0.0659969147478,-1.22696893455,1.21945714979,pp,95% country wild bootstrap CI,paired_regions.csv,main/8/two_equalised,0,0.90031,,T54.13
+T54,Equal minus full,Stricter rule,Paired,10595,-23.9638666911,-29.182762207,-17.7082247569,pp,95% country wild bootstrap CI,coverage_changes.csv,main/8,0,1e-05,***,T54.14
+T54,Full,Later / H,two_original,2555,62.8768067604,,,%,Descriptive,paired_regions.csv,second/3/two_original/H,,,,
+T54,Full,Later / U,two_original,2555,23.6176703319,,,%,Descriptive,paired_regions.csv,second/3/two_original/U,,,,
+T54,Full,Later,two_original,2555,39.2591364285,34.8364525661,44.2778086891,pp,95% country wild bootstrap CI,paired_regions.csv,second/3/two_original,0,1e-05,***,T54.17
+T54,Equal,Later / H,two_equalised,2555,21.171675892,,,%,Descriptive,paired_regions.csv,second/3/two_equalised/H,,,,
+T54,Equal,Later / U,two_equalised,2555,23.5541442806,,,%,Descriptive,paired_regions.csv,second/3/two_equalised/U,,,,
+T54,Equal,Later,two_equalised,2555,-2.3824683886,-6.51770119859,0.864980580708,pp,95% country wild bootstrap CI,paired_regions.csv,second/3/two_equalised,0,0.18044,,T54.20
+T54,Equal minus full,Later,Paired,2555,-41.6416048171,-48.1228865704,-35.9175775367,pp,95% country wild bootstrap CI,coverage_changes.csv,second/3,0,1e-05,***,T54.21
+T54,Full,"Later, stricter / H",two_original,2555,43.1332600464,,,%,Descriptive,paired_regions.csv,second/8/two_original/H,,,,
+T54,Full,"Later, stricter / U",two_original,2555,12.7023897027,,,%,Descriptive,paired_regions.csv,second/8/two_original/U,,,,
+T54,Full,"Later, stricter",two_original,2555,30.4308703437,22.7770763187,37.3500170802,pp,95% country wild bootstrap CI,paired_regions.csv,second/8/two_original,0,1e-05,***,T54.24
+T54,Equal,"Later, stricter / H",two_equalised,2555,12.0162260524,,,%,Descriptive,paired_regions.csv,second/8/two_equalised/H,,,,
+T54,Equal,"Later, stricter / U",two_equalised,2555,12.6542856323,,,%,Descriptive,paired_regions.csv,second/8/two_equalised/U,,,,
+T54,Equal,"Later, stricter",two_equalised,2555,-0.638059579908,-2.63131417317,0.906157055596,pp,95% country wild bootstrap CI,paired_regions.csv,second/8/two_equalised,0,0.41886,,T54.27
+T54,Equal minus full,"Later, stricter",Paired,2555,-31.0689299236,-37.7238425058,-23.3024038094,pp,95% country wild bootstrap CI,coverage_changes.csv,second/8,0,1e-05,***,T54.28
+T55,Coverage gap,Life sciences,two_original,2888,37.0383495024,30.4028071003,42.2550258366,pp,95% country wild bootstrap CI,paired_regions.csv,field/1/two_original,0,1e-05,***,T55.1
+T55,Coverage gap,Life sciences,two_equalised,2888,-2.09164735064,-4.87442849983,1.01368926509,pp,95% country wild bootstrap CI,paired_regions.csv,field/1/two_equalised,0,0.14576,,T55.2
+T55,Coverage gap,Social sciences,two_original,465,30.3290204618,20.5678649023,36.2434511875,pp,95% country wild bootstrap CI,paired_regions.csv,field/2/two_original,0,1e-05,***,T55.3
+T55,Coverage gap,Social sciences,two_equalised,465,-2.624566505,-5.71144869826,1.70413578927,pp,95% country wild bootstrap CI,paired_regions.csv,field/2/two_equalised,0,0.29238,,T55.4
+T55,Coverage gap,Physical sciences,two_original,5060,33.3026515991,25.7958081909,38.4488402925,pp,95% country wild bootstrap CI,paired_regions.csv,field/3/two_original,0,1e-05,***,T55.5
+T55,Coverage gap,Physical sciences,two_equalised,5060,-0.68938727019,-4.0487981498,1.90082775484,pp,95% country wild bootstrap CI,paired_regions.csv,field/3/two_equalised,0,0.62702,,T55.6
+T55,Coverage gap,Health sciences,two_original,2182,41.2633072711,34.426354989,46.093730286,pp,95% country wild bootstrap CI,paired_regions.csv,field/4/two_original,0,1e-05,***,T55.7
+T55,Coverage gap,Health sciences,two_equalised,2182,-2.17665461581,-4.37144734344,1.12620171172,pp,95% country wild bootstrap CI,paired_regions.csv,field/4/two_equalised,0,0.13066,,T55.8
+T55,Coverage gap,1998 to 2004,two_original,3034,32.1080867053,24.1588981772,38.1675767635,pp,95% country wild bootstrap CI,paired_regions.csv,period/0/two_original,0,1e-05,***,T55.9
+T55,Coverage gap,1998 to 2004,two_equalised,3034,-1.21548269354,-3.23696946713,1.4568417502,pp,95% country wild bootstrap CI,paired_regions.csv,period/0/two_equalised,0,0.26735,,T55.10
+T55,Coverage gap,2005 to 2011,two_original,4878,36.1208222069,30.7803965077,40.4729670063,pp,95% country wild bootstrap CI,paired_regions.csv,period/1/two_original,0,1e-05,***,T55.11
+T55,Coverage gap,2005 to 2011,two_equalised,4878,-1.29723356913,-4.16698933119,1.56636888319,pp,95% country wild bootstrap CI,paired_regions.csv,period/1/two_equalised,0,0.33809,,T55.12
+T55,Coverage gap,2012 to 2014,two_original,2683,39.50965175,33.4882011939,43.6796111068,pp,95% country wild bootstrap CI,paired_regions.csv,period/2/two_original,0,1e-05,***,T55.13
+T55,Coverage gap,2012 to 2014,two_equalised,2683,-2.04367539691,-5.87327638704,1.13228162704,pp,95% country wild bootstrap CI,paired_regions.csv,period/2/two_equalised,0,0.26622,,T55.14
+T55,Coverage gap,From a hub,two_original,7777,34.7743058127,28.8042334366,39.5733449906,pp,95% country wild bootstrap CI,paired_regions.csv,hub/1/two_original,0,1e-05,***,T55.15
+T55,Coverage gap,From a hub,two_equalised,7777,-1.10587507694,-3.60379146961,1.30552993458,pp,95% country wild bootstrap CI,paired_regions.csv,hub/1/two_equalised,0,0.33997,,T55.16
+T55,Coverage gap,Other origin,two_original,2818,38.7430536301,33.8242638976,42.9184800809,pp,95% country wild bootstrap CI,paired_regions.csv,hub/0/two_original,0,1e-05,***,T55.17
+T55,Coverage gap,Other origin,two_equalised,2818,-2.44800229204,-5.74079243192,1.61208890191,pp,95% country wild bootstrap CI,paired_regions.csv,hub/0/two_equalised,0,0.18643,,T55.18
+T56,Also omit return region,H,two_equalised_outside_both,10522,10.8270294176,,,%,Descriptive,paired_regions.csv,two_equalised_outside_both/H,,,,
+T56,Also omit return region,U,two_equalised_outside_both,10522,12.3555790905,,,%,Descriptive,paired_regions.csv,two_equalised_outside_both/U,,,,
+T56,Also omit return region,Hub minus other,two_equalised_outside_both,10522,-1.52854967289,-4.18226518272,1.19463600705,pp,95% country wild bootstrap CI,paired_regions.csv,two_equalised_outside_both,0,0.24658,,T56.3
+T56,Exactly two,H,two_groups,10592,0.155399962814,,,%,Descriptive,paired_regions.csv,two_groups/H,,,,
+T56,Exactly two,U,two_groups,10592,0.152393664153,,,%,Descriptive,paired_regions.csv,two_groups/U,,,,
+T56,Exactly two,Hub minus other,two_groups,10592,0.00300629866108,-0.0382798777306,0.0488942213268,pp,95% country wild bootstrap CI,paired_regions.csv,two_groups,0,0.88656,,T56.6
+T56,Exactly five,H,fixed_5,10503,1.33300207131,,,%,Descriptive,other_regions.csv,fixed_5/H,,,,
+T56,Exactly five,U,fixed_5,10503,1.28516010482,,,%,Descriptive,other_regions.csv,fixed_5/U,,,,
+T56,Exactly five,Hub minus other,fixed_5,10503,0.0478419664963,-0.293062658103,0.430670616904,pp,95% country wild bootstrap CI,other_regions.csv,fixed_5,0,0.78325,,T56.9
+T56,Exactly ten,H,fixed_10,9703,4.36148421949,,,%,Descriptive,other_regions.csv,fixed_10/H,,,,
+T56,Exactly ten,U,fixed_10,9703,4.47137830397,,,%,Descriptive,other_regions.csv,fixed_10/U,,,,
+T56,Exactly ten,Hub minus other,fixed_10,9703,-0.109894084477,-1.38561679164,1.26697771718,pp,95% country wild bootstrap CI,other_regions.csv,fixed_10,0,0.86279,,T56.12
+T56,Exactly twenty,H,fixed_20,8174,10.9365776448,,,%,Descriptive,other_regions.csv,fixed_20/H,,,,
+T56,Exactly twenty,U,fixed_20,8174,11.1498323186,,,%,Descriptive,other_regions.csv,fixed_20/U,,,,
+T56,Exactly twenty,Hub minus other,fixed_20,8174,-0.21325467376,-3.03734616817,2.93370108582,pp,95% country wild bootstrap CI,other_regions.csv,fixed_20,0,0.87007,,T56.15
+T57,A without a link,unadjusted,balanced,4137,1.77161105234,-0.35348837852,3.56077738929,pp,95% country wild bootstrap CI,return_associations.csv,main/zero_or_one/field/local_unlinked,0,0.08947,,T57.1
+T57,A without a link,field,adjusted,4137,1.8801144915,-0.022807770099,3.42508834352,pp,95% country wild bootstrap CI,return_associations.csv,main/zero_or_one/field/local_unlinked,0,0.05191,,T57.2
+T57,"A, any link status",field,adjusted,4137,2.55040184503,0.475540027446,4.50458047328,pp,95% country wild bootstrap CI,return_associations.csv,main/zero_or_one/field/routeA,0,0.02182,*,T57.3
+T57,O,field,adjusted,4137,-4.66878664052,-10.636075334,1.57043681775,pp,95% country wild bootstrap CI,return_associations.csv,main/zero_or_one/field/identifier,0,0.12254,,T57.4
+T57,Local (O and A),field,adjusted,4137,-2.11838479549,-6.56410313691,2.87663313012,pp,95% country wild bootstrap CI,return_associations.csv,main/zero_or_one/field/S,0,0.32361,,T57.5
+T57,A without a link,one,adjusted,3184,1.39836494741,-1.09224283759,3.56846859847,pp,95% country wild bootstrap CI,return_associations.csv,main/one/field/local_unlinked,0,0.2231,,T57.6
+T57,A without a link,domain,adjusted,6705,2.82481932503,0.837450149832,4.46324809483,pp,95% country wild bootstrap CI,return_associations.csv,main/zero_or_one/dom/local_unlinked,0,0.01249,*,T57.7
+T57,A without a link,"Later, field",adjusted,553,2.68123796484,-1.19417546195,7.26884220515,pp,95% country wild bootstrap CI,return_associations.csv,second/zero_or_one/field/local_unlinked,0,0.18474,,T57.8
+T57,A without a link,"Later, one",adjusted,435,3.95771306623,-0.943477119581,9.49832598191,pp,95% country wild bootstrap CI,return_associations.csv,second/one/field/local_unlinked,0,0.11375,,T57.9
+T57,All local,Hub origin,Context only,10258,55.4665121219,,,%,Descriptive,observed_routes.csv,S/H,,,,
+T57,All local,Other origin,Context only,10258,44.0625469562,,,%,Descriptive,observed_routes.csv,S/U,,,,
+T57,All local,Hub minus other,Context only,10258,11.4039651657,8.40022387581,15.2713305409,pp,95% country wild bootstrap CI,observed_routes.csv,S,0,1e-05,***,T57.12
+T57,O,Hub origin,Context only,10258,36.0136465414,,,%,Descriptive,observed_routes.csv,identifier/H,,,,
+T57,O,Other origin,Context only,10258,36.8327357706,,,%,Descriptive,observed_routes.csv,identifier/U,,,,
+T57,O,Hub minus other,Context only,10258,-0.819089229194,-4.31217202461,2.27110482224,pp,95% country wild bootstrap CI,observed_routes.csv,identifier,0,0.5625,,T57.15
+T57,A,Hub origin,Context only,10258,19.4528655806,,,%,Descriptive,observed_routes.csv,A/H,,,,
+T57,A,Other origin,Context only,10258,7.22981118568,,,%,Descriptive,observed_routes.csv,A/U,,,,
+T57,A,Hub minus other,Context only,10258,12.2230543949,9.21310967126,16.2324115535,pp,95% country wild bootstrap CI,observed_routes.csv,A,0,1e-05,***,T57.18
+T57,A without a link,Hub origin,Context only,10258,10.9292523086,,,%,Descriptive,observed_routes.csv,A_no_prior/H,,,,
+T57,A without a link,Other origin,Context only,10258,4.69691559643,,,%,Descriptive,observed_routes.csv,A_no_prior/U,,,,
+T57,A without a link,Hub minus other,Context only,10258,6.23233671214,4.16166745195,8.78074486328,pp,95% country wild bootstrap CI,observed_routes.csv,A_no_prior,0,1e-05,***,T57.21

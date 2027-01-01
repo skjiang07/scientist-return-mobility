@@ -1,0 +1,10 @@
+metric,wild_p
+strict_rep_any,0.45975
+strict_hit_any,0.3969
+external_rep_any,0.7673
+external_hit_any,0.18715
+knownfirm_rep_any,0.1007
+mutual_rep_any,0.4239
+old_rep_any,5e-05
+old_external_rep_any,0.32915
+all_rep_any,0.0001

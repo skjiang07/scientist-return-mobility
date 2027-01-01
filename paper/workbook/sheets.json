@@ -1,0 +1,212 @@
+{
+  "Guide": {
+    "cells": 189,
+    "formulas": 52,
+    "sha256": "98188d194738ae0aa4b132c44d466d12f10126e8cc2aadbe4f1e9ef65da11d78"
+  },
+  "Holm tests": {
+    "cells": 724,
+    "formulas": 546,
+    "sha256": "d082dd81bc331b76200870bf5c1d40e93bd3e99ded6afac8a2025f4380f30315"
+  },
+  "Planned tests": {
+    "cells": 133,
+    "formulas": 42,
+    "sha256": "e6a9953b1ba81b6c88c53151a1ad42594d17b637546fa72a4d9cb18ef4844f01"
+  },
+  "Pairs": {
+    "cells": 922,
+    "formulas": 383,
+    "sha256": "4b5d7ef7534afd462021cb81220b580f6420d207a6479a0eefbc895d86f187ee"
+  },
+  "Flows": {
+    "cells": 352,
+    "formulas": 162,
+    "sha256": "2ff708655105590d8eddf2630312e093b0e2b79926c3976e763bf110ea0146da"
+  },
+  "Fit and return": {
+    "cells": 164,
+    "formulas": 28,
+    "sha256": "cadfabe4940e25f1edb2734252eac94411a55cdb1af57e7eccd06160e1453790"
+  },
+  "Geography tests": {
+    "cells": 148,
+    "formulas": 28,
+    "sha256": "46ccde257c49b1e5682d6e9c3ba4806454b2dc8580c894255bec7bda29e5e22d"
+  },
+  "Human review": {
+    "cells": 285,
+    "formulas": 46,
+    "sha256": "8677ec87f20c32187913b8ba494b88e587cabbaaf581ce77b6a04b5af113ba85"
+  },
+  "Calibration": {
+    "cells": 432,
+    "formulas": 105,
+    "sha256": "6fbedc34ed14b3f343e5e240651b9ebae151c0eb91d2bf5f7182e56688e47404"
+  },
+  "Fig 1": {
+    "cells": 676,
+    "formulas": 0,
+    "sha256": "15ac764b3ceb1849f7d6377b038dcbfe54e394538b5c6f7940c3f7a0bf1452ed"
+  },
+  "Fig 2": {
+    "cells": 596,
+    "formulas": 0,
+    "sha256": "7e9e025f10a41519d2d6360acfc9a3efbb0b4142c2b06a2b2005931690a5d057"
+  },
+  "Fig 3": {
+    "cells": 1003,
+    "formulas": 54,
+    "sha256": "e2100b7b987c060b1a61a9e8109bfab07c4bdff9d3886dfecd8069b3dad3b3e4"
+  },
+  "Fig 4": {
+    "cells": 422,
+    "formulas": 63,
+    "sha256": "59571acf31ded2314327cb2e577fa6fba9a36f0ca9c4a572799f20ed238aa1e2"
+  },
+  "Fig S1": {
+    "cells": 760,
+    "formulas": 0,
+    "sha256": "efd7738a22dd89d09585a50e39cc922fcdcf701d6f5f4a99985e12a1b39fe1d3"
+  },
+  "Fig S2": {
+    "cells": 429,
+    "formulas": 0,
+    "sha256": "b7da21136df64096a12da1b7675d83a8743e5f6689043f9b8450a838b7bb5bca"
+  },
+  "Fig S3": {
+    "cells": 224,
+    "formulas": 0,
+    "sha256": "d011934e4061513ecb8b0398d094dc42e436e187ffa42d61dd0ec7c7f37c5880"
+  },
+  "Fig S4": {
+    "cells": 1015,
+    "formulas": 0,
+    "sha256": "829fc7ffcc4774180c1c13eaaef2b92db9f4bca50c9e76f59f2a3ceb8785076d"
+  },
+  "Fig S5": {
+    "cells": 318,
+    "formulas": 0,
+    "sha256": "acdef8284aa7c12ddf2b6388309e1c20a146c931a96eac60539b08caec658eb0"
+  },
+  "Fig S6": {
+    "cells": 513,
+    "formulas": 0,
+    "sha256": "7df4c6d2e0d0ba4df86040eea76fdcef4c698cc62240b211e61447428d49a5f3"
+  },
+  "Fig S7": {
+    "cells": 354,
+    "formulas": 0,
+    "sha256": "c54b0babb0f70f0f59944e13113e7a052f3a96056f6ab2e870b459000807f80e"
+  },
+  "Fig S8": {
+    "cells": 248,
+    "formulas": 0,
+    "sha256": "880bdd669980be338c534abc99422dbbdefedf57e5e3587e52041918de9c845c"
+  },
+  "Fig S9": {
+    "cells": 741,
+    "formulas": 0,
+    "sha256": "2c732182023f19d550c6f1fc7db10e8927fbbbdbb8a1509ab96501b0e0c1f49c"
+  },
+  "Fig S10": {
+    "cells": 186,
+    "formulas": 0,
+    "sha256": "b0b5dac9dcf202ebabc60b2b7c62333affc05fd5e0d38ecb1d1c04cbefd5d7c3"
+  },
+  "Fig S11": {
+    "cells": 886,
+    "formulas": 0,
+    "sha256": "5692a322497d2d3bf50b31fb87d1a43ff2c39e3a9ddc31fde76a19339e77133b"
+  },
+  "T1 Exchange": {
+    "cells": 118,
+    "formulas": 3,
+    "sha256": "55402b17f3d51fb302fa61f87e4baccf910009a494d265cd7dc5ac03bdd7ba9d"
+  },
+  "N17 Scales": {
+    "cells": 424,
+    "formulas": 18,
+    "sha256": "8bb4de06e252a47e960b7c36d2a6a998f3daa2d75d4f898e708774e01c30e7a6"
+  },
+  "N30 Exchanges": {
+    "cells": 502,
+    "formulas": 0,
+    "sha256": "2a8727ea6ebd1e683b4babe40c7cb817ed28b8da0e62f1a3d67344b02679841e"
+  },
+  "N31 Coverage": {
+    "cells": 1814,
+    "formulas": 0,
+    "sha256": "f9ab96bc07c087f0b63a019b8605efeead6830b753904edbf2237fbf903e6434"
+  },
+  "N32 Assessment": {
+    "cells": 600,
+    "formulas": 0,
+    "sha256": "40c70a3e7b3160c281360e59f9bbe8e0f706302558d61c001fa22001f34d810b"
+  },
+  "N34 Support": {
+    "cells": 524,
+    "formulas": 0,
+    "sha256": "8f23496154d56d70512a18bda7c988d4d078fadead82b2955681826bfeed52c0"
+  },
+  "N35 Peers": {
+    "cells": 352,
+    "formulas": 21,
+    "sha256": "d7e77b775ac838e8e6c075c4ab1d9cd625a97dbf66c74e830fe578d826690ee1"
+  },
+  "N36 Destinations": {
+    "cells": 496,
+    "formulas": 30,
+    "sha256": "2036c32f5e5f492b9891703e86b73d366ab431ad25f2640cbc0c468d44b437b6"
+  },
+  "N37 Subgroups": {
+    "cells": 704,
+    "formulas": 43,
+    "sha256": "d15a8b775b39e893fb373744866a30c21bbd54356ccd099c18a83216e7a7a9f5"
+  },
+  "N38 Routes": {
+    "cells": 820,
+    "formulas": 52,
+    "sha256": "b1947f6d15b6a62a280a3324de97b0ca413a91b6656daa31a7d9b692d67bb518"
+  },
+  "N40 Checks": {
+    "cells": 1102,
+    "formulas": 0,
+    "sha256": "f5eb068c34f7d16881abbb83a9cd6828c7fc8e1ce123c5442220ab9fd50f6be7"
+  },
+  "Further estimates": {
+    "cells": 1872,
+    "formulas": 0,
+    "sha256": "c4082694cf0296121ed1458955fd064bf5a1b0cde0fbd0d04e5470e9b6fbda30"
+  },
+  "T46 Topic fit": {
+    "cells": 137,
+    "formulas": 0,
+    "sha256": "23f61ad44e67c94c98c80b6496e7ef82555b11c29fe7ed10af0dcffc9230a1be"
+  },
+  "T47 Fixed sample": {
+    "cells": 114,
+    "formulas": 0,
+    "sha256": "494a003563aebeef06119214ea346c3b3e4c1e28792fa8c186391c0fc8f6ef90"
+  },
+  "T47 Partitions": {
+    "cells": 58,
+    "formulas": 0,
+    "sha256": "7b5d5d0ad4a9e7df53b97e10ad3038a4a8ad9f13cea01cd7cbce3e4548241b45"
+  },
+  "T48 Decomposition": {
+    "cells": 162,
+    "formulas": 0,
+    "sha256": "5732caba47546666cf63b2bc336cfe59c177650ab017d124026085c4492f5871"
+  },
+  "T48 Subgroups": {
+    "cells": 226,
+    "formulas": 0,
+    "sha256": "cc82597e01343cd5353c589f59f9f0007e91e0afd69a298d5e4f4700e64f3025"
+  },
+  "T49 Thresholds": {
+    "cells": 56,
+    "formulas": 0,
+    "sha256": "07c01471780d9f7d30337af28bdfc665ae52cd4a5b9071b6b721ce14c4cdb7f8"
+  }
+}

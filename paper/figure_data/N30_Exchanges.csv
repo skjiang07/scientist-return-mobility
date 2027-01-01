@@ -1,0 +1,43 @@
+Table,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID
+T50,Random excess,Main,Size,3532,2.93288142374,2.64834417734,3.21859529984,pp,"Central 95% of 1,000 partitions",estimates_main_original_1000.csv,art,,,,
+T50,Actual minus simulated mean,Main,Size,3532,-0.93962865362,-1.66902409874,-0.465434971279,pp,95% country wild bootstrap CI,estimates_main_original_1000.csv,delta,0,0.00255,**,T50.2
+T50,Able to move between groups,Main,Size,3532,2745.0,,,people,Descriptive,estimates_main_original_1000.csv,eligible,,,,
+T50,Random excess,Main,Frequencies,3532,1.95087567204,1.76265378548,2.15097962782,pp,"Central 95% of 1,000 partitions",estimates_main_geometry_1000.csv,art,,,,
+T50,Actual minus simulated mean,Main,Frequencies,3532,0.0423770980874,-0.138001931208,0.26496226545,pp,95% country wild bootstrap CI,estimates_main_geometry_1000.csv,delta,0,0.62307,,T50.5
+T50,Able to move between groups,Main,Frequencies,3532,1960.0,,,people,Descriptive,estimates_main_geometry_1000.csv,eligible,,,,
+T50,Random excess,Main,Origin mix,3532,1.90217862126,1.74304711318,2.0538892145,pp,"Central 95% of 1,000 partitions",estimates_main_within_1000.csv,art,,,,
+T50,Actual minus simulated mean,Main,Origin mix,3532,0.0910741488589,-0.0758235672868,0.274773688003,pp,95% country wild bootstrap CI,estimates_main_within_1000.csv,delta,0,0.36572,,T50.8
+T50,Able to move between groups,Main,Origin mix,3532,1403.0,,,people,Descriptive,estimates_main_within_1000.csv,eligible,,,,
+T50,Random excess,One ID,Size,2272,2.82919387294,2.51182805461,3.12910265019,pp,"Central 95% of 1,000 partitions",estimates_one-one_original_1000.csv,art,,,,
+T50,Actual minus simulated mean,One ID,Size,2272,-0.769425176756,-1.36378219485,-0.30409057813,pp,95% country wild bootstrap CI,estimates_one-one_original_1000.csv,delta,0,0.00093,***,T50.11
+T50,Able to move between groups,One ID,Size,2272,1623.0,,,people,Descriptive,estimates_one-one_original_1000.csv,eligible,,,,
+T50,Random excess,One ID,Frequencies,2272,1.94199731892,1.7026255457,2.18895604174,pp,"Central 95% of 1,000 partitions",estimates_one-one_geometry_1000.csv,art,,,,
+T50,Actual minus simulated mean,One ID,Frequencies,2272,0.117771377273,-0.19417124125,0.366386044013,pp,95% country wild bootstrap CI,estimates_one-one_geometry_1000.csv,delta,0,0.378,,T50.14
+T50,Able to move between groups,One ID,Frequencies,2272,1169.0,,,people,Descriptive,estimates_one-one_geometry_1000.csv,eligible,,,,
+T50,Random excess,One ID,Origin mix,2272,1.91994652013,1.73436155955,2.10385608884,pp,"Central 95% of 1,000 partitions",estimates_one-one_within_1000.csv,art,,,,
+T50,Actual minus simulated mean,One ID,Origin mix,2272,0.139822176061,-0.0730683344342,0.322729870376,pp,95% country wild bootstrap CI,estimates_one-one_within_1000.csv,delta,0,0.18947,,T50.17
+T50,Able to move between groups,One ID,Origin mix,2272,758.0,,,people,Descriptive,estimates_one-one_within_1000.csv,eligible,,,,
+T50,Random excess,Later,Size,826,2.58055024344,2.00495706889,3.11383287332,pp,"Central 95% of 1,000 partitions",estimates_second_original_1000.csv,art,,,,
+T50,Actual minus simulated mean,Later,Size,826,-1.88684391213,-4.52769245165,-0.498993151266,pp,95% country wild bootstrap CI,estimates_second_original_1000.csv,delta,0,0.0039,**,T50.20
+T50,Able to move between groups,Later,Size,826,590.0,,,people,Descriptive,estimates_second_original_1000.csv,eligible,,,,
+T50,Random excess,Later,Frequencies,826,1.12038347654,0.806765409537,1.44149233911,pp,"Central 95% of 1,000 partitions",estimates_second_geometry_1000.csv,art,,,,
+T50,Actual minus simulated mean,Later,Frequencies,826,-0.426677145233,-1.12498388923,1.25626182967e-06,pp,95% country wild bootstrap CI,estimates_second_geometry_1000.csv,delta,0,0.06242,,T50.23
+T50,Able to move between groups,Later,Frequencies,826,245.0,,,people,Descriptive,estimates_second_geometry_1000.csv,eligible,,,,
+T50,Random excess,Later,Origin mix,826,0.85763823717,0.666976834875,1.05537148214,pp,"Central 95% of 1,000 partitions",estimates_second_within_1000.csv,art,,,,
+T50,Actual minus simulated mean,Later,Origin mix,826,-0.163931905864,-0.377699558262,6.76368548697e-07,pp,95% country wild bootstrap CI,estimates_second_within_1000.csv,delta,0,0.12392,,T50.26
+T50,Able to move between groups,Later,Origin mix,826,55.0,,,people,Descriptive,estimates_second_within_1000.csv,eligible,,,,
+T51,Same origin,Before splitting,Identifier,3532,25.1195849896,,,%,Descriptive,estimates_main_original_1000.csv,all / 0,,,,
+T51,One origin,Before splitting,Identifier,3532,542.0,,,people,Descriptive,estimates_main_original_1000.csv,all / 0,,,,
+T51,Can vary,Before splitting,Identifier,3532,1105.0,,,people,Descriptive,estimates_main_original_1000.csv,all / 0,,,,
+T51,Expected,Before splitting,Identifier,3532,16.5123981583,,,%,Descriptive,estimates_main_original_1000.csv,all / 0,,,,
+T51,Excess,Before splitting,Identifier,3532,4.83528021086,,,pp,Descriptive,estimates_main_original_1000.csv,all / 0,,,,
+T51,Same origin,Random sizes fixed,Identifier,3532,29.5566153846,,,%,Descriptive,estimates_main_original_1000.csv,all / 1,,,,
+T51,One origin,Random sizes fixed,Identifier,3532,729.024,,,people,Descriptive,estimates_main_original_1000.csv,all / 1,,,,
+T51,Can vary,Random sizes fixed,Identifier,3532,603.359,,,people,Descriptive,estimates_main_original_1000.csv,all / 1,,,,
+T51,Expected,Random sizes fixed,Identifier,3532,18.4147969455,,,%,Descriptive,estimates_main_original_1000.csv,all / 1,,,,
+T51,Excess,Random sizes fixed,Identifier,3532,2.93288142374,,,pp,Descriptive,estimates_main_original_1000.csv,all / 1,,,,
+T51,Same origin,Actual supply,Identifier,3532,52.6974358974,,,%,Descriptive,estimates_main_original_1000.csv,all / 2,,,,
+T51,One origin,Actual supply,Identifier,3532,1589.0,,,people,Descriptive,estimates_main_original_1000.csv,all / 2,,,,
+T51,Can vary,Actual supply,Identifier,3532,651.0,,,people,Descriptive,estimates_main_original_1000.csv,all / 2,,,,
+T51,Expected,Actual supply,Identifier,3532,19.3544255991,,,%,Descriptive,estimates_main_original_1000.csv,all / 2,,,,
+T51,Excess,Actual supply,Identifier,3532,1.99325277012,,,pp,Descriptive,estimates_main_original_1000.csv,all / 2,,,,

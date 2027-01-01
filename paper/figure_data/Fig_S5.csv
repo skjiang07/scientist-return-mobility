@@ -1,0 +1,22 @@
+Panel,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID
+S5a,Route A observed,Hub,Identifier,7454,19.452865580572347,,,%,,hub_scales_official.csv,hub_observed,,,,
+S5a,Route A observed,Other,Identifier,2804,7.229811185677002,,,%,,hub_scales_official.csv,nonhub_observed,,,,
+S5a,Route A expected,Hub,Identifier,7454,10.315740089913085,,,%,,hub_scales_official.csv,hub_expected,,,,
+S5a,Route A expected,Other,Identifier,2804,1.663135386448641,,,%,,hub_scales_official.csv,nonhub_expected,,,,
+S5b,Observed minus expected,Hub,Identifier,7454,9.13712549065926,6.781105115024718,11.4931458662938,pp,Jackknife t,hub_scales_official.csv,hub_excess,0.0,4.0857487e-08,***,hub_scales_official:6:deletion
+S5b,Observed minus expected,Other,Identifier,2804,5.566675799228362,3.820111675164453,7.31323992329227,pp,Jackknife t,hub_scales_official.csv,nonhub_excess,0.0,9.9858904e-07,***,hub_scales_official:5:deletion
+S5c,Observed / expected,Hub,Identifier,7454,1.885745996992858,1.63922584398214,2.132266150003576,multiple,Jackknife t,hub_scales_official.csv,hub_oe,1.0,1.47945188e-07,***,hub_scales_official:11:deletion
+S5c,Observed / expected,Other,Identifier,2804,4.347097202420247,3.053734598008775,5.64045980683172,multiple,Jackknife t,hub_scales_official.csv,nonhub_oe,1.0,1.9492686632e-05,***,hub_scales_official:10:deletion
+S5d,"A, hub minus other",Unadjusted,Identifier,10258,12.223054394895339,9.2131096712604,16.232411139271782,pp,Wild bootstrap,number_of_institutions.csv,supply.C3.none.main,0.0,1e-05,***,number_of_institutions:3:published
+S5d,"A, hub minus other",Count,Identifier,10258,4.222215096831015,0.008928941118231,8.83330436409329,pp,Wild bootstrap,number_of_institutions.csv,supply.C3.number.main,0.0,0.04939,*,number_of_institutions:4:published
+S5d,"A, hub minus other",Count and size,Identifier,10258,3.985926036098312,-0.243784969165437,8.846391539007806,pp,Wild bootstrap,number_of_institutions.csv,supply.C3.number_size.main,0.0,0.06855,,number_of_institutions:5:published
+S5d,"A, hub minus other",Unadjusted,Group,10258,7.675537904602263,5.245144821635854,10.645573444925985,pp,Wild bootstrap,number_of_institutions.csv,supply.C3.none.main,0.0,1e-05,***,number_of_institutions:8:published
+S5d,"A, hub minus other",Count,Group,10258,1.669859694170775,-2.205121535932467,5.54749082535113,pp,Wild bootstrap,number_of_institutions.csv,supply.C3.number.main,0.0,0.36989,,number_of_institutions:9:published
+S5d,"A, hub minus other",Count and size,Group,10258,1.258826378067993,-1.775245523665484,5.042311158698027,pp,Wild bootstrap,number_of_institutions.csv,supply.C3.number_size.main,0.0,0.53776,,number_of_institutions:10:published
+S5d,"A, hub minus other",Unadjusted,Site,10258,3.295177645786236,1.569803803147748,5.120044908105752,pp,Wild bootstrap,number_of_institutions.csv,supply.C3.none.main,0.0,0.00023,***,number_of_institutions:13:published
+S5d,"A, hub minus other",Count,Site,10258,-1.161728438609629,-3.619915881789053,1.214416997267614,pp,Wild bootstrap,number_of_institutions.csv,supply.C3.number.main,0.0,0.29329,,number_of_institutions:14:published
+S5d,"A, hub minus other",Count and size,Site,10258,-0.405039436619317,-2.460765214230905,1.298340349364124,pp,Wild bootstrap,number_of_institutions.csv,supply.C3.number_size.main,0.0,0.6361,,number_of_institutions:15:published
+S5e,A adjusted for count,All,Identifier,10258,4.222215096831024,0.229836058283681,8.214594135378368,pp,Jackknife t,C3_supply_overlap.csv,all / ln / 10,0.0,0.0391099265549,*,C3_supply_overlap:2:deletion
+S5e,A adjusted for count,Broad bands,Identifier,3157,3.60829978805505,0.234810601023796,6.981788975086303,pp,Jackknife t,C3_supply_overlap.csv,2xN / ln / 10,0.0,0.037222154086546,*,C3_supply_overlap:10:deletion
+S5e,A adjusted for count,Fine bands,Identifier,2023,4.820111217564343,0.853768259262609,8.786454175866078,pp,Jackknife t,C3_supply_overlap.csv,sqrt2xN / ln / 10,0.0,0.01982820459324,*,C3_supply_overlap:13:deletion
+S5e,A adjusted for count,Shared range,Identifier,1311,3.538265736443623,-2.356816100741244,9.43334757362849,pp,Jackknife t,C3_supply_overlap.csv,within_range / ln / 10,0.0,0.22425415239931,,C3_supply_overlap:7:deletion

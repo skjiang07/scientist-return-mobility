@@ -1,0 +1,10 @@
+Table,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID
+T1,Former region outside O,Observed,Identifier,6255,27.450039968025578,,,%,,main_comparisons.csv,C1.obs.main,,,,
+T1,Former region outside O,Expected,Identifier,6255,15.354585131894485,,,%,,main_comparisons.csv,C1.exp.main,,,,
+T1,Former region outside O,Excess,Identifier,6255,12.095454836131093,8.623892571027596,15.943622209429764,pp,Wild bootstrap (data only),main_comparisons.csv,C1.main,0.0,1e-05,***,main_comparisons:1:published
+T1,Former region outside O,Observed,Group,5727,21.197834817530993,,,%,,main_comparisons.csv,C1.obs.main,,,,
+T1,Former region outside O,Expected,Group,5727,11.864624585297712,,,%,,main_comparisons.csv,C1.exp.main,,,,
+T1,Former region outside O,Excess,Group,5727,9.333210232233283,5.740759833855692,13.356734061380244,pp,Wild bootstrap (data only),main_comparisons.csv,C1.main,0.0,1e-05,***,main_comparisons:12:published
+T1,Former region outside O,Observed,Site,5046,11.236623067776456,,,%,,main_comparisons.csv,C1.obs.main,,,,
+T1,Former region outside O,Expected,Site,5046,6.217439556084027,,,%,,main_comparisons.csv,C1.exp.main,,,,
+T1,Former region outside O,Excess,Site,5046,5.01918351169243,2.751737110278852,8.322372170441204,pp,Wild bootstrap (data only),main_comparisons.csv,C1.main,0.0,1e-05,***,main_comparisons:23:published

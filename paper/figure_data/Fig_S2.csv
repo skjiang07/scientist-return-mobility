@@ -1,0 +1,36 @@
+Panel,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID
+S2a,Same or related,Program,Identifier,1798,37.54171301446051,,,%,,printed_address_readings.csv,program / share_same,,,,
+S2a,Unreadable,Program,Identifier,1798,6.395995550611791,,,%,,printed_address_readings.csv,program / share_not_readable,,,,
+S2a,Different,Program,Identifier,1798,56.062291434927694,,,%,,printed_address_readings.csv,program / share_different,,,,
+S2a,Same or related,AI model,Identifier,1798,9.343715239154616,,,%,,printed_address_readings.csv,model / share_same,,,,
+S2a,Unreadable,AI model,Identifier,1798,0.111234705228031,,,%,,printed_address_readings.csv,model / share_not_readable,,,,
+S2a,Different,AI model,Identifier,1798,90.54505005561735,,,%,,printed_address_readings.csv,model / share_different,,,,
+S2a,Same or related,"Revised, group",Identifier,1798,30.978865406006673,,,%,,printed_address_readings.csv,corrected / share_same,,,,
+S2a,Unreadable,"Revised, group",Identifier,1798,6.507230255839822,,,%,,printed_address_readings.csv,corrected / share_not_readable,,,,
+S2a,Different,"Revised, group",Identifier,1798,62.5139043381535,,,%,,printed_address_readings.csv,corrected / share_different,,,,
+S2a,Same or related,"Revised, names only",Identifier,1798,2.780867630700778,,,%,,printed_address_readings.csv,corrected_names / share_same,,,,
+S2a,Unreadable,"Revised, names only",Identifier,1798,8.676307007786429,,,%,,printed_address_readings.csv,corrected_names / share_not_readable,,,,
+S2a,Different,"Revised, names only",Identifier,1798,88.5428253615128,,,%,,printed_address_readings.csv,corrected_names / share_different,,,,
+S2b,"A gap, 1998–2014",Program,Identifier,10258,6.245875774858152,4.198083073677889,8.840245083510723,pp,Wild bootstrap,printed_addresses.csv,address.C3.program.a.main,0.0,3e-05,***,printed_addresses:1:published
+S2b,"A gap, 2015–2019",Program,Identifier,2449,6.944207053823106,4.483585808759065,9.58442072504965,pp,Wild bootstrap,printed_addresses.csv,address.C3.program.a.second,0.0,6e-05,***,printed_addresses:39:published
+S2b,"A gap, 1998–2014",AI model,Identifier,10258,11.292635782264828,8.07318354725541,15.200853073896482,pp,Wild bootstrap,printed_addresses.csv,address.C3.model.a.main,0.0,1e-05,***,printed_addresses:12:published
+S2b,"A gap, 2015–2019",AI model,Identifier,2449,10.59397499832287,7.352816439645583,15.4352008296815,pp,Wild bootstrap,printed_addresses.csv,address.C3.model.a.second,0.0,5e-05,***,printed_addresses:44:published
+S2b,"A gap, 1998–2014","Revised, group",Identifier,10258,7.250473439786125,4.923156247922128,9.9601389671017,pp,Wild bootstrap,printed_addresses.csv,address.C3.corrected.a.main,0.0,1e-05,***,printed_addresses:19:published
+S2b,"A gap, 2015–2019","Revised, group",Identifier,2449,6.653797037729911,4.484525058949,9.331651901679134,pp,Wild bootstrap,printed_addresses.csv,address.C3.corrected.a.second,0.0,0.0001,***,printed_addresses:48:published
+S2b,"A gap, 1998–2014","Revised, names only",Identifier,10258,11.341783438898835,8.390509590656887,15.30190463009615,pp,Wild bootstrap,printed_addresses.csv,address.C3.corrected_names.a.main,0.0,1e-05,***,printed_addresses:26:published
+S2b,"A gap, 2015–2019","Revised, names only",Identifier,2449,10.096267426104896,6.973553322876262,14.631651031862152,pp,Wild bootstrap,printed_addresses.csv,address.C3.corrected_names.a.second,0.0,2e-05,***,printed_addresses:52:published
+S2c,Former name on O paper,Year 2,Identifier,482,94.81327800829875,,,%,,former_institution_in_address.csv,named_percent,,,,
+S2c,Former name on O paper,Year 3,Identifier,623,96.46869983948636,,,%,,former_institution_in_address.csv,named_percent,,,,
+S2c,Former name on O paper,Year 4,Identifier,685,96.2043795620438,,,%,,former_institution_in_address.csv,named_percent,,,,
+S2c,Former name on O paper,Year 5,Identifier,621,96.77938808373591,,,%,,former_institution_in_address.csv,named_percent,,,,
+S2c,Former name on O paper,Year 6,Identifier,504,97.22222222222221,,,%,,former_institution_in_address.csv,named_percent,,,,
+S2c,Former name on O paper,Year 7,Identifier,405,97.28395061728395,,,%,,former_institution_in_address.csv,named_percent,,,,
+S2c,Former name on O paper,Year 8,Identifier,310,98.70967741935483,,,%,,former_institution_in_address.csv,named_percent,,,,
+S2c,Former name on O paper,Year 9,Identifier,236,97.88135593220339,,,%,,former_institution_in_address.csv,named_percent,,,,
+S2c,Former name on O paper,Year 10,Identifier,194,97.9381443298969,,,%,,former_institution_in_address.csv,named_percent,,,,
+S2d,Regional excess outside O,Group,Group,5727,9.333210232233283,5.740759833855692,13.356734061380244,pp,Wild bootstrap,main_comparisons.csv,C1.main,0.0,1e-05,***,main_comparisons:12:published
+S2d,Regional excess outside O,Program,Group,5455,6.730416131989001,3.558716899817374,10.637925403163852,pp,Wild bootstrap,printed_addresses.csv,address.C1.program.a.main,0.0,1e-05,***,printed_addresses:4:published
+S2d,Regional excess outside O,AI model,Group,5653,8.610592605696091,5.076683101093959,12.592003094459493,pp,Wild bootstrap,printed_addresses.csv,address.C1.model.a.main,0.0,1e-05,***,printed_addresses:15:published
+S2d,Timing contrast,Group,Group,7665,8.778388557177871,4.221374295390285,13.46008891078194,pp,Wild bootstrap,main_comparisons.csv,C2.main,0.0,0.01205,*,main_comparisons:20:published
+S2d,Timing contrast,Program,Group,7456,8.04091570713744,2.56932248716192,14.38400209409822,pp,Wild bootstrap,printed_addresses.csv,address.C2.program.a,0.0,0.01653,*,printed_addresses:5:published
+S2d,Timing contrast,AI model,Group,7572,8.167858974339286,3.026684728312098,13.237580820536234,pp,Wild bootstrap,printed_addresses.csv,address.C2.model.a,0.0,0.01697,*,printed_addresses:16:published

@@ -1,0 +1,29 @@
+Panel,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID
+S7a,Former J / return J,Excluded,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former J / return K,Other local,Example,4,1.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former J / return L,Different region,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former J / return M,Different region,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former K / return J,Other local,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former K / return K,Excluded,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former K / return L,Different region,Example,4,1.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former K / return M,Different region,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former L / return J,Different region,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former L / return K,Different region,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former L / return L,Excluded,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former L / return M,Other local,Example,4,1.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former M / return J,Different region,Example,4,1.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former M / return K,Different region,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former M / return L,Other local,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7a,Former M / return M,Excluded,Example,4,0.0,,,Selected (1/0),Illustration only,Illustration,One complete assignment,,,,
+S7b,Regional excess outside O,Linked,Identifier,1149,35.29838120104439,27.78100301946178,42.10959702297883,pp,Wild bootstrap,earlier_links.csv,pretie.connected.main,0.0,1e-05,***,earlier_links:2:published
+S7b,Regional excess outside O,No recorded link,Identifier,5106,6.8776214257736,3.028192238471375,11.177259239513798,pp,Wild bootstrap,earlier_links.csv,pretie.not_connected.main,0.0,0.0015,**,earlier_links:3:published
+S7b,Regional excess outside O,Linked,Group,650,15.10750769230769,7.53713581649095,23.196801355697545,pp,Wild bootstrap,earlier_links.csv,pretie.connected.main,0.0,9e-05,***,earlier_links:8:published
+S7b,Regional excess outside O,No recorded link,Group,5077,8.589885759306677,5.301481159844441,12.249010258821937,pp,Wild bootstrap,earlier_links.csv,pretie.not_connected.main,0.0,1e-05,***,earlier_links:9:published
+S7b,Regional excess outside O,Linked,Site,519,5.570154142581888,1.162647321684832,10.198071549717174,pp,Wild bootstrap,earlier_links.csv,pretie.connected.main,0.0,0.00928,**,earlier_links:14:published
+S7b,Regional excess outside O,No recorded link,Site,4527,4.953167660702452,2.647448766220106,8.208402807555284,pp,Wild bootstrap,earlier_links.csv,pretie.not_connected.main,0.0,1e-05,***,earlier_links:15:published
+S7c,Mean random excess,Group sizes,Identifier,3532,2.93288142374,2.64834417734,3.21859529984,pp,"Central 95% of 1,000 partitions",estimates_main_original_1000.csv,art,,,,
+S7c,Actual minus random,Group sizes,Identifier,3532,-0.93962865362,-1.66902409874,-0.465434971279,pp,95% country wild bootstrap CI,estimates_main_original_1000.csv,delta,0,0.00255,**,S7c.original
+S7c,Mean random excess,Sizes and origin frequencies,Identifier,3532,1.95087567204,1.76265378548,2.15097962782,pp,"Central 95% of 1,000 partitions",estimates_main_geometry_1000.csv,art,,,,
+S7c,Actual minus random,Sizes and origin frequencies,Identifier,3532,0.0423770980874,-0.138001931208,0.26496226545,pp,95% country wild bootstrap CI,estimates_main_geometry_1000.csv,delta,0,0.62307,,S7c.geometry
+S7c,Mean random excess,Sizes and exact origin mix,Identifier,3532,1.90217862126,1.74304711318,2.0538892145,pp,"Central 95% of 1,000 partitions",estimates_main_within_1000.csv,art,,,,
+S7c,Actual minus random,Sizes and exact origin mix,Identifier,3532,0.0910741488589,-0.0758235672868,0.274773688003,pp,95% country wild bootstrap CI,estimates_main_within_1000.csv,delta,0,0.36572,,S7c.within

@@ -1,0 +1,49 @@
+Panel,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID
+S1a,Regional excess outside O,Main sample,Identifier,6255,12.095454836131093,8.623892571027596,15.943622209429765,pp,Wild bootstrap,main_comparisons.csv,C1.main,0.0,1e-05,***,main_comparisons:1:published
+S1a,Regional excess outside O,Main sample,Group,5727,9.333210232233283,5.740759833855692,13.356734061380243,pp,Wild bootstrap,main_comparisons.csv,C1.main,0.0,1e-05,***,main_comparisons:12:published
+S1a,Regional excess outside O,Main sample,Site,5046,5.01918351169243,2.751737110278852,8.322372170441204,pp,Wild bootstrap,main_comparisons.csv,C1.main,0.0,1e-05,***,main_comparisons:23:published
+S1a,Regional excess outside O,2015–2019,Identifier,1474,10.309806648575304,6.682319749258062,12.880581244260632,pp,Wild bootstrap,main_comparisons.csv,C1.second,0.0,0.00027,***,main_comparisons:45:published
+S1a,Regional excess outside O,2015–2019,Group,1401,8.76378301213419,4.585245631597236,11.9157164026114,pp,Wild bootstrap,main_comparisons.csv,C1.second,0.0,0.00046,***,main_comparisons:53:published
+S1a,Regional excess outside O,2015–2019,Site,1233,4.56095701540957,2.163813144010053,7.624861934449366,pp,Wild bootstrap,main_comparisons.csv,C1.second,0.0,0.00216,**,main_comparisons:61:published
+S1a,Regional excess outside O,Five years,Identifier,4372,10.96802493138152,7.686542736789107,14.24194197327811,pp,Wild bootstrap,main_comparisons.csv,C1.five_years,0.0,2e-05,***,main_comparisons:77:published
+S1a,Regional excess outside O,Five years,Group,4037,8.637839980183305,5.005760245505142,12.077388929954893,pp,Wild bootstrap,main_comparisons.csv,C1.five_years,0.0,4e-05,***,main_comparisons:85:published
+S1a,Regional excess outside O,Five years,Site,3569,4.548555617820118,2.666768668736095,7.209086885499935,pp,Wild bootstrap,main_comparisons.csv,C1.five_years,0.0,0.00052,***,main_comparisons:93:published
+S1a,Regional excess outside O,Baseline through 2009,Identifier,3568,12.4862990470852,8.712381402399487,16.784854770966376,pp,Wild bootstrap,narrower_comparisons.csv,C1.by2009,0.0,1e-05,***,narrower_comparisons:48:published
+S1a,Regional excess outside O,Baseline through 2009,Group,3217,9.443455082374884,5.680732048957132,13.575792216850722,pp,Wild bootstrap,narrower_comparisons.csv,C1.by2009,0.0,1e-05,***,narrower_comparisons:51:published
+S1a,Regional excess outside O,Baseline through 2009,Site,2817,4.987335818246362,2.74999701399567,7.665204252622857,pp,Wild bootstrap,narrower_comparisons.csv,C1.by2009,0.0,2e-05,***,narrower_comparisons:54:published
+S1b,"A, hub minus other",Main sample,Identifier,10258,12.223054394895344,9.213109671260403,16.2324115535446,pp,Wild bootstrap,main_comparisons.csv,C3.main,0.0,1e-05,***,main_comparisons:5:published
+S1b,"A, hub minus other",Main sample,Group,10258,7.675537904602263,5.245144489799365,10.645574108598963,pp,Wild bootstrap,main_comparisons.csv,C3.main,0.0,1e-05,***,main_comparisons:16:published
+S1b,"A, hub minus other",Main sample,Site,10258,3.295177645786237,1.569803577067962,5.120044908105749,pp,Wild bootstrap,main_comparisons.csv,C3.main,0.0,0.00023,***,main_comparisons:27:published
+S1b,"A, hub minus other",2015–2019,Identifier,2449,10.892287743530026,7.657444637512173,15.830603242525914,pp,Wild bootstrap,main_comparisons.csv,C3.second,0.0,3e-05,***,main_comparisons:49:published
+S1b,"A, hub minus other",2015–2019,Group,2449,7.309352666864263,4.921509877654907,10.205729365892495,pp,Wild bootstrap,main_comparisons.csv,C3.second,0.0,0.00023,***,main_comparisons:57:published
+S1b,"A, hub minus other",2015–2019,Site,2449,2.90255458274455,0.125256879727806,6.155111341048897,pp,Wild bootstrap,main_comparisons.csv,C3.second,0.0,0.04026,*,main_comparisons:65:published
+S1b,"A, hub minus other",Five years,Identifier,7668,10.205507790128452,8.173841726121088,12.805450366854888,pp,Wild bootstrap,main_comparisons.csv,C3.five_years,0.0,1e-05,***,main_comparisons:81:published
+S1b,"A, hub minus other",Five years,Group,7668,6.705073709503394,4.84708482860863,8.763098242331758,pp,Wild bootstrap,main_comparisons.csv,C3.five_years,0.0,3e-05,***,main_comparisons:89:published
+S1b,"A, hub minus other",Five years,Site,7668,2.740450702722946,0.50470429704089,4.86250040862125,pp,Wild bootstrap,main_comparisons.csv,C3.five_years,0.0,0.01108,*,main_comparisons:97:published
+S1b,"A, hub minus other",Baseline through 2009,Identifier,6100,12.851879022415376,9.78689377413365,17.321915577168706,pp,Wild bootstrap,narrower_comparisons.csv,C3.by2009,0.0,1e-05,***,narrower_comparisons:49:published
+S1b,"A, hub minus other",Baseline through 2009,Group,6100,7.808271512202374,5.012828528133088,11.218703738668344,pp,Wild bootstrap,narrower_comparisons.csv,C3.by2009,0.0,3e-05,***,narrower_comparisons:52:published
+S1b,"A, hub minus other",Baseline through 2009,Site,6100,3.632564236503515,1.646553010665126,5.740788678561815,pp,Wild bootstrap,narrower_comparisons.csv,C3.by2009,0.0,0.00297,**,narrower_comparisons:55:published
+S1c,Timing contrast,Full sample,Identifier,7992,9.35322382573944,5.652592976443868,13.327569409628278,pp,Wild bootstrap,main_comparisons.csv,C2.main,0.0,0.00151,**,main_comparisons:9:published
+S1c,Timing contrast,Full sample,Group,7665,8.778388557177871,4.221374295390285,13.460088910781941,pp,Wild bootstrap,main_comparisons.csv,C2.main,0.0,0.01205,*,main_comparisons:20:published
+S1c,Timing contrast,Full sample,Site,7297,7.352793241255406,1.923093855919268,12.963841790493861,pp,Wild bootstrap,main_comparisons.csv,C2.main,0.0,0.03047,*,main_comparisons:31:published
+S1c,Timing contrast,Full sample,Identifier,7992,9.35322382573944,5.730900013699898,13.245406158727535,pp,Webb weights,main_comparisons.csv,C2.main,0.0,0.00163,**,main_comparisons:9:webb
+S1c,Timing contrast,Full sample,Group,7665,8.778388557177871,4.319918504484213,13.351077290573183,pp,Webb weights,main_comparisons.csv,C2.main,0.0,0.00911,**,main_comparisons:20:webb
+S1c,Timing contrast,Full sample,Site,7297,7.352793241255406,1.972869424976374,12.831324403340409,pp,Webb weights,main_comparisons.csv,C2.main,0.0,0.02863,*,main_comparisons:31:webb
+S1c,Timing contrast,Full sample,Identifier,7992,9.35322382573944,5.891789675971397,12.814657975507481,pp,Jackknife t,main_comparisons.csv,C2.main,0.0,1.6210518491e-05,***,main_comparisons:9:jack
+S1c,Timing contrast,Full sample,Group,7665,8.778388557177871,4.713247568542642,12.843529545813102,pp,Jackknife t,main_comparisons.csv,C2.main,0.0,0.00023444676083,***,main_comparisons:20:jack
+S1c,Timing contrast,Full sample,Site,7297,7.352793241255406,2.338191299440537,12.367395183070276,pp,Jackknife t,main_comparisons.csv,C2.main,0.0,0.006447988150153,**,main_comparisons:31:jack
+S1c,Timing contrast,Leave one country out,Identifier,7992,9.35322382573944,8.410135543051137,10.278155198224484,pp,Omission range,main_comparisons.csv,C2.main,,,,
+S1c,Timing contrast,Leave one country out,Group,7665,8.778388557177871,7.601029515979832,9.909651005112815,pp,Omission range,main_comparisons.csv,C2.main,,,,
+S1c,Timing contrast,Leave one country out,Site,7297,7.352793241255406,5.89893695292767,8.795749974281879,pp,Omission range,main_comparisons.csv,C2.main,,,,
+S1d,"A, hub minus other",Full sample,Identifier,10258,12.223054394895344,9.213109671260403,16.2324115535446,pp,Wild bootstrap,main_comparisons.csv,C3.main,0.0,1e-05,***,main_comparisons:5:published
+S1d,"A, hub minus other",Full sample,Group,10258,7.675537904602263,5.245144489799365,10.645574108598963,pp,Wild bootstrap,main_comparisons.csv,C3.main,0.0,1e-05,***,main_comparisons:16:published
+S1d,"A, hub minus other",Full sample,Site,10258,3.295177645786237,1.569803577067962,5.120044908105749,pp,Wild bootstrap,main_comparisons.csv,C3.main,0.0,0.00023,***,main_comparisons:27:published
+S1d,"A, hub minus other",Full sample,Identifier,10258,12.223054394895344,9.220006899236342,16.145988031759483,pp,Webb weights,main_comparisons.csv,C3.main,0.0,3e-05,***,main_comparisons:5:webb
+S1d,"A, hub minus other",Full sample,Group,10258,7.675537904602263,5.228584189697648,10.596390631194371,pp,Webb weights,main_comparisons.csv,C3.main,0.0,3e-05,***,main_comparisons:16:webb
+S1d,"A, hub minus other",Full sample,Site,10258,3.295177645786237,1.591460664388079,5.100665122501559,pp,Webb weights,main_comparisons.csv,C3.main,0.0,0.00053,***,main_comparisons:27:webb
+S1d,"A, hub minus other",Full sample,Identifier,10258,12.223054394895344,8.967722398702808,15.47838639108788,pp,Jackknife t,main_comparisons.csv,C3.main,0.0,7.0897467e-08,***,main_comparisons:5:jack
+S1d,"A, hub minus other",Full sample,Group,10258,7.675537904602263,5.097010984342882,10.254064824861644,pp,Jackknife t,main_comparisons.csv,C3.main,0.0,2.783240243e-06,***,main_comparisons:16:jack
+S1d,"A, hub minus other",Full sample,Site,10258,3.295177645786237,1.577695163055667,5.012660128516806,pp,Jackknife t,main_comparisons.csv,C3.main,0.0,0.000607623755456,***,main_comparisons:27:jack
+S1d,"A, hub minus other",Leave one country out,Identifier,10258,12.223054394895344,11.697049736992714,13.057405568337622,pp,Omission range,main_comparisons.csv,C3.main,,,,
+S1d,"A, hub minus other",Leave one country out,Group,10258,7.675537904602263,7.183290527890623,8.411921663869311,pp,Omission range,main_comparisons.csv,C3.main,,,,
+S1d,"A, hub minus other",Leave one country out,Site,10258,3.295177645786237,2.718470998433779,3.725570861554169,pp,Omission range,main_comparisons.csv,C3.main,,,,

@@ -1,0 +1,86 @@
+{
+  "Fig1": {
+    "width": 1010,
+    "height": 886,
+    "render144": "5aed25fcb1fa8c7aae3f7dd84f3b95de9eae05ab377b629d3f7e0d78ef5d7a41",
+    "pip_render144": "bd134028d1593e73210cbce15ea5e88d242c5dd8c2fc4cb2dd81132dfea90315",
+    "content": "302fab00891a3fc3e18c03acf9a806747e9dad7c6423a110a3e140a1d26c58d0"
+  },
+  "Fig3": {
+    "width": 1010,
+    "height": 756,
+    "render144": "2521b939c71cecf7f5777aa15c44dcce8ea76458a32d74db4740116d725efeca",
+    "pip_render144": "be7c7d8f69b8704a3ef8d8cedf57d5250dc40e33e01ce90283665c37ef4bd597",
+    "content": "1e595508217db54a5df016ec91e00e8e1479bc4015e29d093be3e5840caff2f1"
+  },
+  "Fig4": {
+    "width": 1010,
+    "height": 980,
+    "render144": "e8c7a5ca5835164411d6ca90fc5d41dc834fa93fbca7c58869d1021eb98617eb",
+    "pip_render144": "b77fdc675dfd51d84def663026f9b9962f3b0f69366685157700a34bbb33cc1b",
+    "content": "4eb39b41f8d3e9352790e39afb6da50448526ed991939f4936edbe801ccfd394"
+  },
+  "FigS1": {
+    "width": 1010,
+    "height": 796,
+    "render144": "5c85bf6386bf0263ddca0386bdcb44a9ac42f76c13c6951e4be1d5d6d1976cd0",
+    "pip_render144": "02f662a0b62335a1919816fd99dfb4587f0cd575bd5ece7a8d8441c4abc51ea9",
+    "content": "a60e9f77bdb112ff78b28b22690c41472ad29169db00de0ae82d9d76ad171269"
+  },
+  "FigS2": {
+    "width": 1010,
+    "height": 744,
+    "render144": "d81a5f33483d994e2976bd2ff62606d07712aac1d151e27470307f4ef9905933",
+    "pip_render144": "1452ee1f011f6a09f79b77374425de1b0e492d6d8d85871113447e898a392c6a",
+    "content": "ee6fa9b27dce0ceb046272295a7fe719b82385a88b9c7c2055873d47754757a6"
+  },
+  "FigS3": {
+    "width": 1010,
+    "height": 650,
+    "render144": "fc53f6c3d89abd8b49d7e90f6277b63e424132911787440279bcbf02f239ca67",
+    "pip_render144": "edcb7336659d8064faa1b872226625a228049379cdc15f0c9fd253d04a30491e",
+    "content": "10c8b6fdcc0b001771bf8e81007753b7d5b2cd6f372fc375809a4e8e31c4afc2"
+  },
+  "FigS6": {
+    "width": 1010,
+    "height": 668,
+    "render144": "e455b951bdd6f548361acdf086b96c1b5c118f5f3e3d75396fc90e0a3c15d51e",
+    "pip_render144": "908521cb98137fecc27eb22b5479d7fed2d764a3aa56505daf4e25635ddcf2d4",
+    "content": "112f1a45f9530c0c80c7ef7d6edf0fde736d58ef9da78b0b8732c1f7d44e4298"
+  },
+  "HubComparisons": {
+    "width": 1010,
+    "height": 612,
+    "render144": "5ca85af2d6978caf7c09d56a9d3b69a532acdec430eae2a54064ef4d2210e1ad",
+    "pip_render144": "8678e1a61252dd76792465697d882574f5d26c5bd69daa3ca6f27b8cbd132035",
+    "content": "7e945e0ee4646efa8f38f1096a75049783c25e96bd2c00824517fd0898516358"
+  },
+  "OriginComparisons": {
+    "width": 1010,
+    "height": 1076,
+    "render144": "7f40f0404b6f998091c4546ad670e6a8cfe31b301a52d0c502f9931bd6aaddbc",
+    "pip_render144": "a70c87e8abf3bacf22014b5ffa766d87712dea61e10de0578c390b7122684007",
+    "content": "976bd07ba31ffda700365742522c6f34ebc213972804f1207bd418f5a8d69071"
+  },
+  "Fig2": {
+    "width": 1010,
+    "height": 908,
+    "render144": "00a1e09ac5f9951de4171590a79c995921c0495fdb79f56ccfdd13e0b0cb3a09",
+    "pip_render144": "057986ba3539315fdf92409f30df700bbd91b15f9fb3dc64916eced15bbf8df3",
+    "content": "783d8d8131c435b0b92ad6e823f6aa70111ec69c23b8a397cbadc8d53ec1e01a"
+  },
+  "FigS7": {
+    "width": 1010,
+    "height": 642,
+    "render144": "2db42edcdd068de68f7779b20ad9fe3500b611159d7ce0e62decbdd44627ad9b",
+    "pip_render144": "089c1eb2659926bbb3a4d494ec2c9de2f2dc790453079c76f3b1a1365082019d",
+    "content": "50c261bf375b817ceaa6ee2de0079e0cf273b0c6144cb5e2d3ec5370e386fa2e"
+  },
+  "FigS8": {
+    "width": 1010,
+    "height": 678,
+    "render144": "43d78bced8eae5be1209f6a416a960cea64d38aed09acd8e4968dfff829d1aba",
+    "pip_render144": "e1f4b220bc66bc8acd4c043aeebded4187b549fe1c7bbbe34667471885557e0e",
+    "content": "14c10c9525c369579b67de6c27a307ff44a8cd08a15d54eaa5b87ed42c5f439e"
+  }
+}

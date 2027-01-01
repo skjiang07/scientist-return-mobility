@@ -1,0 +1,44 @@
+Panel,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID,Non-hub O to A (%)
+S6a,"A, hub",Both separate,Identifier,60,45.0,,,people,,review_s6a.csv,group = A from a hub,,,,Note 28,
+S6a,"A, hub",Split,Identifier,60,11.0,,,people,,review_s6a.csv,group = A from a hub,,,,Note 28,
+S6a,"A, hub",Both same or related,Identifier,60,4.0,,,people,,review_s6a.csv,group = A from a hub,,,,Note 28,
+S6a,"A, non-hub",Both separate,Identifier,60,45.0,,,people,,review_s6a.csv,group = A from elsewhere,,,,Note 28,
+S6a,"A, non-hub",Split,Identifier,60,8.0,,,people,,review_s6a.csv,group = A from elsewhere,,,,Note 28,
+S6a,"A, non-hub",Both same or related,Identifier,60,7.0,,,people,,review_s6a.csv,group = A from elsewhere,,,,Note 28,
+S6a,"O, hub",Both separate,Identifier,6,0.0,,,people,,review_s6a.csv,group = O from a hub,,,,Note 28,
+S6a,"O, hub",Split,Identifier,6,1.0,,,people,,review_s6a.csv,group = O from a hub,,,,Note 28,
+S6a,"O, hub",Both same or related,Identifier,6,5.0,,,people,,review_s6a.csv,group = O from a hub,,,,Note 28,
+S6a,"O, non-hub",Both separate,Identifier,4,2.0,,,people,,review_s6a.csv,group = O from elsewhere,,,,Note 28,
+S6a,"O, non-hub",Split,Identifier,4,0.0,,,people,,review_s6a.csv,group = O from elsewhere,,,,Note 28,
+S6a,"O, non-hub",Both same or related,Identifier,4,2.0,,,people,,review_s6a.csv,group = O from elsewhere,,,,Note 28,
+S6a,D control,Both separate,Identifier,10,10.0,,,people,,review_s6a.csv,group = D control,,,,Note 28,
+S6a,D control,Split,Identifier,10,0.0,,,people,,review_s6a.csv,group = D control,,,,Note 28,
+S6a,D control,Both same or related,Identifier,10,0.0,,,people,,review_s6a.csv,group = D control,,,,Note 28,
+S6b,Automated only,Program,Identifier,10258,6.2458757748581,4.1980830736779,8.8402450835107,pp,Wild cluster,automatic_C3.csv,program,0.0,3e-05,***,Note 28,
+S6b,Automated only,Language model,Identifier,10258,11.292635782265,8.0731835472554,15.200853073896,pp,Wild cluster,automatic_C3.csv,model,0.0,1e-05,***,Note 28,
+S6b,Calibrated,Program,Identifier,10258,10.081232460594,7.1496990497878,13.312091128209,pp,"Calibration, 20000 draws",planned.csv,reader1,,,,Note 28,
+S6b,Calibrated,Language model,Identifier,10258,10.838857687349,7.9976806239563,14.385780467194,pp,"Calibration, 20000 draws",planned.csv,reader2,,,,Note 28,
+S6b,With count,Program,Identifier,10258,3.2057825666917,-0.15706873001495,6.4258943323889,pp,"Calibration, 100000 draws",supply.csv,"reader1, ln",,,,Note 28,
+S6b,With count,Language model,Identifier,10258,4.1862920097877,0.79953557106184,7.6435392519202,pp,"Calibration, 100000 draws",supply.csv,"reader2, ln",,,,Note 28,
+S6b,With count and size,Program,Identifier,10258,2.9572072705899,-0.4182276278403,6.2810046537021,pp,"Calibration, 100000 draws",supply.csv,"reader1, ln+ls",,,,Note 28,
+S6b,With count and size,Language model,Identifier,10258,3.983844360568,0.51315082004437,7.5839810363419,pp,"Calibration, 100000 draws",supply.csv,"reader2, ln+ls",,,,Note 28,
+S6c,Both required,Program,Identifier,10258,8.6131896280633,5.7939819251343,11.860631083639,pp,"Calibration, 100000 draws",rater_sensitivity.csv,"reader1, unanimous",,,,Note 28,
+S6c,Both required,Language model,Identifier,10258,9.7202278304614,6.8637857083166,13.21565751444,pp,"Calibration, 100000 draws",rater_sensitivity.csv,"reader2, unanimous",,,,Note 28,
+S6c,First rater,Program,Identifier,10258,10.626923545886,7.6896487958118,13.952914832228,pp,"Calibration, 100000 draws",rater_sensitivity.csv,"reader1, first_person",,,,Note 28,
+S6c,First rater,Language model,Identifier,10258,11.346767028135,8.5127751262446,14.802226772522,pp,"Calibration, 100000 draws",rater_sensitivity.csv,"reader2, first_person",,,,Note 28,
+S6c,Second rater,Program,Identifier,10258,9.5355413753019,6.5675689739402,12.719994325234,pp,"Calibration, 100000 draws",rater_sensitivity.csv,"reader1, second_person",,,,Note 28,
+S6c,Second rater,Language model,Identifier,10258,10.330948346563,7.5540526991615,13.784840147928,pp,"Calibration, 100000 draws",rater_sensitivity.csv,"reader2, second_person",,,,Note 28,
+S6c,Either sufficient,Program,Identifier,10258,11.549275293125,8.6026564044738,14.787572792713,pp,"Calibration, 100000 draws",rater_sensitivity.csv,"reader1, at_least_one",,,,Note 28,
+S6c,Either sufficient,Language model,Identifier,10258,11.957487544236,9.2619178461025,15.33805398777,pp,"Calibration, 100000 draws",rater_sensitivity.csv,"reader2, at_least_one",,,,Note 28,
+S6d,Reclassify non-hub O,Program,Identifier,10258,10.081232460594,,,pp,,sensitivity_O.csv,"reader1, hub rate = 0%",,,,Note 28,0.0
+S6d,Reclassify non-hub O,Program,Identifier,10258,6.3979588835377,,,pp,,sensitivity_O.csv,"reader1, hub rate = 0%",,,,Note 28,10.0
+S6d,Reclassify non-hub O,Program,Identifier,10258,2.7146853064815,,,pp,,sensitivity_O.csv,"reader1, hub rate = 0%",,,,Note 28,20.0
+S6d,Reclassify non-hub O,Program,Identifier,10258,0.0,,,pp,,sensitivity_O.csv,"reader1, hub rate = 0%",,,,Note 28,27.370305924034
+S6d,Reclassify non-hub O,Program,Identifier,10258,-0.96858827057481,,,pp,,sensitivity_O.csv,"reader1, hub rate = 0%",,,,Note 28,30.0
+S6d,Reclassify non-hub O,Program,Identifier,10258,-4.6518618476311,,,pp,,sensitivity_O.csv,"reader1, hub rate = 0%",,,,Note 28,40.0
+S6d,Reclassify non-hub O,Language model,Identifier,10258,10.838857687349,,,pp,,sensitivity_O.csv,"reader2, hub rate = 0%",,,,Note 28,0.0
+S6d,Reclassify non-hub O,Language model,Identifier,10258,7.1555841102924,,,pp,,sensitivity_O.csv,"reader2, hub rate = 0%",,,,Note 28,10.0
+S6d,Reclassify non-hub O,Language model,Identifier,10258,3.4723105332362,,,pp,,sensitivity_O.csv,"reader2, hub rate = 0%",,,,Note 28,20.0
+S6d,Reclassify non-hub O,Language model,Identifier,10258,0.0,,,pp,,sensitivity_O.csv,"reader2, hub rate = 0%",,,,Note 28,29.427240362665
+S6d,Reclassify non-hub O,Language model,Identifier,10258,-0.21096304382011,,,pp,,sensitivity_O.csv,"reader2, hub rate = 0%",,,,Note 28,30.0
+S6d,Reclassify non-hub O,Language model,Identifier,10258,-3.8942366208764,,,pp,,sensitivity_O.csv,"reader2, hub rate = 0%",,,,Note 28,40.0

@@ -1,0 +1,54 @@
+Panel,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID,Flow count,Before (%),After (%)
+S9a,US,Change by country,Regional,1229,-0.736758020769,,,pp,,concentration_groups.csv,orig=US,,,,Note 23,,6.16514068569,5.42838266492
+S9a,JP,Change by country,Regional,1106,-2.9511950421,,,pp,,concentration_groups.csv,orig=JP,,,,Note 23,,13.9257271712,10.9745321291
+S9a,CN,Change by country,Regional,1034,-3.93291433678,,,pp,,concentration_groups.csv,orig=CN,,,,Note 23,,13.9820336482,10.0491193114
+S9a,IN,Change by country,Regional,971,-3.59321340082,,,pp,,concentration_groups.csv,orig=IN,,,,Note 23,,11.7971785641,8.20396516333
+S9a,DE,Change by country,Regional,884,0.0994972023087,,,pp,,concentration_groups.csv,orig=DE,,,,Note 23,,12.2562691605,12.3557663628
+S9a,CA,Change by country,Regional,724,0.127744922068,,,pp,,concentration_groups.csv,orig=CA,,,,Note 23,,27.7394065245,27.8671514466
+S9a,ES,Change by country,Regional,591,-1.41301742946,,,pp,,concentration_groups.csv,orig=ES,,,,Note 23,,20.2557358047,18.8427183753
+S9a,KR,Change by country,Regional,499,-14.2454809332,,,pp,,concentration_groups.csv,orig=KR,,,,Note 23,,43.1849984106,28.9395174773
+S9a,AU,Change by country,Regional,475,1.23413069212,,,pp,,concentration_groups.csv,orig=AU,,,,Note 23,,21.9174657906,23.1515964827
+S9a,IL,Change by country,Regional,414,-0.666075507821,,,pp,,concentration_groups.csv,orig=IL,,,,Note 23,,21.9859948823,21.3199193745
+S9a,FR,Change by country,Regional,396,-5.37490519847,,,pp,,concentration_groups.csv,orig=FR,,,,Note 23,,70.5393835298,65.1644783313
+S9a,IT,Change by country,Regional,367,0.494150156252,,,pp,,concentration_groups.csv,orig=IT,,,,Note 23,,10.3388445019,10.8329946582
+S9a,BR,Change by country,Regional,348,-4.74905043871,,,pp,,concentration_groups.csv,orig=BR,,,,Note 23,,24.383407142,19.6343567033
+S9a,NL,Change by country,Regional,251,1.58402870278,,,pp,,concentration_groups.csv,orig=NL,,,,Note 23,,17.3426434193,18.9266721221
+S9a,CH,Change by country,Regional,237,-1.91250433288,,,pp,,concentration_groups.csv,orig=CH,,,,Note 23,,22.0965964591,20.1840921262
+S9a,SE,Change by country,Regional,235,0.502776345388,,,pp,,concentration_groups.csv,orig=SE,,,,Note 23,,19.8388523941,20.3416287395
+S9a,GR,Change by country,Regional,127,0.426004441752,,,pp,,concentration_groups.csv,orig=GR,,,,Note 23,,27.080557238,27.5065616798
+S9a,PL,Change by country,Regional,124,-1.64490527394,,,pp,,concentration_groups.csv,orig=PL,,,,Note 23,,26.3645673323,24.7196620584
+S9a,AT,Change by country,Regional,116,-7.66176274797,,,pp,,concentration_groups.csv,orig=AT,,,,Note 23,,37.4289375582,29.7671748103
+S9a,RU,Change by country,Regional,98,-7.23440891508,,,pp,,concentration_groups.csv,orig=RU,,,,Note 23,,45.8622236773,38.6278147623
+S9a,IR,Change by country,Regional,95,-26.4269369075,,,pp,,concentration_groups.csv,orig=IR,,,,Note 23,,59.0868475537,32.6599106462
+S9a,MY,Change by country,Regional,85,-0.294869866105,,,pp,,concentration_groups.csv,orig=MY,,,,Note 23,,16.1215585979,15.8266887318
+S9a,FI,Change by country,Regional,84,-3.61957282913,,,pp,,concentration_groups.csv,orig=FI,,,,Note 23,,39.9641106443,36.3445378151
+S9a,NZ,Change by country,Regional,70,-5.70918367347,,,pp,,concentration_groups.csv,orig=NZ,,,,Note 23,,30.2091836735,24.5
+S9a,PT,Change by country,Regional,35,-15.8253968254,,,pp,,concentration_groups.csv,orig=PT,,,,Note 23,,44.0,28.1746031746
+S9a,Pooled,Change across all countries,Regional,10595,-2.66691169553,,,pp,,concentration.csv,"main, all, person-weighted",,,,Note 23,,20.4670058901,17.8000941946
+S9b,Main sample,Change across samples,Regional,10595,-2.66691169553,-4.40950800635,-1.09483075884,pp,Wild bootstrap,concentration.csv,pool=main & scope=all & weight=n & metric=distinct,0.0,0.00061,***,"T33, T35 or T37",,,
+S9b,One ID at each end,Change across samples,Regional,6690,-2.50827651362,-4.408801184,-0.7891918127,pp,Wild bootstrap,pathways.csv,definition=one-one & rule=identifier & contrast=concentration,0,0.00051,***,Note 29,,,
+S9b,"Omit IN, JP and KR",Change across samples,Regional,8019,-1.79503709935,-3.31478308287,-0.478976696033,pp,Wild bootstrap,robustness.csv,tag=without_IN_JP_KR | distinct_ sign=1,0.0,0.00473,**,"T33, T35 or T37",,,
+S9b,Urban areas,Change across samples,Regional,9673,-2.13236608224,-3.54643715828,-0.799932875235,pp,Wild bootstrap,robustness.csv,tag=functional_areas | distinct_ sign=1,0.0,0.00073,***,"T33, T35 or T37",,,
+S9b,Printed addresses,Change across samples,Regional,7489,-2.55795944919,-4.92756082597,-0.502688827357,pp,Wild bootstrap,place_concentration.csv,pool=main & source=text & tag=core,0.0,0.01092,*,"T33, T35 or T37",,,
+S9b,Later cohort,Change across samples,Regional,2555,-2.96592465795,-6.00822615454,-0.689358517205,pp,Wild bootstrap,concentration.csv,pool=second & scope=all & weight=n & metric=distinct,0.0,0.00858,**,"T33, T35 or T37",,,
+S9b,ORCID jobs,Change across samples,Regional,1542,-2.1024314521,-4.66129502786,-0.180381562916,pp,Wild bootstrap,job_concentration.csv,tag=jobs,0.0,0.02555,*,"T33, T35 or T37",,,
+S9b,ORCID place names,Change across samples,Regional,1368,-1.76019470729,-4.11723074333,0.12042037842,pp,Wild bootstrap,job_concentration.csv,tag=text,0.0,0.06745,,"T33, T35 or T37",,,
+S9c,From a hub to a hub,Observed destinations on D,Regional,3169,57.0211423162,,,%,,directions.csv,"main, all, HH",,,,T31,1807.0,,
+S9c,From a hub to a non-hub,Observed destinations on D,Regional,3169,42.9788576838,,,%,,directions.csv,"main, all, HU",,,,T31,1362.0,,
+S9c,From a non-hub to a hub,Observed destinations on D,Regional,1568,65.0510204082,,,%,,directions.csv,"main, all, UH",,,,T31,1020.0,,
+S9c,From a non-hub to a non-hub,Observed destinations on D,Regional,1568,34.9489795918,,,%,,directions.csv,"main, all, UU",,,,T31,548.0,,
+S9d,Non-hub to hub,Contribution to change,Regional,10595,2.69129413354,1.97186029815,3.51299818123,pp,Wild bootstrap,concentration.csv,pool=main & scope=all & weight=n & metric=part_UH,0.0,1e-05,***,T33 and Note 23,1020.0,,
+S9d,Hub to non-hub,Contribution to change,Regional,10595,-4.55667770079,-5.80582773322,-3.51624979796,pp,Wild bootstrap,concentration.csv,pool=main & scope=all & weight=n & metric=part_HU,0.0,1e-05,***,T33 and Note 23,1362.0,,
+S9d,Between hubs,Contribution to change,Regional,10595,-0.751996916859,-1.64646867043,0.0561713772475,pp,Wild bootstrap,concentration.csv,pool=main & scope=all & weight=n & metric=part_HH,0.0,0.07687,,T33 and Note 23,1807.0,,
+S9d,Between non-hubs,Contribution to change,Regional,10595,-0.0495312114182,-0.0947080951585,-0.00896937865387,pp,Wild bootstrap,concentration.csv,pool=main & scope=all & weight=n & metric=part_UU,0.0,0.01609,*,T33 and Note 23,548.0,,
+S9d,Total,Contribution to change,Regional,10595,-2.66691169553,-4.40950800635,-1.09483075884,pp,Wild bootstrap,concentration.csv,pool=main & scope=all & weight=n & metric=distinct,0.0,0.00061,***,T33 and Note 23,,,
+S9e,Origin country,Hub minus non-hub origin,Regional,62667,0.399125394813,-1.48576851304,3.80135419953,pp,"Country signs, enumerated",departure_exact.csv,measure=national,0.0,0.732289910316,,T27,,,
+S9e,Former region,Hub minus non-hub origin,Regional,62667,2.10483649998,0.984640741104,3.98468878669,pp,"Country signs, enumerated",departure_exact.csv,measure=S,0.0,0.000119984149933,***,T27,,,
+S9e,Another region,Hub minus non-hub origin,Regional,62667,-1.80612193945,-2.81386436947,-0.870301380512,pp,"Country signs, enumerated",departure_exact.csv,measure=D,0.0,0.0101007819176,*,T27,,,
+S9e,To a hub,Hub minus non-hub origin,Regional,62667,-1.98105463031,-3.12006594158,-1.16809196811,pp,"Country signs, enumerated",departure_exact.csv,measure=D_to_H,0.0,0.00148302316666,**,T27,,,
+S9e,To a non-hub,Hub minus non-hub origin,Regional,62667,0.174932690855,-0.300110993901,0.884068539603,pp,"Country signs, enumerated",departure_exact.csv,measure=D_to_U,0.0,0.492111623287,,T27,,,
+S9e,Region unresolved,Hub minus non-hub origin,Regional,62667,0.100410834286,-0.547564633444,0.932871925625,pp,"Country signs, enumerated",departure_exact.csv,measure=missing,0.0,0.747999668121,,T27,,,
+S9f,Observed,Hub minus non-hub origin,Regional,4529,-10.9829171323,-19.0828965157,-5.32930603109,pp,Wild bootstrap,standard_D.csv,pool=main & by=orig.period.dom & reference=field | difference_obs_ sign=-1,0.0,1e-05,***,T32a and Note 22,,,
+S9f,Origin allowed,Hub minus non-hub origin,Regional,4529,0.613593953568,0.28986877367,1.07588005406,pp,Wild bootstrap,standard_D.csv,pool=main & by=orig.period.dom & reference=field | all_ sign=-1,0.0,0.00564,**,T32a and Note 22,,,
+S9f,Origin excluded,Hub minus non-hub origin,Regional,4529,-10.7217848646,-17.608450968,-6.05815161212,pp,Wild bootstrap,standard_D.csv,pool=main & by=orig.period.dom & reference=field | difference_ref_ sign=-1,0.0,1e-05,***,T32a and Note 22,,,
+S9f,Residual gap,Hub minus non-hub origin,Regional,4529,-0.261132267719,-4.10770341789,4.82986423545,pp,Wild bootstrap,standard_D.csv,pool=main & by=orig.period.dom & reference=field |  sign=-1,0.0,0.88561,,T32a and Note 22,,,

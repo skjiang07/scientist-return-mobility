@@ -1,0 +1,5 @@
+﻿mode,pool,route,n,G,regions,median,min_regions,max_regions
+wide,later,Au,185,21,4880,27,7,82
+wide,later,Du,782,24,22430,31,7,51
+wide,main,Au,750,25,20559,27,7,82
+wide,main,Du,2618,25,77223,31,7,82

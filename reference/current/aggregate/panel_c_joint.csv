@@ -1,0 +1,7 @@
+balance,measure,strata,both,hub_only,other_only,neither,countries_with_both,mass_per_arm,mass_with_both,share_with_both_pct
+field,person_before,122,25,53,2,42,6,613,257,41.924959217
+field,person_after,122,18,43,4,57,6,613,207,33.7683523654
+field,count_after,122,12,31,6,73,5,613,147,23.9804241436
+domain,person_before,79,19,40,0,20,6,672,386,57.4404761905
+domain,person_after,79,14,36,2,27,6,672,328,48.8095238095
+domain,count_after,79,9,25,3,42,6,672,220,32.7380952381

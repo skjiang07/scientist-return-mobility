@@ -1,0 +1,152 @@
+{
+  "Fig1": {
+    "render144": "5aed25fcb1fa8c7aae3f7dd84f3b95de9eae05ab377b629d3f7e0d78ef5d7a41",
+    "size_pt": [
+      504.57,
+      443.0
+    ],
+    "text": "0255075100Shareofreturnees(%)IdentifierGroupSite38.317.044.743.212.144.749.65.644.70204060Shareofreturnees(%)Region(O+A)Former(O)Otherlocal(A)MYESPLBRITJPSEAURUGRCNFICAINATCHNLNZDEILPTUSIRKRFROrigincountry0204060Excess(pp)aThreeroutesbacktotheorigincountrybUnrestrictedexchangeRegionsknownatbothendsn=10,595FormerregionOFormerinstitution4,060AAnotherinstitution1,798OtherregionDAnyinstitution4,737ReturninstitutionFormerinstitutionJJKKLLMMFormerinstitution(O)Otherlocalinstitution(A)Otherregion(D)Oneassignment24possibleintotalcHowtheinstitutionaldefinitionchangesthesplitdRegionalexcessanditstwocomponentsFormer(O)Otherlocal(A)Elsewhere(D)ObservedExpectedExcess(pp)+35.0***+31.4***+3.5*eExcessbyorigincountryFormerregion(O+A)Formerinstitution(O)",
+    "structure": "302fab00891a3fc3e18c03acf9a806747e9dad7c6423a110a3e140a1d26c58d0",
+    "pip_render144": "bd134028d1593e73210cbce15ea5e88d242c5dd8c2fc4cb2dd81132dfea90315"
+  },
+  "Fig2": {
+    "render144": "2521b939c71cecf7f5777aa15c44dcce8ea76458a32d74db4740116d725efeca",
+    "size_pt": [
+      504.57,
+      378.0
+    ],
+    "text": "2345678910Yearsafterbaseline0481216Returnsper1,000peoplestillatriskEarly(2–5years)Later(6–10years)Timetoconfirmedreturn0102030Excess(pp)28.019.411.512.3−15−10−5051015Changeinexcess(pp)FormerinstitutionRegion,excludingODifferenceinchanges*********05101520Differenceinchanges(pp)MaincomparisonCommonpoolNoowndestinationSamedenominatorOmityears2and3*********aFirstconfirmedreturnsbExcessintworeturncohortsFormer(O)Otherlocal(A)Elsewhere(D)RegionunresolvedFormerinstitution,allreturnees(n=7,992)Formerregion,excludingO(n=5,264)cLaterminusearlybydefinitiondTimingcontrastunderdifferentrestrictionsIdentifierGroupSiteMainSensitivityanalysis",
+    "structure": "1e595508217db54a5df016ec91e00e8e1479bc4015e29d093be3e5840caff2f1",
+    "pip_render144": "be7c7d8f69b8704a3ef8d8cedf57d5250dc40e33e01ce90283665c37ef4bd597"
+  },
+  "Fig3": {
+    "render144": "ae9b962c8e87e8b704bb5ca73e179c293bee7656e1dd14784ce22e95b72a1551",
+    "size_pt": [
+      504.57,
+      452.0
+    ],
+    "text": "05101520Shareofreturnees(%)0123456Observed/expected036912Regionalexcess(pp)05101520Hubminusotherorigins(pp)010203040Hubminusotherregions(pp)ITCAUSJPINAUCNKRDEESBRILNLSEPLGRMYATFICHFRIRRUPTNZ−100102030405060Hubminusother(pp)aReturnstoanotherlocalinstitutionObservedExpectedExcess(pp)bThesamereturnsrelativetoexpectationSame10,258returneesMultipleHubHub+9.14***1.89***OtherOther+5.57***4.35***Hubminusother+3.57*pp[1.50,5.43]Hub/other0.43***[0.33,0.53]cRegionalexcesswithoutrecordedlinksExcludelinksinallpairingsExcess(pp)Anytopicfit+8.64***Similarfit+6.21***OneIDeach+5.77***Beyond50km+2.28*dHubgapunderrestrictedexchange360of2,227canswitchlocalstatusGap(pp)Observed+10.91**Expected,full+10.16**Excess,initial+3.34*Excess,full+0.75Fullminusinitial−2.59pp[−6.14,0.33]AnyfitandsimilarfitSame5,048returneeseMultipleorganizationscoveringatopic10,595returneesGap(pp)All+35.83***Equal−1.46Equalminusall−37.29***pp[−42.92,−30.74]fTopiccoveragegapacross25countriesAllorganizationsEqualnumbers",
+    "structure": "6eaf801d7bd604e3a6d3ade6a88c43be6d4055129d2a78851bf6b349972aecc7",
+    "pip_render144": "a5f8283e7d5a480df0f2d89fb3d9cd57dca42ed43387c371748a880d33fee3c6"
+  },
+  "Fig4": {
+    "render144": "7b8f0acce61e91a2877c03ae8d1d7d1fd118ba6b2524c28e28439ccdbc5b2b80",
+    "size_pt": [
+      504.57,
+      468.0
+    ],
+    "text": "−4−2024Gaininpredictionscore010203040Gaininpredictionscore00.511.522.5Reductioninmeanlogloss(%)−200204060Differenceinpredictiongains−80−4004080Gaininpredictionscore−80−4004080GaininpredictionscoreaLocalreturnwithoutarecordedlink3,384returneeswithcomparablepeersGainAddownprofile+0.74Replaceonepeer−0.48Addtopeermean+0.53bWhatpersonaltopicshelppredictSame3,041people,twolevelsGainFormerorother−0.94Whichother+7.53Region,total+6.58Organization+33.44***cPairedgainsrelativetoinitiallossSame3,041returneesGain(%)Region0.26Organization1.68Paireddifference+1.42***pp[0.88,1.96]dOrganizationminusregionSpecificationDifferenceMaincomparison+26.86***Widersets+26.57***Addsubfield+16.52**Excludelaterlinks+25.59Equalweights+26.03Latercohort+11.34eOrganizationgiventheregionofreturnSeparatemodelsbyrouteFormerregionnGainMain670+51.75Nolaterlinks290+33.82Latercohort172+8.99AnotherregionnGainMain2,373+26.86***Nolaterlinks961+23.05Latercohort755+31.42Formerminusanotherregion,mainsamples+24.89[−12.37,62.15]",
+    "structure": "7de335915d24124a81a38e0d97e4c4eebaa0a9667178fadb07d9605a52ff59b7",
+    "pip_render144": "d074b861408cf1cacf8ecc82bc9da352ee13b47f5e7841576ca6aafb9e7e10e3"
+  },
+  "FigS11": {
+    "render144": "e36f20b40793adff9f7fb98ac72ef4b014d6569a037d722954b61da0b4e6f1cf",
+    "size_pt": [
+      504.57,
+      362.83
+    ],
+    "text": "987654321Yearsbeforetheconfirmationyear0255075100Shareofreturnees(%)afirstconfirmingyearAnyinstitutionintheorigincountryRouteofreturnFormerinstitutionAnotherinstitution,formerregionAnotherregion987654321Yearsbeforetheconfirmationyear0255075100Shareofreturnees(%)bfirstconfirmingyearAformerinstitution987654321Yearsbeforetheconfirmationyear0255075100Shareofreturnees(%)cfirstconfirmingyearAninstitutionoftheconfirmationyear0255075100Institutionalshareoftheregionalexcess(%)89.9Alllocatedreturneesn=10,59588.9Listedonebetweenbaselineand2yearsbeforeconfirmationn=7,12991.7Listednonebetweenbaselineand2yearsbeforeconfirmationn=3,46691.3Listednonebetweenbaselineand3yearsbeforeconfirmationn=5,03876.3Listednone(2yearsbefore)andreturnedafter6to10yearsn=853dByaffiliationintheorigincountrywhileabroadShareoftheexcessatformerinstitutions",
+    "structure": "20df4e5824f9eee2c2043ef33b7d3facd511b2fd2fac3349dd7f9664f7ff14b8",
+    "pip_render144": "a842916d32cc833d3e9527270e3184a2b0b68d631edf53d7a76c3b9a6894d1e4"
+  },
+  "FigS1": {
+    "render144": "5c85bf6386bf0263ddca0386bdcb44a9ac42f76c13c6951e4be1d5d6d1976cd0",
+    "size_pt": [
+      504.57,
+      398.0
+    ],
+    "text": "05101520Regionalexcess(pp)Mainsample2015–2019FiveyearsThrough2009***********************************05101520A,hubminusother(pp)Mainsample2015–2019FiveyearsThrough2009*******************************05101520Differenceinchanges(pp)MainintervalWebbweightsJackknifetOmitonecountry*****************05101520A,hubminusother(pp)MainintervalWebbweightsJackknifetOmitonecountry***************************aRegionalreturnafterexcludingOIdentifierGroupSitebLocalreturnthroughanotherinstitutionIdentifierGroupSitecTimingcontrastIdentifierGroupSitedHubcontrastIdentifierGroupSite",
+    "structure": "a60e9f77bdb112ff78b28b22690c41472ad29169db00de0ae82d9d76ad171269",
+    "pip_render144": "02f662a0b62335a1919816fd99dfb4587f0cd575bd5ece7a8d8441c4abc51ea9"
+  },
+  "FigS10": {
+    "render144": "70d47bf6a4fee9bc1ff6bf11cb8f03b171b1a8093ffda0f667b70840f4856650",
+    "size_pt": [
+      504.57,
+      140.0
+    ],
+    "text": "USINCNDEJPCAKRILAUITESNLBRCHFRSEIR−200204060DifferenceingainsOrganizationalminusregionalgainbyorigincountryOrderedbynumberofreturnees515363338324273243201126998786686358474238n",
+    "structure": "05d979fd67cc8568a5fc166a7bb4ce6ac8efe88e5c3bf52774532fe86cb024c9",
+    "pip_render144": "2507960555a685f330caf7ff1570a0db30be465a77a5111a3b8ca508a7f88c34"
+  },
+  "FigS2": {
+    "render144": "d81a5f33483d994e2976bd2ff62606d07712aac1d151e27470307f4ef9905933",
+    "size_pt": [
+      504.57,
+      372.0
+    ],
+    "text": "0255075100ShareofAcases(%)ProgramAImodelRevised,groupRevised,namesonly3865699131763989051015A,hubminusother(pp)ProgramAImodelRevised,groupRevised,namesonly************************2345678910Yearsafterbaseline0255075100Addressnamesformerinstitutionorgroup(%)051015Contrast(pp)Region,groupRegion,programRegion,AITime,groupTime,programTime,AI************aClassificationofprintedaddressesbCasesclassifiedasdifferentcNamesinaddressesonrouteOdEstimatesafterreclassificationSameUnreadableDifferentMainsample2015–2019",
+    "structure": "ee6fa9b27dce0ceb046272295a7fe719b82385a88b9c7c2055873d47754757a6",
+    "pip_render144": "1452ee1f011f6a09f79b77374425de1b0e492d6d8d85871113447e898a392c6a"
+  },
+  "FigS3": {
+    "render144": "fc53f6c3d89abd8b49d7e90f6277b63e424132911787440279bcbf02f239ca67",
+    "size_pt": [
+      504.57,
+      325.0
+    ],
+    "text": "05101520ExcessafterexcludingO(pp)SimilarareasPriorlinksbarredBothBoth,repeateddestinationBoth,factor-of-twobands************************−20−1001020Possiblerange(pp)A,hubminusotherRegionalshare,laterminusearlyaRegionalexcessundertighterrestrictionsRestrictedexchangeMainexchange,samepeoplen3,7054,9212,9132,6171,943bBoundsforunresolvedreturnregionsUnrestrictedRecord-compatibleKnownonly",
+    "structure": "10c8b6fdcc0b001771bf8e81007753b7d5b2cd6f372fc375809a4e8e31c4afc2",
+    "pip_render144": "edcb7336659d8064faa1b872226625a228049379cdc15f0c9fd253d04a30491e"
+  },
+  "FigS6": {
+    "render144": "e455b951bdd6f548361acdf086b96c1b5c118f5f3e3d75396fc90e0a3c15d51e",
+    "size_pt": [
+      504.57,
+      334.0
+    ],
+    "text": "0255075100Shareofcases(%)A,hubA,non-hubO,hubO,non-hubDcontrol4511445871522100481216A,hubminusotherorigins(pp)AutomatedonlyCalibratedWithcountWithcountandsize******0481216A,hubminusotherorigins(pp)BothrequiredFirstraterSecondraterEithersufficient010203040Non-hubOreclassifiedasA(%)−404812Unadjustedgap(pp)27.4%29.4%aInitialratingsbyrouteandoriginBothseparateSplitBothsameorrelatedbCalibrationrestrictedtoAcandidatesProgramLanguagemodelcSensitivitytodisagreementProgramLanguagemodeldOreassignmentbeforesupplyadjustmentProgramLanguagemodel",
+    "structure": "112f1a45f9530c0c80c7ef7d6edf0fde736d58ef9da78b0b8732c1f7d44e4298",
+    "pip_render144": "908521cb98137fecc27eb22b5479d7fed2d764a3aa56505daf4e25635ddcf2d4"
+  },
+  "FigS7": {
+    "render144": "2db42edcdd068de68f7779b20ad9fe3500b611159d7ce0e62decbdd44627ad9b",
+    "size_pt": [
+      504.57,
+      321.0
+    ],
+    "text": "010203040Regionalexcess(pp)−1.5−1.0−0.50.00.5Differenceinregionalexcess(pp)aExcludingformerinstitutionsReturninstitutionFormerinstitutionJJKKLLMMFormerinstitutionOtherlocalinstitutionAnotherregionOneassignment9assignmentsintotalbPriorlinktotheobserveddestinationLinkedNorecordedlinkIdentifier*****Group******Site*****cHowmuchdoesgroupingbyinstitutionalsupplychangetheexcess?RandomgroupspreserveMeanexcess(pp)Actualminusrandom(pp)DifferencePGroupsizes2.93−0.94**0.00255Sizesandoriginfrequencies1.95+0.040.62307Sizesandexactoriginmix1.90+0.090.36572",
+    "structure": "50c261bf375b817ceaa6ee2de0079e0cf273b0c6144cb5e2d3ec5370e386fa2e",
+    "pip_render144": "089c1eb2659926bbb3a4d494ec2c9de2f2dc790453079c76f3b1a1365082019d"
+  },
+  "FigS8": {
+    "render144": "43d78bced8eae5be1209f6a416a960cea64d38aed09acd8e4968dfff829d1aba",
+    "size_pt": [
+      504.57,
+      339.0
+    ],
+    "text": "1061232107133010502454−10−505101520Hubminusotherorigins(pp)aOrganizationclassificationsintheexpandedassessmentSameorganizationRelatedunitsSeparateorganizationsO,hubn=150O,othern=150A,hubn=60A,othern=60bHubgapinlocalreturnstoseparateorganizationsLowerendpointUpperendpointEstimateResamplingrangeBalancedorigins+10.31[2.82,19.52]+13.37[5.86,22.59]Adjustforcount+1.39[−9.41,13.54]+5.79[−4.94,18.16]Countandsize+1.65[−9.48,14.20]+6.23[−4.76,18.87]",
+    "structure": "14c10c9525c369579b67de6c27a307ff44a8cd08a15d54eaa5b87ed42c5f439e",
+    "pip_render144": "e1f4b220bc66bc8acd4c043aeebded4187b549fe1c7bbbe34667471885557e0e"
+  },
+  "FigS9": {
+    "render144": "e8c7a5ca5835164411d6ca90fc5d41dc834fa93fbca7c58869d1021eb98617eb",
+    "size_pt": [
+      504.57,
+      490.0
+    ],
+    "text": "−4−2024Hubminusnon-hub(pp)−20−15−10−505Hubminusnon-hub(pp)−6−4−2024Changeinco-location(pp)0204060Beforedeparture(%)0204060Onreturn(%)USFRNLIR−6−4−20Changeinco-location(pp)eReturnsper100departures62,667comparabledeparturesOrigincountry+0.40Formerregion+2.10***Anotherregion−1.81*Toahub−1.98**Toanon-hub+0.17Regionunresolved+0.10cDestinationsafterachangeofregion4,737returneestoadifferentregionToahubToanon-hubFromahub1,807of3,169tohubs57.0%43.0%Fromanon-hub1,020of1,568tohubs65.1%34.9%fGapinthesharegoingtohubs4,529cross-regionreturnsincomparablegroupsObserved−10.98***Originallowed+0.61**Originexcluded−10.72***Residualgap−0.26dContributionstoregionalconcentration10,595returneeswithbothregionsknownNon-hubtohub+2.69***1,020Hubtonon-hub−4.56***1,362Betweenhubs−0.751,807Betweennon-hubs−0.05*548Total−2.67***aRegionalconcentrationin25countriesHigher(7)Lower(18)bChangeinconcentrationacrosssamplesAtreturnminusbeforedepartureCo-location,20.47%beforeand17.80%onreturnMainsample−2.67***OneIDateachend−2.51***OmitIN,JPandKR−1.80**Urbanareas−2.13***Printedaddresses−2.56*Latercohort−2.97**ORCIDjobs−2.10*ORCIDplacenames−1.76",
+    "structure": "4eb39b41f8d3e9352790e39afb6da50448526ed991939f4936edbe801ccfd394",
+    "pip_render144": "b77fdc675dfd51d84def663026f9b9962f3b0f69366685157700a34bbb33cc1b"
+  },
+  "FigS5": {
+    "render144": "5ca85af2d6978caf7c09d56a9d3b69a532acdec430eae2a54064ef4d2210e1ad",
+    "size_pt": [
+      504.57,
+      306.0
+    ],
+    "text": "05101520Shareofreturnees(%)HubOther10.3219.451.667.23036912Observed−expected(pp)+9.14***+5.57***0123456Observed/expected1.89×***4.35×***−5051015A,hubminusother(pp)IdentifierGroupSite**********−50510A,hubminusother(pp)***aAnotherlocalinstitution(A)bAbsoluteexcesscRelativereturnObservedExpecteddInstitutionaldefinitionandadjustmenteOverlapinlocalinstitutioncountsUnadjustedCountCountandsizeSamplenAdjustedforcountAll10,258Broadbands3,157Finebands2,023Sharedrange1,311",
+    "structure": "7e945e0ee4646efa8f38f1096a75049783c25e96bd2c00824517fd0898516358",
+    "pip_render144": "8678e1a61252dd76792465697d882574f5d26c5bd69daa3ca6f27b8cbd132035"
+  },
+  "FigS4": {
+    "render144": "7f40f0404b6f998091c4546ad670e6a8cfe31b301a52d0c502f9931bd6aaddbc",
+    "size_pt": [
+      504.57,
+      538.0
+    ],
+    "text": "−1501530Estimate(pp)ATAUBRCACHCNDEESFIFRGRILINIRITJPKRMYNLNZPLPTRUSEUS0102030Estimate(pp)HealthsciencesLifesciencesPhysicalsciencesSocialsciences1998–20042005–20112012–2014******************−1501530Estimate(pp)0102030Estimate(pp)***********−1501530Estimate(pp)0102030Estimate(pp)********************aOrigincountriesEstimate–NoeligiblecellnReturneesincomparisonbDomainsandbaselineperiodsRegionalexcessn46280143464124668637274131484223073649173565348414118211021951,005RegionalexcessTimingcontrastn30313185631989447683871221757310899362521,017405–153–10––1021,166TimingcontrastA,hubminusothern1074753257151611,03488459044393123413969663621,1044947525150123–811901,229A,hubminusother",
+    "structure": "976bd07ba31ffda700365742522c6f34ebc213972804f1207bd418f5a8d69071",
+    "pip_render144": "a70c87e8abf3bacf22014b5ffa766d87712dea61e10de0578c390b7122684007"
+  }
+}

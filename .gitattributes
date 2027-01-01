@@ -1,0 +1,8 @@
+# Keep aggregate tables and the reference files byte-stable across platforms.
+* text=auto eol=lf
+*.csv -text whitespace=-blank-at-eol,-blank-at-eof
+*.json -text
+*.py text eol=lf
+*.md text eol=lf
+*.mjs text eol=lf
+*.R text eol=lf

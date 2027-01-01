@@ -1,0 +1,17 @@
+pool,design,n,in_hub,countries,strata,arm_mass
+main,domain,10258,7454,24,215,2700
+main,field,9129,6423,24,576,2513
+main,one_ID,6439,4439,24,194,1877
+main,range_count,1311,653,20,80,465
+main,range_both,757,329,13,56,271
+main,bands_both,1424,704,17,146,420
+main,field_bands,979,473,14,179,300
+main,fig2_pool,2927,2224,13,79,672
+second,domain,2449,1697,23,70,735
+second,field,2139,1424,23,173,657
+second,one_ID,1632,1091,22,67,512
+second,range_count,137,69,8,17,48
+second,range_both,30,15,4,6,11
+second,bands_both,240,144,10,24,52
+second,field_bands,173,103,10,28,42
+second,fig2_pool,665,476,11,23,184

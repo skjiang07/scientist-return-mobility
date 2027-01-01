@@ -1,0 +1,245 @@
+"""Verify the study aggregates, check Source Data or reproduce the article displays.
+
+All commands run offline. Inputs are relative to this file. Any output directory
+is relative to the caller and must be new. See README.md for source-data replays.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parent
+PAPER = ROOT / "paper"
+
+
+def manifest():
+    """Read only the listed files. Never recurse into a local data folder or venv."""
+    entries = {}
+    for line in (ROOT / "SHA256SUMS").read_text(encoding="utf-8").splitlines():
+        digest, name = line.split("  ", 1)
+        path = ROOT / name
+        if (
+            name in entries
+            or path.is_symlink()
+            or path.resolve() != path
+            or not path.resolve().is_relative_to(ROOT)
+            or not path.is_file()
+        ):
+            raise ValueError(f"Invalid or missing reference input: {name}")
+        if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+            raise ValueError(f"Input differs from this release: {name}")
+        if path.suffix == ".py":
+            compile(path.read_bytes(), name, "exec")
+        entries[name] = path
+    if not {"run.py", "paper/verify.py", "paper/workbook/data.json"} <= entries.keys():
+        raise ValueError("Incomplete file manifest")
+    print(f"Verified {len(entries)} files against SHA256SUMS.", flush=True)
+    return entries
+
+
+def run(script, *args, **variables):
+    # A previous private replay may have left custom input and output paths.
+    env = {
+        k: v
+        for k, v in os.environ.items()
+        if not k.startswith(("RETURN_", "P02_")) and k not in {"PYTHONPATH", "PYTHONOPTIMIZE"}
+    }
+    env.update(
+        OPENBLAS_NUM_THREADS="1",
+        MKL_NUM_THREADS="1",
+        OMP_NUM_THREADS="1",
+        VECLIB_MAXIMUM_THREADS="1",
+        MPLBACKEND="Agg",
+        PYTHONDONTWRITEBYTECODE="1",
+        **{k: str(v) for k, v in variables.items()},
+    )
+    subprocess.run(
+        [sys.executable, "-B", str(script), *map(str, args)], check=True, env=env, cwd=script.parent
+    )
+
+
+def compare_csv(a, b):
+    def read(path):
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            return list(csv.reader(stream))
+
+    rows, expected = read(a), read(b)
+    assert rows[0] == expected[0], a.name
+    for i, (row, ref) in enumerate(zip(rows, expected, strict=True), 1):
+        for j, (x, y) in enumerate(zip(row, ref, strict=True), 1):
+            if x != y:
+                assert math.isclose(float(x), float(y), abs_tol=2e-8, rel_tol=1e-9), (a.name, i, j)
+
+
+def figures(output, inputs):
+    """Keep unnumbered intermediate plots and earlier panel numbers out of the final output."""
+    try:
+        import pymupdf
+        from matplotlib import font_manager
+
+        for weight in ("normal", "bold"):
+            font_manager.findfont(
+                font_manager.FontProperties(family="Arial", weight=weight),
+                fallback_to_default=False,
+            )
+    except (ImportError, ValueError) as err:
+        raise SystemExit(
+            "Install reference/requirements-figures.txt and Arial Regular and Bold. See README.md."
+        ) from err
+
+    sys.path.insert(0, str(ROOT))
+    from reference.run import content_hash
+
+    if output.exists():
+        raise SystemExit("Choose a new output directory for the figures.")
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        # Stage a minimal copy because the legacy renderers use relative output directories.
+        for name, source in inputs.items():
+            if (
+                name.startswith(("reference/current/", "paper/", "observability/notes/"))
+                or name == "reference/run.py"
+            ):
+                target = root / name
+                target.parent.mkdir(exist_ok=True, parents=True)
+                shutil.copyfile(source, target)
+
+        scratch = root / "article"
+        scratch.mkdir()
+        run(root / "reference/run.py", "figures")
+        earlier = root / "reference/outputs/figures"
+        rename = {
+            "Fig1": "Fig1",
+            "Fig3": "Fig2",
+            "Fig4": "FigS9",
+            **{f"FigS{i}": f"FigS{i}" for i in range(1, 9)},
+        }
+        for source, final in rename.items():
+            shutil.copyfile(earlier / (source + ".pdf"), scratch / (final + ".pdf"))
+        run(root / "paper/draw.py", "--out", scratch)
+        run(
+            ROOT / "figures/affiliations_before_return.py",
+            RETURN_RESULTS=ROOT / "results",
+            RETURN_FIGURES=scratch,
+        )
+        (scratch / "AffiliationsBeforeReturn.pdf").rename(scratch / "FigS11.pdf")
+        run(ROOT / "observability/notes/source_data.py", scratch)
+        # Ten exports are generated by the display code. The remaining source tables
+        # are the archived plotting inputs checked against the workbook reference.
+        generated = sorted(scratch.glob("*.csv"))
+        assert {q.name for q in generated} == {
+            "Fig_2.csv",
+            "Fig_3.csv",
+            "Fig_4.csv",
+            "Fig_S9.csv",
+            "Fig_S10.csv",
+            "Fig_S11.csv",
+            "N40_Checks.csv",
+            "N17_Scales.csv",
+            "T1_Exchange.csv",
+            "Multiplicity.csv",
+        }
+        for q in generated:
+            compare_csv(q, PAPER / "figure_data" / q.name)
+        expected = json.loads((PAPER / "figure_checks.json").read_text(encoding="utf-8"))
+        assert len(expected) == 15 and {f.stem for f in scratch.glob("*.pdf")} == set(expected)
+        publish = root / "publish"
+        for name in ("PDF", "PNG_300dpi", "CSV"):
+            (publish / name).mkdir(parents=True)
+        exact = pip_exact = 0
+        for ident, ref in expected.items():
+            pdf = scratch / (ident + ".pdf")
+            with pymupdf.open(pdf) as doc:
+                assert len(doc) == 1
+                page = doc[0]
+                assert not page.get_images(), ident
+                fonts = page.get_fonts(full=True)
+                assert fonts and all(
+                    "Arial" in f[3] and doc.extract_font(f[0])[-1] for f in fonts
+                ), ident
+                assert (round(page.rect.width, 2), round(page.rect.height, 2)) == tuple(
+                    ref["size_pt"]
+                ), ident
+                assert "".join(page.get_text().split()) == ref["text"], ident
+                digest = hashlib.sha256(
+                    page.get_pixmap(matrix=pymupdf.Matrix(2, 2)).samples
+                ).hexdigest()
+                assert (
+                    content_hash(page) == ref["structure"]
+                ), f"Unexpected drawing operations or labels in {ident}"
+                exact += int(digest == ref["render144"])
+                pip_exact += int(digest == ref["pip_render144"])
+                if digest not in {ref["render144"], ref["pip_render144"]}:
+                    print(
+                        f"{ident}: pixels differ from both reference builds. Check Arial and graphics library versions."
+                    )
+                # Match the distributed 300 dpi previews, which were rasterized from the final PDF.
+                (publish / "PNG_300dpi" / (ident + ".png")).write_bytes(
+                    page.get_pixmap(dpi=300, alpha=False).tobytes("png")
+                )
+            shutil.copyfile(pdf, publish / "PDF" / pdf.name)
+        for name in inputs:
+            if name.startswith("paper/figure_data/") and name.endswith(".csv"):
+                shutil.copyfile(inputs[name], publish / "CSV" / Path(name).name)
+        assert len(list((publish / "CSV").glob("*.csv"))) == 27
+        shutil.copytree(publish, output)
+        print(
+            f"Checked vector content, page dimensions, text and embedded Arial for 15 figures. Exact 144 dpi renders on the original build: {exact}/15. On the pip build: {pip_exact}/15."
+        )
+        print(f"Created 15 PDFs, 15 PNGs and 27 checked CSVs under {output}.")
+
+
+def main():
+    if not __debug__:
+        raise SystemExit("Run without -O. Numerical checks use Python assertions.")
+    parser = argparse.ArgumentParser(description=__doc__)
+    tasks = parser.add_subparsers(dest="task", required=True)
+    tasks.add_parser(
+        "check", help="Verify the published aggregate inputs and statistical identities."
+    )
+    w = tasks.add_parser(
+        "workbook", help="Compare the supplied Source Data workbook to these results, read-only."
+    )
+    w.add_argument("--file", type=Path, required=True, help="Path to the accompanying .xlsx file")
+    w.add_argument(
+        "--csv-out",
+        type=Path,
+        help="After verification, export cached values of all 42 sheets to a new folder",
+    )
+    f = tasks.add_parser("figures", help="Build and validate 4 main and 11 supplementary figures.")
+    f.add_argument(
+        "--out",
+        type=Path,
+        default=Path("article_figures"),
+        help="A new directory (default: article_figures)",
+    )
+    opt = parser.parse_args()
+    if opt.task == "workbook" and not opt.file.is_file():
+        w.error("Provide the Source Data workbook with --file.")
+    if opt.task == "figures" and opt.out.exists():
+        f.error("The output directory already exists. Choose a new path.")
+    if opt.task == "workbook" and opt.csv_out and opt.csv_out.exists():
+        w.error("Choose a new folder for the CSV exports.")
+    inputs = manifest()
+    run(ROOT / "reference/run.py", "check")
+    run(PAPER / "verify.py")
+    if opt.task == "workbook":
+        target = [opt.csv_out.resolve()] if opt.csv_out else []
+        run(PAPER / "workbook/verify.py", opt.file.resolve(), *target)
+    elif opt.task == "figures":
+        figures(opt.out.resolve(), inputs)
+    print("PASS. No individual-level model was refitted.")
+
+
+if __name__ == "__main__":
+    main()

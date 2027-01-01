@@ -1,0 +1,85 @@
+Panel,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Figure stars,Test ID,Can vary,Holm within,Holm across 39
+3a,Route A observed,Hub,Identifier,7454,19.452865580572347,,,%,,hub_scales_official.csv,hub_observed,,,,,,,
+3a,Route A expected,Hub,Identifier,7454,10.315740089913085,,,%,,hub_scales_official.csv,hub_expected,,,,,,,
+3a,Observed minus expected,Hub,Identifier,7454,9.13712549065926,6.781105115024718,11.4931458662938,pp,Jackknife t,hub_scales_official.csv,hub_excess,0.0,4.0857487e-08,***,hub_scales_official:6:deletion,,6.945772789999999e-07,1.552584506e-06
+3a,Route A observed,Other,Identifier,2804,7.229811185677002,,,%,,hub_scales_official.csv,nonhub_observed,,,,,,,
+3a,Route A expected,Other,Identifier,2804,1.663135386448641,,,%,,hub_scales_official.csv,nonhub_expected,,,,,,,
+3a,Observed minus expected,Other,Identifier,2804,5.566675799228362,3.820111675164453,7.31323992329227,pp,Jackknife t,hub_scales_official.csv,nonhub_excess,0.0,9.9858904e-07,***,hub_scales_official:5:deletion,,1.4978835599999998e-05,3.594920544e-05
+3a,Difference in excesses,Hub minus other,Identifier,10258,3.5704496914308996,1.4954533283461666,5.429601341520928,pp,95% country wild bootstrap CI,number_of_institutions.csv,supply.C3.beyond.main,0,0.00695,*,3a.difference,,0.034749999999999996,0.11814999999999999
+3b,Observed / expected,Hub,Identifier,7454,1.885745996992858,1.63922584398214,2.132266150003576,multiple,Jackknife t,hub_scales_official.csv,hub_oe,1.0,1.47945188e-07,***,hub_scales_official:11:deletion,,2.367123008e-06,5.473971956000001e-06
+3b,Observed / expected,Other,Identifier,2804,4.347097202420247,3.053734598008775,5.64045980683172,multiple,Jackknife t,hub_scales_official.csv,nonhub_oe,1.0,1.9492686632e-05,***,hub_scales_official:10:deletion,,0.00019492686632,0.000526302539064
+3b,Ratio of multiples,Hub / other,Identifier,10258,0.43379430207886044,0.33440712042016135,0.5331814837375595,ratio,95% country jackknife t CI,hub_scales_official.csv,O / dom / official / ratio_oe,1,3.16735514666799e-11,***,"3b.ratio, t(23)",,5.701239264002382e-10,1.2352685072005162e-09
+3c,Regional excess without recorded links,Any topic fit,Identifier,5048,8.64436504194,5.25795619981,12.3836753049,pp,95% country wild bootstrap CI,specialty.csv,full_nofit,0,1e-05,***,3c.full_nofit,2939,0.00014000000000000001,0.00032
+3c,Regional excess without recorded links,Similar fit,Identifier,5048,6.21426808402,3.34196691725,9.71035465959,pp,95% country wild bootstrap CI,specialty.csv,full,0,1e-05,***,3c.full,1628,0.00014000000000000001,0.00032
+3c,Regional excess without recorded links,One ID each,Identifier,3475,5.76519531309,2.72539912379,9.83861621382,pp,95% country wild bootstrap CI,specialty.csv,one-one,0,2e-05,***,3c.one-one,1035,0.00019492686632,0.000526302539064
+3c,Regional excess without recorded links,Beyond 50 km,Identifier,4094,2.28213207488,0.565103969675,5.35101667253,pp,95% country wild bootstrap CI,specialty.csv,full_50,0,0.00199,*,3c.full_50,574,0.01194,0.04179
+3d,Observed,Hub origin,Identifier,2227,19.7791094907,,,%,Descriptive,direct_gap.csv,field / obs / H,,,,,,,
+3d,Observed,Other origin,Identifier,2227,8.86985680624,,,%,Descriptive,direct_gap.csv,field / obs / U,,,,,,,
+3d,Observed,Hub minus other origin,Identifier,2227,10.9092526845,4.29735052979,21.8208924398,pp,95% country wild bootstrap CI,direct_gap.csv,field / obs,0,0.00078,**,3d.obs,,0.00624,0.01794
+3d,"Expected, full",Hub origin,Identifier,2227,18.2614419079,,,%,Descriptive,direct_gap.csv,field / expected_supply / H,,,,,,,
+3d,"Expected, full",Other origin,Identifier,2227,8.10324957309,,,%,Descriptive,direct_gap.csv,field / expected_supply / U,,,,,,,
+3d,"Expected, full",Hub minus other origin,Identifier,2227,10.1581923348,3.99267720311,20.7696817364,pp,95% country wild bootstrap CI,direct_gap.csv,field / expected_supply,0,0.00127,**,3d.expected_supply,,0.00889,0.027940000000000003
+3d,"Excess, initial",Hub origin,Identifier,2227,5.26167952664,,,pp,Descriptive,direct_gap.csv,field / coarse / H,,,,,,,
+3d,"Excess, initial",Other origin,Identifier,2227,1.92127830566,,,pp,Descriptive,direct_gap.csv,field / coarse / U,,,,,,,
+3d,"Excess, initial",Hub minus other origin,Identifier,2227,3.34040122098,0.532851691734,7.46872749145,pp,95% country wild bootstrap CI,direct_gap.csv,field / coarse,0,0.01244,*,3d.coarse,,0.04976,0.19904
+3d,"Excess, full",Hub origin,Identifier,2227,1.51766758281,,,pp,Descriptive,direct_gap.csv,field / real / H,,,,,,,
+3d,"Excess, full",Other origin,Identifier,2227,0.766607233145,,,pp,Descriptive,direct_gap.csv,field / real / U,,,,,,,
+3d,"Excess, full",Hub minus other origin,Identifier,2227,0.751060349668,-0.0951793037159,1.80606338916,pp,95% country wild bootstrap CI,direct_gap.csv,field / real,0,0.08429,,3d.real,,0.25287000000000004,0.9271900000000001
+3d,Change in excess gap,Full minus initial,Identifier,2227,-2.58934087131,-6.14149414653,0.333493952975,pp,95% country wild bootstrap CI,direct_gap.csv,field / change,0,0.09062,,3d.change,,0.25287000000000004,0.9271900000000001
+3e,All,Hub,Organization,10595,48.4605095861,,,%,Descriptive,paired_regions.csv,two_original / H,,,,,,,
+3e,All,Other region,Organization,10595,12.6306179924,,,%,Descriptive,paired_regions.csv,two_original / U,,,,,,,
+3e,All,Hub minus other region,Organization,10595,35.8298915936,30.4491206591,40.2258070974,pp,95% country wild bootstrap CI,paired_regions.csv,two_original,0,1e-05,***,3e.two_original,,0.00014000000000000001,0.00032
+3e,Equal,Hub,Organization,10595,10.9722013917,,,%,Descriptive,paired_regions.csv,two_equalised / H,,,,,,,
+3e,Equal,Other region,Organization,10595,12.4350481055,,,%,Descriptive,paired_regions.csv,two_equalised / U,,,,,,,
+3e,Equal,Hub minus other region,Organization,10595,-1.46284671376,-4.17022301493,1.3353038644,pp,95% country wild bootstrap CI,paired_regions.csv,two_equalised,0,0.27075,,3e.two_equalised,,0.27075,1.0
+3e,Change in coverage gap,Equal minus all,Organization,10595,-37.2927383074,-42.9222404681,-30.7376928497,pp,95% country wild bootstrap CI,coverage_changes.csv,"pool=main, criterion=3",0,1e-05,***,3e.change,,0.00014000000000000001,0.00032
+3f,All organizations,IT,Organization,367,51.9971561881,,,pp,Descriptive,coverage_countries.csv,IT,,,,,,,
+3f,Equal numbers,IT,Organization,367,-2.51431889913,,,pp,Descriptive,coverage_countries.csv,IT,,,,,,,
+3f,All organizations,CA,Organization,724,46.9603385431,,,pp,Descriptive,coverage_countries.csv,CA,,,,,,,
+3f,Equal numbers,CA,Organization,724,-0.526794851069,,,pp,Descriptive,coverage_countries.csv,CA,,,,,,,
+3f,All organizations,US,Organization,1229,45.0758446405,,,pp,Descriptive,coverage_countries.csv,US,,,,,,,
+3f,Equal numbers,US,Organization,1229,-5.8706514946,,,pp,Descriptive,coverage_countries.csv,US,,,,,,,
+3f,All organizations,JP,Organization,1106,43.1995651945,,,pp,Descriptive,coverage_countries.csv,JP,,,,,,,
+3f,Equal numbers,JP,Organization,1106,-2.42807865178,,,pp,Descriptive,coverage_countries.csv,JP,,,,,,,
+3f,All organizations,IN,Organization,971,41.1314931834,,,pp,Descriptive,coverage_countries.csv,IN,,,,,,,
+3f,Equal numbers,IN,Organization,971,1.91778209244,,,pp,Descriptive,coverage_countries.csv,IN,,,,,,,
+3f,All organizations,AU,Organization,475,40.124336408,,,pp,Descriptive,coverage_countries.csv,AU,,,,,,,
+3f,Equal numbers,AU,Organization,475,-8.94595562268,,,pp,Descriptive,coverage_countries.csv,AU,,,,,,,
+3f,All organizations,CN,Organization,1034,38.7533788987,,,pp,Descriptive,coverage_countries.csv,CN,,,,,,,
+3f,Equal numbers,CN,Organization,1034,2.8562059977,,,pp,Descriptive,coverage_countries.csv,CN,,,,,,,
+3f,All organizations,KR,Organization,499,36.5800520694,,,pp,Descriptive,coverage_countries.csv,KR,,,,,,,
+3f,Equal numbers,KR,Organization,499,2.9423929579,,,pp,Descriptive,coverage_countries.csv,KR,,,,,,,
+3f,All organizations,DE,Organization,884,35.6928295975,,,pp,Descriptive,coverage_countries.csv,DE,,,,,,,
+3f,Equal numbers,DE,Organization,884,-9.63055308488,,,pp,Descriptive,coverage_countries.csv,DE,,,,,,,
+3f,All organizations,ES,Organization,591,31.6997809638,,,pp,Descriptive,coverage_countries.csv,ES,,,,,,,
+3f,Equal numbers,ES,Organization,591,0.211207461122,,,pp,Descriptive,coverage_countries.csv,ES,,,,,,,
+3f,All organizations,BR,Organization,348,31.1854140471,,,pp,Descriptive,coverage_countries.csv,BR,,,,,,,
+3f,Equal numbers,BR,Organization,348,-0.178388125053,,,pp,Descriptive,coverage_countries.csv,BR,,,,,,,
+3f,All organizations,IL,Organization,414,28.3532574909,,,pp,Descriptive,coverage_countries.csv,IL,,,,,,,
+3f,Equal numbers,IL,Organization,414,8.61994333322,,,pp,Descriptive,coverage_countries.csv,IL,,,,,,,
+3f,All organizations,NL,Organization,251,27.8362868646,,,pp,Descriptive,coverage_countries.csv,NL,,,,,,,
+3f,Equal numbers,NL,Organization,251,-1.77926891603,,,pp,Descriptive,coverage_countries.csv,NL,,,,,,,
+3f,All organizations,SE,Organization,235,27.0126541263,,,pp,Descriptive,coverage_countries.csv,SE,,,,,,,
+3f,Equal numbers,SE,Organization,235,0.134976908855,,,pp,Descriptive,coverage_countries.csv,SE,,,,,,,
+3f,All organizations,PL,Organization,124,23.1818151587,,,pp,Descriptive,coverage_countries.csv,PL,,,,,,,
+3f,Equal numbers,PL,Organization,124,1.36459492475,,,pp,Descriptive,coverage_countries.csv,PL,,,,,,,
+3f,All organizations,GR,Organization,127,23.1256371242,,,pp,Descriptive,coverage_countries.csv,GR,,,,,,,
+3f,Equal numbers,GR,Organization,127,-1.21418388678,,,pp,Descriptive,coverage_countries.csv,GR,,,,,,,
+3f,All organizations,MY,Organization,85,15.5025393996,,,pp,Descriptive,coverage_countries.csv,MY,,,,,,,
+3f,Equal numbers,MY,Organization,85,-0.191557149362,,,pp,Descriptive,coverage_countries.csv,MY,,,,,,,
+3f,All organizations,AT,Organization,116,14.9072781114,,,pp,Descriptive,coverage_countries.csv,AT,,,,,,,
+3f,Equal numbers,AT,Organization,116,0.73170581043,,,pp,Descriptive,coverage_countries.csv,AT,,,,,,,
+3f,All organizations,FI,Organization,84,13.7945527237,,,pp,Descriptive,coverage_countries.csv,FI,,,,,,,
+3f,Equal numbers,FI,Organization,84,0.893795150812,,,pp,Descriptive,coverage_countries.csv,FI,,,,,,,
+3f,All organizations,CH,Organization,237,13.7284114436,,,pp,Descriptive,coverage_countries.csv,CH,,,,,,,
+3f,Equal numbers,CH,Organization,237,0.825797354831,,,pp,Descriptive,coverage_countries.csv,CH,,,,,,,
+3f,All organizations,FR,Organization,396,10.8888293792,,,pp,Descriptive,coverage_countries.csv,FR,,,,,,,
+3f,Equal numbers,FR,Organization,396,-3.94377599624,,,pp,Descriptive,coverage_countries.csv,FR,,,,,,,
+3f,All organizations,IR,Organization,95,9.83622464299,,,pp,Descriptive,coverage_countries.csv,IR,,,,,,,
+3f,Equal numbers,IR,Organization,95,1.16851609502,,,pp,Descriptive,coverage_countries.csv,IR,,,,,,,
+3f,All organizations,RU,Organization,98,9.15394291448,,,pp,Descriptive,coverage_countries.csv,RU,,,,,,,
+3f,Equal numbers,RU,Organization,98,0.404558666044,,,pp,Descriptive,coverage_countries.csv,RU,,,,,,,
+3f,All organizations,PT,Organization,35,5.99400867949,,,pp,Descriptive,coverage_countries.csv,PT,,,,,,,
+3f,Equal numbers,PT,Organization,35,-0.0683727221164,,,pp,Descriptive,coverage_countries.csv,PT,,,,,,,
+3f,All organizations,NZ,Organization,70,2.85043636193,,,pp,Descriptive,coverage_countries.csv,NZ,,,,,,,
+3f,Equal numbers,NZ,Organization,70,0.390447210598,,,pp,Descriptive,coverage_countries.csv,NZ,,,,,,,

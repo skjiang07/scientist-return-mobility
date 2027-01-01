@@ -1,7 +1,6 @@
 # Aggregate results
 
-One CSV file per part of the analysis. The table in the [main README](../README.md#from-the-paper-to-the-code) shows
-which figure or table of the paper uses which file. Shares are percentages (0-100) and differences are percentage points.
+One CSV file per part of the analysis. The [current crosswalk](../docs/crosswalk.md) links the article to the source tables. The [baseline guide](../BASELINE.md#from-the-paper-to-the-code) documents the historical file names. Shares are percentages (0-100) and differences are percentage points.
 
 ## Tables of estimates
 

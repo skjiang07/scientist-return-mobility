@@ -1,0 +1,6 @@
+group,n,both_separate,split,neither,two_to_one
+A from a hub,60,45,11,4,
+A from elsewhere,60,45,8,7,
+O from a hub,6,0,1,5,0
+O from elsewhere,4,2,0,2,2
+D control,10,10,0,0,

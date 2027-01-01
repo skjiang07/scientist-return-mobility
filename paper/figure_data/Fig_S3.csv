@@ -1,0 +1,15 @@
+Panel,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID
+S3a,Tighter exchange,Similar areas,Identifier,3705,9.320507422402159,6.345531639172549,13.025641110254423,pp,Wild bootstrap,narrower_comparisons.csv,nestpre.supply.restricted,0.0,2e-05,***,narrower_comparisons:1:published
+S3a,Main exchange,Similar areas,Identifier,3705,12.661627530364372,8.707350621138168,17.460482182590845,pp,Wild bootstrap,narrower_comparisons.csv,nestpre.supply.plain,0.0,1e-05,***,narrower_comparisons:2:published
+S3a,Tighter exchange,Prior links barred,Identifier,4921,8.867038203617152,5.408029099584047,12.67794490637021,pp,Wild bootstrap,narrower_comparisons.csv,nestpre.noties.restricted,0.0,1e-05,***,narrower_comparisons:3:published
+S3a,Main exchange,Prior links barred,Identifier,4921,7.428448486080065,3.277976348216133,11.851030223394151,pp,Wild bootstrap,narrower_comparisons.csv,nestpre.noties.plain,0.0,0.00084,***,narrower_comparisons:4:published
+S3a,Tighter exchange,Both,Identifier,2913,7.001385169927909,3.578566219527284,10.41819125642711,pp,Wild bootstrap,narrower_comparisons.csv,nestpre.noties_supply.restricted,0.0,1e-05,***,narrower_comparisons:5:published
+S3a,Main exchange,Both,Identifier,2913,8.189387229660145,2.425562092242193,13.984659333566622,pp,Wild bootstrap,narrower_comparisons.csv,nestpre.noties_supply.plain,0.0,0.01034,*,narrower_comparisons:6:published
+S3a,Tighter exchange,"Both, repeated destination",Identifier,2617,7.021717615590371,3.698944777525916,10.453846324451442,pp,Wild bootstrap,narrower_comparisons.csv,nestpre.noties_supply_both.restricted,0.0,1e-05,***,narrower_comparisons:7:published
+S3a,Main exchange,"Both, repeated destination",Identifier,2617,8.198456247611771,2.24299771377167,14.075162993509796,pp,Wild bootstrap,narrower_comparisons.csv,nestpre.noties_supply_both.plain,0.0,0.01254,*,narrower_comparisons:8:published
+S3a,Tighter exchange,"Both, factor-of-two bands",Identifier,1943,6.141649511065362,2.408936688073132,11.038483552178025,pp,Wild bootstrap,narrower_comparisons.csv,nestpre.octave.restricted,0.0,0.00011,***,narrower_comparisons:9:published
+S3a,Main exchange,"Both, factor-of-two bands",Identifier,1943,7.331091096242922,0.76671850927231,13.393227732038014,pp,Wild bootstrap,narrower_comparisons.csv,nestpre.octave.plain,0.0,0.03837,*,narrower_comparisons:10:published
+S3b,"A, hub minus other",Unrestricted,Identifier,12692,10.025620004500563,-1.574315328464053,21.81873549510747,pp,Assignment bounds,unknown_regions.csv,miss / known_only,,,,
+S3b,"A, hub minus other",Record-compatible,Identifier,12692,10.025620004500563,5.62522635286757,16.86432986183874,pp,Assignment bounds,unknown_regions.csv,possible / known_only,,,,
+S3b,"Regional share, late − early",Unrestricted,Identifier,8075,0.986253353419242,-17.4436918179631,20.46243345116256,pp,Assignment bounds,unknown_regions.csv,miss / known_only,,,,
+S3b,"Regional share, late − early",Record-compatible,Identifier,8075,0.986253353419242,-9.73284844446912,11.31496801337454,pp,Assignment bounds,unknown_regions.csv,possible / known_only,,,,

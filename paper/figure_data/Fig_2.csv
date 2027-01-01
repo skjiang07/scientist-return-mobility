@@ -1,0 +1,55 @@
+Panel,Measure,Group or specification,Rule,People,Estimate,Lower,Upper,Unit,Interval or bounds,Aggregate source,Record or column,Null,P (two-sided),Stars,Test ID
+2a,Former institution (O),Year 2,Identifier,83957,5.74103410078969,,,"per 1,000",,yearly_rates.csv,rate_O,,,,
+2a,Other local institution (A),Year 2,Identifier,83957,1.453124813892826,,,"per 1,000",,yearly_rates.csv,rate_A,,,,
+2a,Other region (D),Year 2,Identifier,83957,3.763831485165025,,,"per 1,000",,yearly_rates.csv,rate_D,,,,
+2a,Region unresolved,Year 2,Identifier,83957,8.266136236406732,,,"per 1,000",,yearly_rates.csv,returned minus placed,,,,
+2a,Former institution (O),Year 3,Identifier,82343,7.565913313821454,,,"per 1,000",,yearly_rates.csv,rate_O,,,,
+2a,Other local institution (A),Year 3,Identifier,82343,2.343854365276951,,,"per 1,000",,yearly_rates.csv,rate_A,,,,
+2a,Other region (D),Year 3,Identifier,82343,7.067996065239304,,,"per 1,000",,yearly_rates.csv,rate_D,,,,
+2a,Region unresolved,Year 3,Identifier,82343,11.403519424844855,,,"per 1,000",,yearly_rates.csv,returned minus placed,,,,
+2a,Former institution (O),Year 4,Identifier,80006,8.561857860660451,,,"per 1,000",,yearly_rates.csv,rate_O,,,,
+2a,Other local institution (A),Year 4,Identifier,80006,3.1122665800065,,,"per 1,000",,yearly_rates.csv,rate_A,,,,
+2a,Other region (D),Year 4,Identifier,80006,8.24938129640277,,,"per 1,000",,yearly_rates.csv,rate_D,,,,
+2a,Region unresolved,Year 4,Identifier,80006,14.861385396095292,,,"per 1,000",,yearly_rates.csv,returned minus placed,,,,
+2a,Former institution (O),Year 5,Identifier,77223,8.041645623713142,,,"per 1,000",,yearly_rates.csv,rate_O,,,,
+2a,Other local institution (A),Year 5,Identifier,77223,3.483418152622923,,,"per 1,000",,yearly_rates.csv,rate_A,,,,
+2a,Other region (D),Year 5,Identifier,77223,8.999909353430972,,,"per 1,000",,yearly_rates.csv,rate_D,,,,
+2a,Region unresolved,Year 5,Identifier,77223,14.671794672571643,,,"per 1,000",,yearly_rates.csv,returned minus placed,,,,
+2a,Former institution (O),Year 6,Identifier,74505,6.764646668008859,,,"per 1,000",,yearly_rates.csv,rate_O,,,,
+2a,Other local institution (A),Year 6,Identifier,74505,3.060197302194484,,,"per 1,000",,yearly_rates.csv,rate_A,,,,
+2a,Other region (D),Year 6,Identifier,74505,8.643715186900208,,,"per 1,000",,yearly_rates.csv,rate_D,,,,
+2a,Region unresolved,Year 6,Identifier,74505,14.616468693376284,,,"per 1,000",,yearly_rates.csv,returned minus placed,,,,
+2a,Former institution (O),Year 7,Identifier,72040,5.621876735147141,,,"per 1,000",,yearly_rates.csv,rate_O,,,,
+2a,Other local institution (A),Year 7,Identifier,72040,3.137146029983342,,,"per 1,000",,yearly_rates.csv,rate_A,,,,
+2a,Other region (D),Year 7,Identifier,72040,8.550805108273181,,,"per 1,000",,yearly_rates.csv,rate_D,,,,
+2a,Region unresolved,Year 7,Identifier,72040,13.339811215991116,,,"per 1,000",,yearly_rates.csv,returned minus placed,,,,
+2a,Former institution (O),Year 8,Identifier,69832,4.439225569939283,,,"per 1,000",,yearly_rates.csv,rate_O,,,,
+2a,Other local institution (A),Year 8,Identifier,69832,2.534654599610494,,,"per 1,000",,yearly_rates.csv,rate_A,,,,
+2a,Other region (D),Year 8,Identifier,69832,7.016840417000802,,,"per 1,000",,yearly_rates.csv,rate_D,,,,
+2a,Region unresolved,Year 8,Identifier,69832,12.028869286287089,,,"per 1,000",,yearly_rates.csv,returned minus placed,,,,
+2a,Former institution (O),Year 9,Identifier,68015,3.469822833198559,,,"per 1,000",,yearly_rates.csv,rate_O,,,,
+2a,Other local institution (A),Year 9,Identifier,68015,2.543556568404028,,,"per 1,000",,yearly_rates.csv,rate_A,,,,
+2a,Other region (D),Year 9,Identifier,68015,5.80754245387047,,,"per 1,000",,yearly_rates.csv,rate_D,,,,
+2a,Region unresolved,Year 9,Identifier,68015,10.027199882378888,,,"per 1,000",,yearly_rates.csv,returned minus placed,,,,
+2a,Former institution (O),Year 10,Identifier,66529,2.916021584572142,,,"per 1,000",,yearly_rates.csv,rate_O,,,,
+2a,Other local institution (A),Year 10,Identifier,66529,2.419997294412963,,,"per 1,000",,yearly_rates.csv,rate_A,,,,
+2a,Other region (D),Year 10,Identifier,66529,5.095522253453381,,,"per 1,000",,yearly_rates.csv,rate_D,,,,
+2a,Region unresolved,Year 10,Identifier,66529,8.176885268078582,,,"per 1,000",,yearly_rates.csv,returned minus placed,,,,
+2b,Institutional excess,"Early, years 2–5",Identifier,7992,27.980955170024906,,,pp,,C2_time_contrasts.csv,with_self / oe / first,,,,
+2b,Institutional excess,"Later, years 6–10",Identifier,7992,19.370773847487698,,,pp,,C2_time_contrasts.csv,with_self / oe / last,,,,
+2b,Regional excess outside O,"Early, years 2–5",Identifier,5264,11.546707522475296,,,pp,,C2_time_contrasts.csv,with_self / ex / first,,,,
+2b,Regional excess outside O,"Later, years 6–10",Identifier,5264,12.28903861128963,,,pp,,C2_time_contrasts.csv,with_self / ex / last,,,,
+2c,Institutional excess,Later minus early,Identifier,7992,-8.610181322537205,-12.64835476476744,-4.349599702624086,pp,Wild bootstrap,main_comparisons.csv,C2.institution,0.0,0.00267,**,main_comparisons:11:published
+2c,Institutional excess,Later minus early,Group,7665,-8.076248168520765,-12.605362364505392,-3.389813618493937,pp,Wild bootstrap,main_comparisons.csv,C2.institution,0.0,0.00814,**,main_comparisons:22:published
+2c,Institutional excess,Later minus early,Site,7297,-6.852783370033323,-12.522587662752908,-1.552996178787826,pp,Wild bootstrap,main_comparisons.csv,C2.institution,0.0,0.02246,*,main_comparisons:33:published
+2c,Regional excess outside O,Later minus early,Identifier,5264,0.743042503202234,-1.818388624874082,2.978228430020473,pp,Wild bootstrap,main_comparisons.csv,C2.region,0.0,0.481,,main_comparisons:10:published
+2c,Regional excess outside O,Later minus early,Group,4771,0.702140388657107,-2.066661732639572,3.010550754327244,pp,Wild bootstrap,main_comparisons.csv,C2.region,0.0,0.51761,,main_comparisons:21:published
+2c,Regional excess outside O,Later minus early,Site,4135,0.500009871222083,-2.096847756107157,2.091020633018132,pp,Wild bootstrap,main_comparisons.csv,C2.region,0.0,0.52852,,main_comparisons:32:published
+2c,Difference in changes,Later minus early,Identifier,7992,9.35322382573944,5.652592976443868,13.327569409628278,pp,Wild bootstrap,main_comparisons.csv,C2.main,0.0,0.00151,**,main_comparisons:9:published
+2c,Difference in changes,Later minus early,Group,7665,8.778388557177871,4.221374295390285,13.46008891078194,pp,Wild bootstrap,main_comparisons.csv,C2.main,0.0,0.01205,*,main_comparisons:20:published
+2c,Difference in changes,Later minus early,Site,7297,7.352793241255406,1.923093855919268,12.96384179049386,pp,Wild bootstrap,main_comparisons.csv,C2.main,0.0,0.03047,*,main_comparisons:31:published
+2d,Difference in changes,Main comparison,Identifier,7992,9.35322382573944,5.652592976443868,13.327569409628278,pp,Wild bootstrap,main_comparisons.csv,C2.main,0.0,0.00151,**,main_comparisons:9:published
+2d,Difference in changes,Common pool,Identifier,7992,9.575640490755136,5.547205515135749,14.05132042748245,pp,Wild bootstrap,C2_common_pool.csv,pooled / gap,0.0,0.00271,**,C2_common_pool:7:wb
+2d,Difference in changes,No own destination record,Identifier,7809,9.944198047801157,6.128528607024026,14.020472090076716,pp,Wild bootstrap,C2_time_contrasts.csv,without_self / gap,0.0,0.0021,**,C2_time_contrasts:23:wb
+2d,Difference in changes,Same denominator,Identifier,7992,11.549868346716751,7.287680782956202,16.251289055077105,pp,Wild bootstrap,C2_time_contrasts.csv,with_self / same_den,0.0,0.00077,***,C2_time_contrasts:5:wb
+2d,Difference in changes,Omit years 2 and 3,Identifier,5710,3.378039233868546,-1.455380258039274,6.940187112844299,pp,Wild bootstrap,C2_time_contrasts.csv,4to5_6to10 / gap,0.0,0.10838,,C2_time_contrasts:67:wb
